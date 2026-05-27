@@ -1,0 +1,43 @@
+{
+  "doc_id": "doc_014",
+  "title": "Electronic health record",
+  "source": "wikipedia",
+  "article": "Electronic_health_record",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2026-03-05",
+      "filename": "v1_2026-03-05.txt",
+      "supersedes": null,
+      "change_summary": "Wikipedia revision 1341825447"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2026-03-16",
+      "filename": "v2_2026-03-16.txt",
+      "supersedes": "v1",
+      "change_summary": "Wikipedia revision 1343740063"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2026-03-16",
+      "filename": "v3_2026-03-16.txt",
+      "supersedes": "v2",
+      "change_summary": "Wikipedia revision 1343740073"
+    },
+    {
+      "version_id": "v4",
+      "timestamp": "2026-04-02",
+      "filename": "v4_2026-04-02.txt",
+      "supersedes": "v3",
+      "change_summary": "Wikipedia revision 1346701728"
+    },
+    {
+      "version_id": "v5",
+      "timestamp": "2026-04-09",
+      "filename": "v5_2026-04-09.txt",
+      "supersedes": "v4",
+      "change_summary": "Wikipedia revision 1347887517"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "doc_id": "doc_010",
+  "title": "Net neutrality in the United States",
+  "source": "wikipedia",
+  "article": "Net_neutrality_in_the_United_States",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2025-11-08",
+      "filename": "v1_2025-11-08.txt",
+      "supersedes": null,
+      "change_summary": "Wikipedia revision 1321013209"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2025-11-10",
+      "filename": "v2_2025-11-10.txt",
+      "supersedes": "v1",
+      "change_summary": "Wikipedia revision 1321341364"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2026-01-28",
+      "filename": "v3_2026-01-28.txt",
+      "supersedes": "v2",
+      "change_summary": "Wikipedia revision 1335272768"
+    },
+    {
+      "version_id": "v4",
+      "timestamp": "2026-03-30",
+      "filename": "v4_2026-03-30.txt",
+      "supersedes": "v3",
+      "change_summary": "Wikipedia revision 1346215691"
+    },
+    {
+      "version_id": "v5",
+      "timestamp": "2026-05-15",
+      "filename": "v5_2026-05-15.txt",
+      "supersedes": "v4",
+      "change_summary": "Wikipedia revision 1354213557"
+    }
+  ]
+}

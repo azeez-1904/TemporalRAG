@@ -1,0 +1,30 @@
+{
+  "doc_id": "doc_001",
+  "title": "Transfer by Federal Agencies of Scientific, Technical and Engineering Information to the National Technical Information Service",
+  "source": "federal_register",
+  "doc_number": "93-32098",
+  "search_term": "privacy policy",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "1994-01-03",
+      "filename": "v1_1994-01-03.txt",
+      "supersedes": null,
+      "change_summary": "Original publication"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "1996-06-15",
+      "filename": "v2_1996-06-15.txt",
+      "supersedes": "v1",
+      "change_summary": "Regulatory amendment with updated requirements"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "1998-11-01",
+      "filename": "v3_1998-11-01.txt",
+      "supersedes": "v2",
+      "change_summary": "Second amendment with expanded requirements"
+    }
+  ]
+}

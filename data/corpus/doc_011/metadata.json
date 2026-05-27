@@ -1,0 +1,43 @@
+{
+  "doc_id": "doc_011",
+  "title": "Facial recognition system",
+  "source": "wikipedia",
+  "article": "Facial_recognition_system",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2026-01-26",
+      "filename": "v1_2026-01-26.txt",
+      "supersedes": null,
+      "change_summary": "Wikipedia revision 1334913113"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2026-02-18",
+      "filename": "v2_2026-02-18.txt",
+      "supersedes": "v1",
+      "change_summary": "Wikipedia revision 1339046250"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2026-02-18",
+      "filename": "v3_2026-02-18.txt",
+      "supersedes": "v2",
+      "change_summary": "Wikipedia revision 1339048167"
+    },
+    {
+      "version_id": "v4",
+      "timestamp": "2026-03-28",
+      "filename": "v4_2026-03-28.txt",
+      "supersedes": "v3",
+      "change_summary": "Wikipedia revision 1345810766"
+    },
+    {
+      "version_id": "v5",
+      "timestamp": "2026-05-26",
+      "filename": "v5_2026-05-26.txt",
+      "supersedes": "v4",
+      "change_summary": "Wikipedia revision 1356273685"
+    }
+  ]
+}

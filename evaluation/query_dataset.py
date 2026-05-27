@@ -8,11 +8,13 @@ covering all four temporal intent types.
 import json
 import logging
 import random
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
 
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from core.document_store import DocumentStore
 
 logger = logging.getLogger(__name__)

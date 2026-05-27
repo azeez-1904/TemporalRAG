@@ -1,0 +1,19 @@
+AMENDED (November 01, 1998):  
+TITLE: Transfer by Federal Agencies of Scientific, Technical and Engineering Information to the National Technical Information Service   
+ACTION: Final rule – Amendment    
+ABSTRACT: The purpose of this amended final rule is to further enhance public accessibility to scientific, technical, and engineering information resulting from federally funded research and development activities. Building on Congress's 1984 mandate through the Federal Research Information Act (Pub. L. No. 98-376), this amendment seeks significant updates in transfer procedures by imposing stricter controls, expanding scope to include emerging technologies and interdisciplinary studies, introducing a new section on digital archiving standards for long-term preservation of sensitive data, revising compliance timelines to ensure expedited access within the federal mandate framework.   
+    
+FEDERAL AGENCY: National Science Foundation (NSF)  
+AGENCY ADMINISTRATION NUMBERS: NSF Award and Cooperative Agreement Numbers, Grant No./Grant Nos., etc. 
+SUMMARY OF CHANGES   
+The following changes have been made in this rule amendment on November 01, 1998 (73 FR at 52643):  
+- Increased penalties for noncompliance with information disclosure requirements are now established. Nonadherence will result not only in the suspension of federal funding but also subject to a civil fine up to $50,000 per incident (an increase from previous provisions). 
+- Expanded scope includes all relevant scientific research areas across various disciplines and emerging technologies that have direct or potential national security implications. Interdisciplinary studies involving biotechnology, artificial intelligence, quantum computing, etc., are now explicitly included within the ambit of information transfer requirements (previously limited to conventional R&D sectors). 
+- A new section on digital archiving standards has been added for long-term preservation and accessibility. This mandates that all transferred scientific data adhere to specifications ensuring future usability, integrity, and confidentiality over extended periods of time (currently not covered by the original regulation). 
+- Revised compliance timelines: The period within which federal agencies must transfer information has been shortened from six months post research conclusion to a maximum of three months. Agencies failing to meet this revised deadline will be subjected to automatic suspension of funding pending completion (an extension and reduction in the previous one-month timeframe). 
+DIRECTORY OF FEDERAL AGENCIES   
+National Science Foundation Amendment Information: NSF Award and Cooperative Agreement Numbers, Grant No./Grant Nos., etc. Relevant information for this amendment can be found in the following public records (73 FR at 52649):    
+- Federal Register Volume Number   
+- Date of Notice Publication  
+- Code(s) Listed/Cross References to Table Of Contents      
+- Agency Information Collection Activity Document number and submission record identifier, as applicable.

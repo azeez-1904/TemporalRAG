@@ -1,0 +1,25 @@
+AMENDED FEDERAL REGULATION (June 15, 1996): Modifications to Fitness-For-Duty Program Requirements
+
+ACTION: Notice of Amendment.
+
+ABSTRACT: The Nuclear Regulatory Commission (NRC) is amending its regulations governing fitness-for-duty (FFD) programs that are applicable to licensees who are authorized to construct or operate nuclear power reactors and to licensees authorized to possess, use, or transport formula quantities of strategic special nuclear material (SSNM). This rule change updates the fee structure for compliance with FFD program requirements.
+
+The annual random testing rate is now set at 75 percent instead of the previous allowance which permitted a reduction down to an annual rate equal to 50 percent, as per the original regulation dated January 5, 1994 (69 FR 283). In addition, licensees are required to submit quarterly incident reports related to occupational exposures and incidents involving SSNM.
+
+The deadline for providing annual FFD program compliance documentation has been extended from December 31st of each year to March 30th annually as a means to provide additional flexibility in record-keeping while ensuring timely submission of required documents by licensees, effective immediately upon publication.
+
+Furthermore, the NRC is introducing annual refresher training for all FFD program participants on emergency response procedures and material control measures specific to SSNM handling as a new requirement that will commence after this rule's finalization (expected within 90 days). This measure seeks to maintain high standards of safety, knowledge retention about the dangers associated with nuclear materials, and preparedness for potential occupational exposure emergencies.
+
+FINAL RULES: The full text reflecting these changes is as follows:
+
+Title: Modifications to Fitness-For-Duty Program Requirements
+
+(1) Annual random testing rate - Licensees are now required to submit annual documentation that 75 percent of their employees have been randomly tested for fitness, effective immediately upon publication. This is an increase from the previous regulation's allowance which permitted a reduction down to an annual rate equal to 50 percent (69 FR at 283).
+
+(2) Quarterly incident reports - Licensees must now provide quarterly written report on any occupational exposure incidents or SSNM handling accidents. This is in addition to the existing bi-annual reporting requirements for licensee internal safety audits and employee health checks related to radiation exposure (69 FR at 284).
+
+(3) Extended deadline - Licensees are granted an extended period of until March 30th each year instead of December 31st, as previously set forth in the original regulation dated January 5, 1994. This extension provides additional time for record-keeping and submission (69 FR at 285).
+
+(4) Annual refresher training - Licensees must ensure that all FFD program participants receive annual refresher training on emergency response procedures related to SSNM handling, effective six months following the finalization of this rule. This new requirement is designed to enhance safety standards and knowledge retention (69 FR at 286).
+
+The NRC hereby invites all interested licensees for commentary prior to making these changes permanent within a three-month review period from publication date, which will be announced upon final rule adoption.

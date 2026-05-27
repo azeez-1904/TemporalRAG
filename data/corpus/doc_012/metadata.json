@@ -1,0 +1,43 @@
+{
+  "doc_id": "doc_012",
+  "title": "Carbon tax",
+  "source": "wikipedia",
+  "article": "Carbon_tax",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2025-09-09",
+      "filename": "v1_2025-09-09.txt",
+      "supersedes": null,
+      "change_summary": "Wikipedia revision 1310352160"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2025-09-09",
+      "filename": "v2_2025-09-09.txt",
+      "supersedes": "v1",
+      "change_summary": "Wikipedia revision 1310422851"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2025-11-09",
+      "filename": "v3_2025-11-09.txt",
+      "supersedes": "v2",
+      "change_summary": "Wikipedia revision 1321180322"
+    },
+    {
+      "version_id": "v4",
+      "timestamp": "2026-03-23",
+      "filename": "v4_2026-03-23.txt",
+      "supersedes": "v3",
+      "change_summary": "Wikipedia revision 1344907187"
+    },
+    {
+      "version_id": "v5",
+      "timestamp": "2026-04-24",
+      "filename": "v5_2026-04-24.txt",
+      "supersedes": "v4",
+      "change_summary": "Wikipedia revision 1350882761"
+    }
+  ]
+}

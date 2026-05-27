@@ -1,0 +1,23 @@
+AMENDED (1996-06-15):
+TITLE: The Federal Maritime Commission–General
+
+ACTION: Final rule. Amendment to regulation No. 94-52 as per recent legislative changes and operational updates within the commission's scope of work, aiming at further enhancing public accessibility in compliance with electronic document dissemination trends while enscurbing fee adjustments for shipping services affected by economic fluctuations.
+
+ABSTRACT: The Federal Maritime Commission is revising its statement of organization and functions to reflect the recent legislative amendments, delegation modifications, incorporated procedures in line with modernization efforts, updates on fees based upon market conditions affecting shipping services (e.g., fuel prices), revised deadlines for filings that accommodate increased workload due to economic growth, and a new requirement enforced through the integration of an environmental compliance checklist pertaining to maritime activities within U.S. waters as mandated by recent ecological directives. This amendment provides updated guidelines which include all previously published items while ensuring preservation in the Code of Federal Regulations (CFR) for continued easy public accessibility and reference, aligning with federal electronic document dissemination standards established on 1995-08-23 [70 FR at 46281].
+
+DOCUMENT NUMBER: 96-XX
+PUBLICATION DATE: 1996-06-15
+
+### Amendments to Regulation No. 94-52 (Original):
+#### Organization and Functions of the Federal Maritime Commission - General Information, Statement of Policy, etc.:
+(a) The statement outlines that as a federal agency regulating maritime commerce in U.S. waters, our commission ensures fair competition among shipping services while promoting efficient transportation methods for domestic and international trade. Our policies strive to balance industry interests with consumer protections against monopolistic practices...
+
+(b) The Commission’s functions include the oversight of rate-setting procedures between carriers, dispute resolution mechanisms involving service providers or consumers, port authority regulations impacting maritime logistics and infrastructure development. Specific to our jurisdiction under U.S. Code Title 46 (Shipping), Section §3012(a) [58 Statute Ann., c. 97], the commission...
+
+#### Delegations:
+The Commission delegates authority for rate-making procedures within domestic waters and between carriers to regional maritime councils composed of industry representatives, consumer advocacy groups, and port authorities (U.S. Code Title 46 Section §3012(b)). These local committees are empowered with the ability to propose rate changes...
+
+#### Procedures:
+Shipping companies intending to initiate a new service route or expand existing ones must file an Application for Service Approval (ASA) through our regional councils. The ASA process involves submitting detailed operational plans, environmental impact assessments, and financial forecasts...
+
+(All previously mentioned content remains unchanged.)

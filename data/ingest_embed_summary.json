@@ -1,0 +1,36 @@
+{
+  "n_docs": 14,
+  "n_versions": 60,
+  "n_chunks": 744,
+  "n_embedded": 744,
+  "ingest_time_s": 10.5,
+  "embed_time_s": 517.1,
+  "vram_pre": [
+    {
+      "gpu": 0,
+      "free_mb": 3890.0,
+      "used_mb": 144.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ],
+  "vram_post": [
+    {
+      "gpu": 0,
+      "free_mb": 3890.0,
+      "used_mb": 144.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ]
+}

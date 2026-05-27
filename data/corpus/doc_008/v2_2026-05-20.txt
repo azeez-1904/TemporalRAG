@@ -1,0 +1,56 @@
+The global COVID-19 pandemic (also known as the coronavirus pandemic), was a worldwide pandemic stretching from 2019 until 2023. It was caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), beginning with an outbreak in Wuhan, China, in December 2019. It spread to other parts of Asia and then worldwide in early 2020. The World Health Organization (WHO) declared the outbreak a public health emergency of international concern (PHEIC) on 30 January 2020 and assessed it as having become a pandemic on 11 March. The WHO declared that the public health emergency caused by COVID-19 had ended in May 2023.
+
+COVID-19 symptoms range from asymptomatic to deadly, but most commonly include fever, sore throat, nocturnal cough, and fatigue. Transmission of the virus is often through airborne particles. Mutations have produced many strains (variants) with varying degrees of infectivity and virulence. COVID-19 vaccines were developed rapidly and deployed to the general public beginning in December 2020, made available through government and international programmes such as COVAX, aiming to provide vaccine equity. Treatments include novel antiviral drugs and symptom control. Common mitigation measures during the public health emergency included travel restrictions, lockdowns, business restrictions and closures, workplace hazard controls, mask mandates, quarantines, testing systems, and contact tracing of the infected.
+
+The pandemic caused severe social and economic disruption around the world, including the largest global recession since the Great Depression. Widespread supply shortages, including food shortages, were caused by supply chain disruptions and panic buying. Reduced human activity led to an unprecedented temporary decrease in pollution. Educational institutions and public areas were partially or fully closed in many jurisdictions, and many events were cancelled or postponed during 2020 and 2021. Telework became much more common for white-collar workers as the pandemic evolved. Misinformation circulated through social media and occasionally through mass media, and political tensions intensified. The pandemic raised issues of racial and geographic discrimination, health equity, and the balance between public health imperatives and individual rights.
+
+The disease has continued to circulate since 2023. By 2025, experts generally believed the pandemic to be over, having transitioned into the endemic phase. Different definitions of pandemics lead to different determinations of when they end. As of , COVID-19 has caused  confirmed deaths and 18.5 to 35.2million estimated deaths. The pandemic was the fifth-deadliest pandemic or epidemic in history.
+
+ Terminology 
+
+, Hubei, in 2020]]
+
+ Pandemic 
+
+In epidemiology, a pandemic is defined as "an epidemic occurring over a very wide area, crossing international boundaries, and usually affecting a large number of people". During the COVID-19 pandemic, as with other pandemics, the meaning of this term has been challenged.
+
+The end of a pandemic or other epidemic only rarely involves the total disappearance of a disease, and historically, much less attention has been given to defining the ends of epidemics than their beginnings. The ends of particular epidemics have been defined in a variety of ways, differing according to academic field, and differently based on location and social group. An epidemic's end can be considered a social phenomenon, not just a biological one.
+
+Time reported in March 2024 that expert opinions differ on whether COVID-19 is currently considered endemic or pandemic, and that the WHO continued to call the disease a pandemic on its website.
+
+ Virus names 
+
+During the initial outbreak in Wuhan, the virus and disease were commonly referred to as "coronavirus", "Wuhan coronavirus",Multiple sources:
+* 
+* 
+*  "the coronavirus outbreak" and the "Wuhan coronavirus outbreak", with the disease sometimes called "Wuhan pneumonia". In January 2020, the WHO recommended 2019-nCoV and 2019-nCoV acute respiratory disease as interim names for the virus and disease per 2015 international guidelines against using geographical locations (e.g. Wuhan, China), animal species, or groups of people in disease and virus names in part to prevent social stigma.Multiple sources:
+* 
+* 
+*  WHO finalised the official names COVID-19 and SARS-CoV-2 on 11 February 2020. WHO Director-General Tedros Ghebreyesus explained: COfor corona, VIfor virus, Dfor disease and 19 for when the outbreak was first identified (31 December 2019). WHO additionally uses "the COVID-19 virus" and "the virus responsible for COVID-19" in public communications.
+
+WHO named variants of concern and variants of interest using Greek letters. The initial practice of naming them according to where the variants were identified (e.g. Delta began as the "Indian variant") is no longer common. A more systematic naming scheme reflects the variant's PANGO lineage (e.g., Omicron's lineage is B.1.1.529) and is used for other variants.
+
+ Epidemiology 
+
+ Background 
+
+SARS-CoV-2 is a virus closely related to bat coronaviruses, pangolin coronaviruses, and SARS-CoV. The first known outbreak (the 2019–2020 COVID-19 outbreak in mainland China) started in Wuhan, Hubei, China, in December 2019. Many early cases were linked to people who had visited the Huanan Seafood Wholesale Market there, but it is possible that human-to-human transmission began earlier. Molecular clock analysis suggests that the first cases were likely to have been between October and November 2019.
+
+The scientific consensus is that the virus is most likely of a zoonotic origin, from bats or another closely related mammal.Multiple sources:
+* 
+* 
+* 
+*  While other explanations, such as speculations that SARS-CoV-2 was accidentally released from a laboratory, have been proposed, as of 2021 these were not sufficiently supported by evidence.
+
+ Cases 
+
+Official "case" counts refer to the number of people who have been tested for COVID-19 and whose test has been confirmed positive according to official protocols whether they experienced symptomatic disease. Due to the effect of sampling bias, studies which obtain a more accurate number by extrapolating from a random sample have consistently found that total infections considerably exceed the reported case counts. Many countries, early on, had official policies to not test those with only mild symptoms. The strongest risk factors for severe illness are obesity, complications of diabetes, anxiety disorders, and the total number of conditions.
+
+During the start of the COVID-19 pandemic, it was not clear whether young people were less likely to be infected, or less likely to develop symptoms and be tested. A retrospective cohort study in China found that children and adults were just as likely to be infected.
+
+Among more thorough studies, preliminary results from 9 April 2020 found that in Gangelt, the centre of a major infection cluster in Germany, 15 per cent of a population sample tested positive for antibodies. Screening for COVID-19 in pregnant women in New York City, and blood donors in the Netherlands, found rates of positive antibody tests that indicated more infections than reported. Seroprevalence-based estimates are conservative as some studies show that persons with mild symptoms do not have detectable antibodies.
+
+Initial estimates of the basic reproduction number (R0) for COVID-19 in January 2020 were between 1.4 and 2.5, but a subsequent analysis claimed that it may be about 5.7 (with a 95 per cent confidence interval of 3.8 to 8.9).
+
+In December 2021, the number of cases continued to climb due to several factors, including new COVID-19 variants. As of that 28December, 282,790,822 individuals worldwide had been confirmed as infected. , over 500&nbsp;million cases were confirmed globally. Most cases are unconfirmed, with the Institute for Health Metrics and Evaluation estimating the true number of cases as of early 2022 to be in the billions.
+

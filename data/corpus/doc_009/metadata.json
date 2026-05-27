@@ -1,0 +1,43 @@
+{
+  "doc_id": "doc_009",
+  "title": "General Data Protection Regulation",
+  "source": "wikipedia",
+  "article": "General_Data_Protection_Regulation",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2026-04-14",
+      "filename": "v1_2026-04-14.txt",
+      "supersedes": null,
+      "change_summary": "Wikipedia revision 1348881935"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2026-04-27",
+      "filename": "v2_2026-04-27.txt",
+      "supersedes": "v1",
+      "change_summary": "Wikipedia revision 1351326154"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2026-05-03",
+      "filename": "v3_2026-05-03.txt",
+      "supersedes": "v2",
+      "change_summary": "Wikipedia revision 1352262071"
+    },
+    {
+      "version_id": "v4",
+      "timestamp": "2026-05-03",
+      "filename": "v4_2026-05-03.txt",
+      "supersedes": "v3",
+      "change_summary": "Wikipedia revision 1352293540"
+    },
+    {
+      "version_id": "v5",
+      "timestamp": "2026-05-26",
+      "filename": "v5_2026-05-26.txt",
+      "supersedes": "v4",
+      "change_summary": "Wikipedia revision 1356164558"
+    }
+  ]
+}

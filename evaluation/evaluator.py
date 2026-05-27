@@ -7,11 +7,13 @@ four temporal intent types.
 
 import json
 import logging
+import sys
 from dataclasses import dataclass, field, asdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from core.change_analyzer import ChangeAnalyzer, SemanticDiff
 from core.document_store import DocumentStore, _parse_date
 from core.query_parser import QueryParser, TemporalIntent

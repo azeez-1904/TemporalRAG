@@ -1,0 +1,43 @@
+{
+  "doc_id": "doc_006",
+  "title": "Artificial intelligence",
+  "source": "wikipedia",
+  "article": "Artificial_intelligence",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2026-05-16",
+      "filename": "v1_2026-05-16.txt",
+      "supersedes": null,
+      "change_summary": "Wikipedia revision 1354458767"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2026-05-17",
+      "filename": "v2_2026-05-17.txt",
+      "supersedes": "v1",
+      "change_summary": "Wikipedia revision 1354542200"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2026-05-21",
+      "filename": "v3_2026-05-21.txt",
+      "supersedes": "v2",
+      "change_summary": "Wikipedia revision 1355446769"
+    },
+    {
+      "version_id": "v4",
+      "timestamp": "2026-05-26",
+      "filename": "v4_2026-05-26.txt",
+      "supersedes": "v3",
+      "change_summary": "Wikipedia revision 1356156438"
+    },
+    {
+      "version_id": "v5",
+      "timestamp": "2026-05-26",
+      "filename": "v5_2026-05-26.txt",
+      "supersedes": "v4",
+      "change_summary": "Wikipedia revision 1356156644"
+    }
+  ]
+}

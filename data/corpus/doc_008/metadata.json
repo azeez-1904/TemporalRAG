@@ -1,0 +1,43 @@
+{
+  "doc_id": "doc_008",
+  "title": "COVID-19 pandemic",
+  "source": "wikipedia",
+  "article": "COVID-19_pandemic",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2026-05-20",
+      "filename": "v1_2026-05-20.txt",
+      "supersedes": null,
+      "change_summary": "Wikipedia revision 1355240251"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2026-05-20",
+      "filename": "v2_2026-05-20.txt",
+      "supersedes": "v1",
+      "change_summary": "Wikipedia revision 1355240551"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2026-05-22",
+      "filename": "v3_2026-05-22.txt",
+      "supersedes": "v2",
+      "change_summary": "Wikipedia revision 1355596341"
+    },
+    {
+      "version_id": "v4",
+      "timestamp": "2026-05-26",
+      "filename": "v4_2026-05-26.txt",
+      "supersedes": "v3",
+      "change_summary": "Wikipedia revision 1356152988"
+    },
+    {
+      "version_id": "v5",
+      "timestamp": "2026-05-26",
+      "filename": "v5_2026-05-26.txt",
+      "supersedes": "v4",
+      "change_summary": "Wikipedia revision 1356189778"
+    }
+  ]
+}

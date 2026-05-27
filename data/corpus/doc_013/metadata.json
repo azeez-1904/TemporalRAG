@@ -1,0 +1,43 @@
+{
+  "doc_id": "doc_013",
+  "title": "Autonomous vehicle",
+  "source": "wikipedia",
+  "article": "Autonomous_vehicle",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2012-06-19",
+      "filename": "v1_2012-06-19.txt",
+      "supersedes": null,
+      "change_summary": "Wikipedia revision 498310594"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2020-05-31",
+      "filename": "v2_2020-05-31.txt",
+      "supersedes": "v1",
+      "change_summary": "Wikipedia revision 959941933"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2022-03-09",
+      "filename": "v3_2022-03-09.txt",
+      "supersedes": "v2",
+      "change_summary": "Wikipedia revision 1076060467"
+    },
+    {
+      "version_id": "v4",
+      "timestamp": "2023-03-29",
+      "filename": "v4_2023-03-29.txt",
+      "supersedes": "v3",
+      "change_summary": "Wikipedia revision 1147167426"
+    },
+    {
+      "version_id": "v5",
+      "timestamp": "2025-09-13",
+      "filename": "v5_2025-09-13.txt",
+      "supersedes": "v4",
+      "change_summary": "Wikipedia revision 1311033213"
+    }
+  ]
+}

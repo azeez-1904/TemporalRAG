@@ -1,0 +1,43 @@
+{
+  "doc_id": "doc_007",
+  "title": "Climate change policy",
+  "source": "wikipedia",
+  "article": "Climate_change_policy",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2010-03-10",
+      "filename": "v1_2010-03-10.txt",
+      "supersedes": null,
+      "change_summary": "Wikipedia revision 349013664"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2020-09-05",
+      "filename": "v2_2020-09-05.txt",
+      "supersedes": "v1",
+      "change_summary": "Wikipedia revision 976799585"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2022-07-07",
+      "filename": "v3_2022-07-07.txt",
+      "supersedes": "v2",
+      "change_summary": "Wikipedia revision 1096887011"
+    },
+    {
+      "version_id": "v4",
+      "timestamp": "2024-11-06",
+      "filename": "v4_2024-11-06.txt",
+      "supersedes": "v3",
+      "change_summary": "Wikipedia revision 1255807783"
+    },
+    {
+      "version_id": "v5",
+      "timestamp": "2025-02-22",
+      "filename": "v5_2025-02-22.txt",
+      "supersedes": "v4",
+      "change_summary": "Wikipedia revision 1277063617"
+    }
+  ]
+}

@@ -44,16 +44,38 @@
 
 ---
 
-## [Fill after corpus build]
+## 2026-05-27 — Corpus build + initial embed complete (partial)
 
-### Corpus statistics
+### Corpus statistics (14 docs complete, 20 synthetic generating)
 
-| Source | Docs | Versions | Total chars |
-|--------|------|----------|-------------|
-| Federal Register | | | |
-| Wikipedia | | | |
-| Synthetic | | | |
-| **Total** | | | |
+| Source | Docs | Versions | Chunks |
+|--------|------|----------|--------|
+| Federal Register | 5 | 15 | ~185 |
+| Wikipedia | 9 | 45 | ~559 |
+| Synthetic | 0 (generating) | — | — |
+| **Current total** | **14** | **60** | **744** |
+
+**Embedding:** 744/744 chunks embedded in 8.6 min (1.44 chunks/s via Ollama nomic-embed-text)
+
+**What worked:**
+- DocumentStore ingest: 14 docs, 60 versions, 744 chunks → SQLite in <5s
+- Temporal embedding: metadata header injection confirmed — query for 1994 doc correctly scores v1 highest
+- All 3 retrieval strategies smoke-tested successfully:
+  - `retrieve_current`: returns latest version chunks only
+  - `retrieve_at_time("1994-06-01")`: returns doc_002/v1 (1994-01-05) with superseded=True ✓
+  - `retrieve_across_versions`: returns one chunk per version with correct supersession flags ✓
+- QueryParser: 5/5 intent classification tests pass without LLM fallback
+
+**What didn't work / limitations:**
+- Wikipedia API returned recent revisions (days apart in 2026) for popular articles — AI, COVID, GDPR have low temporal diversity. Climate change policy (2010–2025) and Autonomous vehicles (2012–2025) are better.
+- Cryptocurrency_regulation returned 0 revisions from Wikipedia API → skipped (empty dir_015 created)
+- Federal Register API oldest query returned 1994 docs — date range 1994–1998 (v2/v3 LLM-generated)
+
+**Pending:**
+- [ ] Synthetic docs generating (20 docs × 3 versions, phi3:mini ~2.5h)
+- [ ] Query dataset generation (running in parallel, ~112 LLM calls)
+- [ ] Top-up ingest + embed for synthetic docs
+- [ ] Run all 4 experiments
 
 ---
 
