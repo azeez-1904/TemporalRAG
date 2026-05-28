@@ -1,0 +1,29 @@
+{
+  "doc_id": "doc_018",
+  "title": "Travel Reimbursement Policy",
+  "source": "synthetic",
+  "policy_focus": "business travel expense limits and submission deadlines",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2018-04-15",
+      "filename": "v1_2018-04-15.txt",
+      "supersedes": null,
+      "change_summary": "Original policy adopted"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2020-09-01",
+      "filename": "v2_2020-09-01.txt",
+      "supersedes": "v1",
+      "change_summary": "Annual policy revision with updated rates and requirements"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2022-06-01",
+      "filename": "v3_2022-06-01.txt",
+      "supersedes": "v2",
+      "change_summary": "Major policy overhaul with regulatory-driven changes"
+    }
+  ]
+}

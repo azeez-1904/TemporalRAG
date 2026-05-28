@@ -207,10 +207,16 @@ class ChangeAnalyzer:
 
     # ─── Supersession check ──────────────────────────────────────────────────
 
-    def find_superseded_content(self, chunk_content: str, doc_id: str) -> Optional[str]:
+    def find_superseded_content(
+        self, chunk_content: str, doc_id: str, threshold: float = 0.80
+    ) -> Optional[str]:
         """
         Given a chunk, check whether it has been superseded in a newer version.
         Returns the newer version_id if found, else None.
+
+        threshold: cosine similarity above which we consider the content still
+        present in the latest version (not superseded). 0.80 balances precision
+        vs. recall for incremental regulatory amendments; 0.85 is too strict.
         """
         latest = self.store.get_latest(doc_id)
         if not latest:
@@ -226,7 +232,7 @@ class ChangeAnalyzer:
             if emb is None:
                 continue
             sim = _cosine_sim(q_emb, emb)
-            if sim >= UNCHANGED_THRESH:
+            if sim >= threshold:
                 return None  # content still present in latest → not superseded
 
         # No matching chunk in latest → content has been superseded

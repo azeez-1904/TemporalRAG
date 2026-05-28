@@ -1,0 +1,31 @@
+**Cybersecurity Incident Response Policy - Major Update as of August 1, 2015**  
+*Effective Date: August 1, 2015*
+
+Purpose Statement   
+In recognition of the dynamic cyber threat landscape and evolving legal frameworks regarding data protection, this major update to our Cybersecurity Incident Response Policy (CIRP) aims at enhancing incident response capabilities while ensuring compliance with new regulations. This document reflects updated guidelines for responding effectively and efficiently within the institution's IT infrastructure following cyber incidents that may affect personal information of our clients or employees, as well as uphold regulatory reporting obligations.
+
+Policy Statement   
+The revised CIRP underscores a commitment to immediate action when faced with any security incident and stresses the importance of maintaining clear communication channels throughout an organization's response efforts for transparency purposes. This policy is in alignment with our dedication towards providing a secure environment that protects sensitive information, reduces risk exposure from cyber threats, ensures regulatory compliance, promotes continuous improvement and reinforces trust among all stakeholders within the institution's ecosystem.
+
+Policy Scope   
+This policy applies to:  
+- All levels of staff responsible for IT security management at our organization; including but not limited to Network Security Specialists (NSS), Information Technology Directors, Internal Auditors and Managers across all departments 
+- Our contracted cybersecurity vendors who provide services that are integral in managing the institution's digital infrastructure  
+- Third parties with access rights such as outsourced IT service providers or partners utilizing our systems for business purposes   
+- All internal and external stakeholders whose data may be affected by a security incident. 
+
+Policy Objectives   
+1) Strengthen institutional resilience to cyber threats through rapid response, mitigation, and reporting  
+2) Enhance communication with all parties involved for transparency in handling incidents  
+3) Ensure full compliance with new regulatory changes affecting data breaches involving personal information   
+4) Promote continuous improvement of the incident response framework through regular training sessions and audits 
+5) Reaffirm trust among stakeholders by demonstrating our commitment to safeguarding their digital assets  
+6) Align institutional policies with industry best practices for cybersecurity in a rapidly evolving landscape.   
+
+Policy Statement: Cybersecurity Incident Response Steps (Updated Procedure and Penalties):    
+1. Identification of an incident, immediate isolation to prevent further damage  
+2. Assessment by the assigned security team with support from cybersecurity vendors if required for complex incidents   
+3. Documenting details regarding: timeline, affected systems or data sets and potential impacts on clients' personal information (update this section)    
+4. Activation of our institutional incident response plan that includes notification to the appropriate internal stakeholders as well as external parties such as law enforcement if necessary  
+5. Coordination with third-party vendors for resolution and restoration efforts, including data recovery processes (add this section)   
+6. Communication of findings from investigations through regular briefing meetings held biweekly post-incident to review the effectiveness of our response activities in accordance with new regulatory requirements

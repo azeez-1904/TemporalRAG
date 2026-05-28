@@ -99,7 +99,7 @@ def run_experiment():
         # ── TemporalRAG currency check for OLD chunk ───────────────────────
         try:
             superseded_by = analyzer.find_superseded_content(
-                test_chunk_old.content, doc_id
+                test_chunk_old.content, doc_id, threshold=0.80
             )
             is_flagged_old = superseded_by is not None
             old_chunk_retrieved = RetrievedChunk(
@@ -143,7 +143,7 @@ def run_experiment():
         # ── TemporalRAG currency check for CURRENT chunk ──────────────────
         try:
             superseded_by_new = analyzer.find_superseded_content(
-                test_chunk_new.content, doc_id
+                test_chunk_new.content, doc_id, threshold=0.80
             )
             is_flagged_new = superseded_by_new is not None
             new_chunk_retrieved = RetrievedChunk(

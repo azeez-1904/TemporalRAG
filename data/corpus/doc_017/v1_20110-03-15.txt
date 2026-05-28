@@ -1,0 +1,21 @@
+Data Retention Policy (DRP)
+Effective Date: March 15, 2011
+
+I. Purpose Statement
+The purpose of this Data Retention Policy is to establish clear guidelines for the retention and secure deletion of electronic records within our institution in accordance with legal mandates, industry standards, and best practices aimed at protecting sensitive information while maintaining efficiency in data management processes. This policy ensures that documents are retained only as long as necessary to fulfill administrative or regulatory requirements before being responsibly disposed of, thereby reducing risk exposure from potential breaches and unnecessary storage costs.
+
+II. Scope
+This Data Retention Policy applies to all employees, contractors, volunteers, interns, affiliates, guests, and other individuals associated with our institution who handle electronic documents or have access to the document management system (DMS). It also extends to third-party service providers that we engage for data storage solutions.
+
+III. Document Retention Periods
+1. Financial Records: All financial records must be retained indefinitely as they are critical to ongoing compliance and audit processes, except where retention periods have been explicitly defined by applicable laws or regulations which may extend beyond the institution's data management lifecycle (e.g., tax filings).
+2. Contractual Agreements: Records of contractual agreements shall be retained for a minimum period of seven years post-termination as per standard legal requirements, unless otherwise mandated by governing bodies or specific clauses within the agreement itself. 
+3. Personnel Files (Excluding Confidential Information): Employee files are to be kept on file until retirement/separation from employment plus an additional two-year period for potential audits and disputes resolutions, with confidential information being subjected separately based on established privacy protocols under our Privacy Policy.
+4. Email Records: All business-related emails must be retained in the DMS for a minimum of three years or as prescribed by legal authorities when handling client communication records specifically related to financial transactions and sensitive data, after which they are subjected to secure deletion procedures outlined below. 
+5. Research Data Files (Excluding Personal Identifiable Information): Scholarly research files not containing personal identifiers must be retained for a period of five years following publication or completion date as per our institutional standards aligned with best practices and applicable academic guidelines, unless extended by specific grant agreements which dictate longer retention periods.
+
+IV. Deletion Procedures (Procedure)
+A document shall undergo the secure deletion process only after its designated retention period has lapsed or as legally mandated to do so sooner: 
+1. Identify and segregate documents due for disposal by consulting our institution's Retention Schedule matrix, which is regularly updated in compliance with legal requirements (Appendix A).
+2. Ensure that no individual rights are compromised during the deletion process as outlined under section II of this Policy on Confidential Information and Privacy Protection guidelines within our Institutional Compliance Framework. 
+3. Utilize DMS-approved data destruction services for physical copies to certify complete erasure, or where

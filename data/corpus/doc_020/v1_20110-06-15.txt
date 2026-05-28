@@ -1,0 +1,21 @@
+**Cybersecurity Incident Response Policy**  
+*Effective Date: June 15, 2011*
+
+Purpose Statement   
+This document establishes the guidelines and procedures for responding to cybersecurity incidents within our institution. The purpose of this policy is to ensure a rapid and effective response while complying with legal reporting obligations regarding data breaches affecting personal information, proprietary data, or critical infrastructure systems. 
+
+Scope  
+The scope of this Policy applies to all employees, contractors, consultants, students, visitors, clients, vendors/suppliers, agents and any other parties affiliated with our institution who may interact with digital resources provided by the organization. It also pertains to incidents that occur on or off-site but involve company data assets during work hours when employees are using their credentials for personal tasks related to the business (e.g., accessing corporate email from a mobile device).
+
+Reporting Timelines and Compliance Requirements  
+This policy requires immediate reporting of any cybersecurity incident that is suspected or confirmed, including but not limited to unauthorized access, malware infection, data leakage, phishing attempts, social engineering tactics leading to information disclosure, ransom demands (cyber extortion), and denial-of-service attacks. Employees must report any incidents that could potentially impact confidential or sensitive institutional assets within 24 hours of detection through the designated incident reporting channel provided below:
+
+Incident Reporting Contact Information  
+For urgent reports, call our Cybersecurity Incident Response Center (CIRC) at (123)-456-7890. For non-urgent issues or follow-up inquiries related to reported incidents, please contact the CIRC by email directly: circ@institutionname.org
+
+Procedures Section  
+The following procedures outline our Incident Response and Reporting Protocol (RPR): 
+1. Identify a suspected cybersecurity incident as soon as it is detected or reported through appropriate channels, including the CIRC hotline/email address mentioned above. Notify your direct supervisor immediately if this involves an employee-related issue within business hours and provide initial details of what you have observed: timeframe, nature of activity (e.g., malware infection), indicators that something is amiss such as unfamiliar user accounts or suspicious email attachments/links;
+2. Your direct supervisor should verify the reported incident with supporting evidence if possible and initiate a preliminary internal investigation to assess potential impacts on institutional assets, including but not limited to personal data of users (in compliance with applicable laws such as GDPR or CCPA), proprietary information, intellectual property rights, critical infrastructure systems;
+3. Employees directly involved in the incident are required to provide full cooperation during an internal investigation and may be asked by their supervisors/director(s) for technical details that will assist with assessing impacts on institutional assets or identifying possible entry points used by attackers (e.g., IP addresses, email headers);
+4. In consultation with the CIRC, senior management

@@ -1,0 +1,26 @@
+Data Retention Policy - May 1, 2015  
+Effective Date: June 30, 2015   
+Issued by: [Institution Name] Data Protection Officer.    
+Document Revision #Y (DRAFT) as of April 28, 2015      
+Copyright Notice: All rights reserved by [Institution Name]. Unauthorized copying or distribution is prohibited without prior written consent from the Data Protection Officer for this policy document  
+
+Data Retention Policy Revision - May 1, 2015   
+Effective Date: June 30, 2015    
+Issued by: [Institution Name] Data Protection Officer.       
+Document Revision #Y (DRAFT) as of April 28, 2015  
+Copyright Notice: All rights reserved by [Institution Name]. Unauthorized copying or distribution is prohibited without prior written consent from the Data Protection Officer for this policy document   
+
+**Policy Overview and Rationale (Updated Section):**    
+The purpose of our institution's data retention policy, as established on August 1, 2013, has remained steadfast in ensuring confidentiality, integrity, availability, and accountability for personal information. With the evolving landscape around digital privacy laws such as GDPR (General Data Protection Regulation) coming into effect within our operating jurisdiction on May 25, 2018, we have taken this opportunity to update our policy terms in compliance with these stringent regulations which significantly affect how personal data is managed.
+
+The updated retention periods for student records and research datasets are now set as follows: educational materials will be retained beyond the end of academic years by five years (from August 1, 2013 to July 31, 2018), while sensitive health information pertaining to patients is maintained confidentially for a period not exceeding seven years from data creation or last access date.
+   
+**Policy Draft Details: (Revised Section & Procedure Steps)**  
+We have reorganized our policy into clear, concise sections with updated procedure steps as follows:    
+1. Data Collection – Document the reasons for collecting personal information and obtain explicit consent where necessary. All data should be anonymized or pseudonymised when possible to enhance privacy protection during collection stages (Section 2).   
+2. Storage & Accessibility - Limit access privileges based on roles, utilizing secure databases with encryption technologies in place for safeguarding personal details; establish regular audits of data retention and disposal practices by appointed Data Stewards every quarterly basis (Section 3).    
+3. Retention – Set strict time frames aligned to the most recent legal guidelines as outlined above, ensuring prompt review or deletion post-retention period completion; document these times clearly in data inventory reports accessible only for authorized personnel within our institutional IT framework (Section 4).    
+   
+**Compliance Requirement: New Regulatory Change & Procedure Steps Update (New Section):**  
+As part of the GDPR mandates, we must ensure that personal data is not retained longer than necessary for its intended purpose. Any non-compliant storage practices discovered during our internal or third-party audits will be subjected to corrective actions as follows:    
+1.

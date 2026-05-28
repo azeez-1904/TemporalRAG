@@ -1,0 +1,29 @@
+{
+  "doc_id": "doc_016",
+  "title": "Remote Work Policy",
+  "source": "synthetic",
+  "policy_focus": "telecommuting eligibility and equipment allowances",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2019-02-15",
+      "filename": "v1_2019-02-15.txt",
+      "supersedes": null,
+      "change_summary": "Original policy adopted"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2021-07-01",
+      "filename": "v2_2021-07-01.txt",
+      "supersedes": "v1",
+      "change_summary": "Annual policy revision with updated rates and requirements"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2023-04-01",
+      "filename": "v3_2023-04-01.txt",
+      "supersedes": "v2",
+      "change_summary": "Major policy overhaul with regulatory-driven changes"
+    }
+  ]
+}

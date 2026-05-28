@@ -1,0 +1,29 @@
+{
+  "doc_id": "doc_022",
+  "title": "Employee Leave Policy",
+  "source": "synthetic",
+  "policy_focus": "sick leave accrual rates and FMLA procedures",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "2019-08-15",
+      "filename": "v1_2019-08-15.txt",
+      "supersedes": null,
+      "change_summary": "Original policy adopted"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2021-07-01",
+      "filename": "v2_2021-07-01.txt",
+      "supersedes": "v1",
+      "change_summary": "Annual policy revision with updated rates and requirements"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2023-10-01",
+      "filename": "v3_2023-10-01.txt",
+      "supersedes": "v2",
+      "change_summary": "Major policy overhaul with regulatory-driven changes"
+    }
+  ]
+}

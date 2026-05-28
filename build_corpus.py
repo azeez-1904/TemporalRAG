@@ -395,7 +395,7 @@ def generate_synthetic(doc_counter: int) -> list[str]:
         print(f"  Generating synthetic: {policy_name} → {doc_id}")
 
         # Generate v1 (circa 2018)
-        date_v1 = f"201{8 + (i % 3)}-{1 + (i % 12):02d}-15"
+        date_v1 = f"{2018 + (i % 3)}-{1 + (i % 12):02d}-15"
         prompt_v1 = (
             f"Write a formal institutional policy document titled '{policy_name}'.\n"
             f"Focus on: {policy_focus}.\n"

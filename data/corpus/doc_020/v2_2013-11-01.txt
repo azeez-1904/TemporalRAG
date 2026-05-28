@@ -1,0 +1,18 @@
+**Revised Cybersecurity Incident Response Policy**  
+*Effective Date: November 1, 2013*
+
+Purpose Statement   
+This document outlines updated and enhanced guidelines for responding to cybersecurity incidents within our institution. The purpose of this revised policy is not only to ensure a rapid and effective response but also to strengthen the security posture in accordance with evolving technological landscapes, legal reporting obligations regarding data breaches affecting personal information or proprietary data, as well as critical infrastructure systems. In line with recent incidents that have affected similar organizations globally, we are increasing our cybersecurity preparedness and response capabilities to avert such occurrences within our institution by at least 20%.
+
+Scope  
+The scope of this Policy applies not only to all employees but also extends to contractors, third-party service providers who have access to the organization's network or sensitive data. This includes any individual responsible for system management and maintenance as well as IT support staff. Our commitment is further extended by including a requirement that our Board of Directors annually reviews this Policy in consultation with cybersecurity experts, allowing us to remain current on best practices while staying ahead of potential threats.
+
+Policy Objectives   
+- To establish an immediate reporting mechanism for any suspected incident or breach within the institution's network infrastructure that has not been assessed yet by our IT department;  
+- To ensure timely and accurate communication with all relevant stakeholders, including affected individuals in case of a data breach involving personal information as mandated under local privacy laws. We aim to reduce response time from 48 hours post-detection (as per previous policy) down to within two business days;  
+- To maintain an updated inventory and classification system for all sensitive assets, which will be reviewed quarterly by the IT department or designated asset manager with a deadline extension of three months ahead due diligence time. This is crucial in limiting potential damage from incidents affecting our proprietary data;  
+- To maintain an evolving and comprehensive cybersecurity training program that includes simulations based on real threat scenarios, enhancing employee awareness to at least a 30% improvement annually (increasing the previous goal of annual mandatory basic security trainings). This will be conducted bi-annually for all new employees.
+
+Responsibilities  
+The Chief Information Security Officer (CISO) is responsible for coordinating and overseeing incident response activities as per this Policy, with immediate reporting to senior management when an incident occurs or is suspected; the CISO will also ensure that a full investigation follows promptly within 72 hours post-detection. In addition, IT personnel are required to maintain current knowledge of emerging threats and implement necessary security patches without fail after vendor notifications (previously every three months), with an extension up to six weeks wherein critical vulnerabilities can be addressed first due to prioritization requirements;  
+The Human Resources Department is tasked in communicating breach details, when applicable, directly or through the designated information officer. They will also ensure that all new hires undergo comprehensive cybersecurity training within two months

@@ -1,0 +1,24 @@
+Remote Work Policy Document  
+Purpose Statement    
+This majorly revised remote work policy is now effective as of April 1, 2023 and reflects our institution's continued commitment to providing flexible working arrangements while ensuring productivity, security, compliance with evolving regulations, and maintaining effective communication within the organization. This document has been updated in light of new technological advancements, changes in employee expectations, a recent cybersecurity incident that prompted stricter data protection measures, as well as amendments to industry-specific legislation affecting remote work practices.
+
+Scope    
+The policy applies to all full-time and part-time employees within the institution who are eligible for telecommuting based on their role and responsibilities, with specific roles now requiring physical presence in designated company facilities at least twice a month due to operational needs identified post system review. This update also includes provisions regarding virtual internships facilitated by our IT department using secure video conferencing tools approved following security audits as per the latest cybersecurity standards (refer Appendix A for acceptable software and hardware).
+
+Costs Associated with Telecommuting    
+The institution reserves the right to adjust telecommuting-related expenses, which now include an increased allowance of $50 monthly internet service cost due to enhanced security protocol requirements. The total stipend per employee for remote work is set at $720 annually (increased from previous policy's annual budget allocation), inclusive of a revised daily meal allowance now standing at $14, up from the prior limit and in line with market rates as determined by an external benefits consultant.
+
+Compliance Requirements    
+All employees are required to adhere strictly to our Institution-approved cybersecurity protocols when working remotely which includes regular security training sessions that must be completed quarterly, mandatory use of VPN for accessing institutional resources and a bi-annual review of home network security as prescribed in Appendix B.
+
+Procedure Steps    
+Employees seeking to engage or continue telecommuting should complete the following revised procedure steps: (1) submit an application through our online portal within two weeks prior of each work term, clearly stating their role and reason for requesting remote access; (2) undergo a security training refresher session conducted by IT specialists at least once every quarter to stay abreast with the latest cybersecurity practices – documented completion certificates are mandatory upon conclusion.
+
+Approval Process    
+The telecommuting application will be reviewed and authorized within one week after submission, taking into account operational requirements of roles identified as needing in-person presence at least twice a month (please see the updated role distribution chart provided). Approved employees are expected to initiate their remote work plan immediately following authorization.
+
+Resources Available    
+To facilitate telecommuting effectively and maintain seamless communication, approved employees will have access to: secure virtual private network connections for institutional resources; encrypted email accounts with limited functionalities as detailed in Appendix C; the IT department's recommended list of security software (updated biannually), including anti-virus programs, firew0rd protection and advanced malware detection tools.
+
+Facilities Available    
+The company will provide a secure home office setup approved by our facilities management team which includes ergonomic furniture as per the latest occupational health guidelines (refer

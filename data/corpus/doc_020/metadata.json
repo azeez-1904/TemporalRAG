@@ -1,0 +1,29 @@
+{
+  "doc_id": "doc_020",
+  "title": "Cybersecurity Incident Response Policy",
+  "source": "synthetic",
+  "policy_focus": "breach notification timelines and reporting requirements",
+  "versions": [
+    {
+      "version_id": "v1",
+      "timestamp": "20110-06-15",
+      "filename": "v1_20110-06-15.txt",
+      "supersedes": null,
+      "change_summary": "Original policy adopted"
+    },
+    {
+      "version_id": "v2",
+      "timestamp": "2013-11-01",
+      "filename": "v2_2013-11-01.txt",
+      "supersedes": "v1",
+      "change_summary": "Annual policy revision with updated rates and requirements"
+    },
+    {
+      "version_id": "v3",
+      "timestamp": "2015-08-01",
+      "filename": "v3_2015-08-01.txt",
+      "supersedes": "v2",
+      "change_summary": "Major policy overhaul with regulatory-driven changes"
+    }
+  ]
+}

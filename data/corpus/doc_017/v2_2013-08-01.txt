@@ -1,0 +1,19 @@
+Data Retention Policy Revision - August 1, 2013
+
+Effective Date: January 15, 2014  
+Issued by: [Institution Name] Data Protection Officer.   
+Revised and Updated in Accordance with Changes to Legal Mandates & Industry Standards on June 6, 2013.    
+Document Revision #X (DRAFT) as of August 5, 2013  
+Copyright Notice: All rights reserved by [Institution Name]. Unauthorized copying or distribution is prohibited without prior written consent from the Data Protection Officer for this policy document and any subsequent revisions.   
+Acknowledgment Letter Required - Please acknowledge receipt of this revised version, with comments on its adherence to current standards received by October 15, 2013.  
+Document Contributors: [Data Protection Officer's Name] and the Institutional Review Board (IRB).    
+Legal Compliance Status: This policy is in full compliance as of August 5, 2013 with all relevant legal mandates on data retention practices within our institution. The revised deadline for document acknowledgment has been extended to October 30, 2013 due to unforeseen delays caused by necessary IT system upgrades affecting policy implementation timelines and internal reviews as stated in the 'IT System Upgrade Impact Assessment Report' dated July 30, 2013.    
+Document Contributors: [Data Protection Officer's Name] (Director of Data Security), Dr. Jane Doe ([IRB Chairperson]), John Smith ([Legal Counsel]).   
+Policy Purpose Statement  
+The purpose of this revised and updated Data Retention Policy is to establish clear, concise guidelines for the retention and secure deletion (when necessary) or transferral in a compliant manner of electronic records within our institution. This policy has been amended following an analysis by [Data Protection Officer's Name] that identified areas requiring enhancement due to changes in legal mandates, industry standards, evolving technological landscapes and the need for improved efficiency in data management processes. The revised DRP aims at optimizing these aspects while ensuring maximum protection of sensitive information within our institutional framework as per [Jurisdiction] laws effective from June 1, 2013.
+
+Policy Scope  
+This Data Retention Policy applies to all electronic records (documents, emails, multimedia files) created or maintained by employees and contractors at the institution that could potentially contain sensitive information relevant for retention purposes as mandated by law enforcement, regulatory bodies, industry audits, court orders/subpoenas. This includes personal data of our customers pertaining to privacy laws such as GDPR (General Data Protection Regulation) effective from May 25, 2018 onwards with a specific focus towards international operations and partnerships that handle EU citizen's information.
+
+Policy Duration  
+The retention period for different types of electronic records will be adjusted according to the legal mandates as follows:
