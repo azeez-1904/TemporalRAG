@@ -5,27 +5,23 @@
 
 # TemporalRAG
 
-**Version-aware document intelligence for knowledge that evolves over time.**
-
-> Regulations change. Policies get revised. Standards are superseded. Standard AI search always gives you the latest version — TemporalRAG gives you the *right* version for any date you ask about.
+**Version-aware retrieval-augmented generation for versioned institutional documents.**
 
 ---
 
 ## What It Does
 
-Imagine you need to know what a regulation said in 2015. You ask an AI assistant. It searches its document store and gives you a fluent, confident answer — quoting the 2024 version of the document, not the 2015 one. You'd never know.
+Standard RAG systems retrieve exclusively from the latest document version, making them structurally unable to answer point-in-time historical queries or detect version-level changes. This failure mode is systematic: when all versions of a document are embedded into a shared vector space and ranked by similarity alone, the most recent version dominates retrieval because it is typically the longest and most topically dense. Earlier versions are effectively unreachable.
 
-This is the **temporal blindness problem** in Retrieval-Augmented Generation (RAG). Standard RAG systems embed all document versions into a shared vector space and rank by similarity alone. The latest version almost always scores highest because it is longest, most polished, and most topically dense. Historical versions get buried.
-
-**TemporalRAG fixes this** by treating document history as a first-class citizen:
+TemporalRAG extends RAG with a versioned document store, temporal metadata injection, and four intent-aware retrieval strategies:
 
 - Every chunk in the store carries a `valid_from` / `valid_until` timestamp pair.
 - Queries carry a `target_date` (parsed from natural language like *"as of January 1994"*).
 - The retriever **filters to the temporally valid window first**, then ranks by similarity.
-- A change analyzer computes semantic diffs between version pairs so the system can explain *what changed* between any two dates.
-- A trend analyzer assembles multi-version context so the system can describe *how* a policy evolved over time.
+- A change analyzer computes embedding-space semantic diffs between version pairs, producing structured change summaries across any two dates.
+- A trend analyzer assembles multi-version context to support longitudinal queries over the full document history.
 
-The result is a system that correctly answers historical, change-detection, and trend queries that a vanilla RAG pipeline cannot handle at all.
+The system is evaluated on four query types — point-in-time retrieval, change detection, currency checking, and trend analysis — each of which is structurally unanswerable by a vanilla RAG pipeline that lacks temporal metadata.
 
 ---
 
@@ -106,7 +102,7 @@ The result is a system that correctly answers historical, change-detection, and 
 | Generation model | phi3:mini via Ollama (~3.5–4.4 tok/s on this hardware) |
 | Inference backend | Ollama + llama.cpp with `-ngl 99` for Vulkan offload |
 
-No CUDA. No tensor cores. Everything runs on decade-old Maxwell GPUs under Vulkan.
+All inference runs under Vulkan via Ollama + llama.cpp; CUDA and tensor cores are not available on this hardware.
 
 ---
 
@@ -252,7 +248,7 @@ Trend Analysis — TemporalRAG vs Baseline
     Baseline     |████▋                                    |  0.094
 ```
 
-Trend analysis is where TemporalRAG's multi-version context provides the largest gain. The baseline cannot answer "how has this evolved?" because it only sees one version. TemporalRAG retrieves one representative chunk per version, assembles chronological context, and prompts the generator to synthesize a narrative arc across the full document history.
+Trend queries produce the largest relative improvement, as single-version retrieval provides no cross-temporal signal. TemporalRAG retrieves one representative chunk per version, assembles these in chronological order, and constructs a prompt that asks the generator to synthesize change trajectories across the full document history.
 
 ---
 
@@ -425,7 +421,7 @@ TemporalRAG is the third system in the NJIT IEEE Edge AI research series, all de
 | [PhaseRAG v3](https://github.com/azeez-1904/PhaseRAG-LegacyRAG-v3) | MLSys 2027 | CPU-GPU phase splitting for memory-constrained inference |
 | **TemporalRAG** (this repo) | ACL/EMNLP 2027 | Version-aware retrieval for evolving institutional documents |
 
-The core constraint across all four systems: no CUDA, no tensor cores, 4GB per GPU. Every design decision is made under that pressure. See the sibling repos for context on how the hardware shapes the architecture.
+All four systems operate under the same hardware constraint: 2× 4 GB Quadro K4200 GPUs with Vulkan-only inference, no CUDA, no tensor cores. This constraint directly shapes architectural decisions across the series. See sibling repositories for details on how memory pressure informs each system's design.
 
 ---
 
@@ -450,4 +446,4 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
-*Part of the NJIT IEEE Edge AI research series. Built on hardware from 2014. Results from 2026.*
+*Part of the NJIT IEEE Edge AI research series.*
