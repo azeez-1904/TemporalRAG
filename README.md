@@ -410,7 +410,7 @@ Separate prompt templates per intent. Point-in-time prompts instruct the model t
 
 ## Research Context
 
-TemporalRAG is the third system in the NJIT IEEE Edge AI research series, all developed under severe hardware constraints (2× 4GB Quadro K4200, Vulkan only):
+The following repositories document the full progression of this work:
 
 ### Research Series
 
@@ -446,4 +446,4 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
-*Part of the NJIT IEEE Edge AI research series.*
+
