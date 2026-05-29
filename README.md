@@ -1,7 +1,5 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)
-![arXiv](https://img.shields.io/badge/arXiv-preprint-red.svg)
-![Target Venue](https://img.shields.io/badge/Target-ACL%2FEMNLP%202027-green.svg)
 
 # TemporalRAG
 
@@ -87,6 +85,16 @@ The system is evaluated on four query types — point-in-time retrieval, change 
 - **Intent classification** — regex + phi3:mini cascade parses five temporal intent types and extracts target dates from natural language.
 - **VRAM-aware design** — runs entirely on 2× 4GB Quadro K4200 GPUs (Vulkan, no tensor cores) via Ollama + llama.cpp.
 - **Full result reproducibility** — all experiment outputs saved as JSON in `results/`; query dataset in `evaluation/query_dataset.json`.
+
+---
+
+## Novel Contributions
+
+1. **Point-in-time retrieval** — timestamp-filtered retrieval achieves 66.7% temporal accuracy vs 0% for standard RAG on historical queries; baseline is structurally unable to return non-latest versions.
+2. **Embedding-space semantic change detection** — pairwise cosine similarity matrix across version chunks identifies modified, removed, and added content; LLM-generated plain-language summaries for each pair.
+3. **Currency checking with zero false positives** — supersession detection achieves precision 1.0 and FPR 0.0; conservative by design, appropriate for compliance use cases where false alarms are costly.
+4. **Multi-version trend synthesis** — cross-version context assembly yields +70% ROUGE-1 and +137% entity overlap on evolution queries vs latest-only baseline.
+5. **Temporal metadata injection** — prepending `[Document: {title} | Version: {version_id} | Date: {timestamp}]` to each chunk before embedding encodes temporal provenance directly into vector representations without model fine-tuning.
 
 ---
 
@@ -358,7 +366,7 @@ TemporalRAG/
 │   └── exp4_trend.json
 │
 └── paper_notes/
-    └── TemporalRAG_draft.md     # Paper outline and section stubs (ACL/EMNLP 2027)
+    └── TemporalRAG_draft.md     # Paper outline and section stubs
 ```
 
 ---
@@ -420,12 +428,12 @@ The following repositories document the full progression of this work:
 
 ### Research Series
 
-| Repo | Venue | Focus |
-|------|-------|-------|
-| [LegacyRAG v1](https://github.com/azeez-1904/LegacyRAG) | Baseline | Original VRAM-aware RAG pipeline; ROUGE-L, BM25+dense hybrid |
-| [LegacyRAG v2](https://github.com/azeez-1904/LegacyRAG-v2-experiments) | IC2E 2026 | Speculative decoding and INT4/INT8 quantization benchmarks on legacy GPUs |
-| [PhaseRAG v3](https://github.com/azeez-1904/PhaseRAG-LegacyRAG-v3) | MLSys 2027 | CPU-GPU phase splitting for memory-constrained inference |
-| **TemporalRAG** (this repo) | ACL/EMNLP 2027 | Version-aware retrieval for evolving institutional documents |
+| Repo | Focus |
+|------|-------|
+| [LegacyRAG v1](https://github.com/azeez-1904/LegacyRAG) | Original VRAM-aware RAG pipeline; ROUGE-L, BM25+dense hybrid |
+| [LegacyRAG v2](https://github.com/azeez-1904/LegacyRAG-v2-experiments) | Speculative decoding and INT4/INT8 quantization benchmarks on legacy GPUs |
+| [PhaseRAG v3](https://github.com/azeez-1904/PhaseRAG-LegacyRAG-v3) | CPU-GPU phase splitting for memory-constrained inference |
+| **TemporalRAG** (this repo) | Version-aware retrieval for evolving institutional documents |
 
 All four systems operate under the same hardware constraint: 2× 4 GB Quadro K4200 GPUs with Vulkan-only inference, no CUDA, no tensor cores. This constraint directly shapes architectural decisions across the series. See sibling repositories for details on how memory pressure informs each system's design.
 
