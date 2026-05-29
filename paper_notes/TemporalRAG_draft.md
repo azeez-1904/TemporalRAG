@@ -32,7 +32,7 @@ Temporal question answering datasets (TimeQA, TempQuestions) focus on world-know
 ### 1.3 Contributions
 
 1. **TemporalRAG system**: a complete RAG architecture with four temporal retrieval strategies
-2. **Temporal corpus**: [X] public documents with [Y] versions spanning [Z] years (Federal Register + Wikipedia + synthetic)
+2. **Temporal corpus**: 22 public documents with 84 versions spanning 32 years (Federal Register + Wikipedia + synthetic)
 3. **Temporal embedding**: metadata injection approach that encodes version context into embedding vectors
 4. **Evaluation framework**: four experiments with 200 labeled queries covering all temporal intent types
 5. **Baseline comparison**: systematic comparison vs. standard RAG demonstrating 66.7% vs. 0% temporal accuracy on point-in-time queries, and 70% ROUGE-1 improvement on trend queries

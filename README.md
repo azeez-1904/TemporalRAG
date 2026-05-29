@@ -133,6 +133,8 @@ All inference runs under Vulkan via Ollama + llama.cpp; CUDA and tensor cores ar
 
 ### Experiment 1 — Point-in-Time Retrieval
 
+![Point-in-Time Retrieval](results/fig1_pointintime.png)
+
 **36 queries | 9.8 seconds (no LLM generation)**
 
 *Temporal accuracy: the fraction of queries where the top-retrieved chunk comes from the document version that was actually valid at the queried date. Baseline always returns the latest version, so it scores 0.000 on every historical query.*
@@ -171,6 +173,8 @@ Entity Overlap
 ---
 
 ### Experiment 2 — Change Detection
+
+![Change Magnitude Distribution](results/fig3_change_dist.png)
 
 **62 version pairs | 40 minutes (62 phi3:mini summaries)**
 
@@ -221,6 +225,8 @@ The system never cries wolf (precision=1.000), but misses most superseded chunks
 ---
 
 ### Experiment 4 — Trend Analysis
+
+![Trend Analysis](results/fig2_trend.png)
 
 **18 queries | 29 minutes (36 phi3:mini generation calls)**
 
