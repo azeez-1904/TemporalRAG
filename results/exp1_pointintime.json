@@ -1,0 +1,1616 @@
+{
+  "experiment": "exp1_point_in_time",
+  "timestamp": "2026-05-28T16:04:20.521595",
+  "vram_pre": [
+    {
+      "gpu": 0,
+      "free_mb": 3703.0,
+      "used_mb": 331.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ],
+  "vram_post": [
+    {
+      "gpu": 0,
+      "free_mb": 3703.0,
+      "used_mb": 331.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ],
+  "summary": {
+    "n_queries": 36,
+    "elapsed_s": 9.79,
+    "temporal_rag": {
+      "temporal_accuracy": {
+        "mean": 0.6667,
+        "median": 1.0,
+        "std": 0.4714,
+        "n": 36
+      },
+      "version_precision_at_1": {
+        "mean": 0.6667,
+        "median": 1.0,
+        "std": 0.4714,
+        "n": 36
+      },
+      "version_precision_at_3": {
+        "mean": 0.75,
+        "median": 1.0,
+        "std": 0.433,
+        "n": 36
+      },
+      "rouge_1": {
+        "mean": 0.4064,
+        "median": 0.3246,
+        "std": 0.2387,
+        "n": 36
+      },
+      "rouge_2": {
+        "mean": 0.1507,
+        "median": 0.0101,
+        "std": 0.2302,
+        "n": 36
+      },
+      "entity_overlap": {
+        "mean": 0.1103,
+        "median": 0.0,
+        "std": 0.1834,
+        "n": 36
+      }
+    },
+    "baseline": {
+      "temporal_accuracy": {
+        "mean": 0.0,
+        "median": 0.0,
+        "std": 0.0,
+        "n": 36
+      },
+      "version_precision_at_1": {
+        "mean": 0.0,
+        "median": 0.0,
+        "std": 0.0,
+        "n": 36
+      },
+      "rouge_1": {
+        "mean": 0.3407,
+        "median": 0.3301,
+        "std": 0.1206,
+        "n": 36
+      },
+      "rouge_2": {
+        "mean": 0.0565,
+        "median": 0.023,
+        "std": 0.1184,
+        "n": 36
+      },
+      "entity_overlap": {
+        "mean": 0.042,
+        "median": 0.0,
+        "std": 0.0886,
+        "n": 36
+      }
+    }
+  },
+  "results": [
+    {
+      "query_id": "q0003",
+      "query": "What was established by the final rule issued as of January 3, 1994?",
+      "target_date": "1994-01-03",
+      "doc_id": "doc_001",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.8125,
+        "rouge_2": 0.7021,
+        "entity_overlap": 0.4615,
+        "retrieve_time_s": 0.665,
+        "n_chunks": 2,
+        "scores": [
+          0.7434,
+          0.6895
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3333,
+        "rouge_2": 0.0638,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.122
+      }
+    },
+    {
+      "query_id": "q0004",
+      "query": "What was established by federal agencies in terms of transferring information to NTIS as per the policy or rule issued AS OF January 3rd, 1994?",
+      "target_date": "1994-01-03",
+      "doc_id": "doc_001",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.78,
+        "rouge_2": 0.6531,
+        "entity_overlap": 0.4615,
+        "retrieve_time_s": 0.128,
+        "n_chunks": 2,
+        "scores": [
+          0.8119,
+          0.7491
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.44,
+        "rouge_2": 0.0612,
+        "entity_overlap": 0.1333,
+        "retrieve_time_s": 0.129
+      }
+    },
+    {
+      "query_id": "q0011",
+      "query": "What changes did the Nuclear Regulatory Commission (NRC) implement in its fitness-for-duty program requirements as of January 5, 1994?",
+      "target_date": "1994-01-05",
+      "doc_id": "doc_002",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.7333,
+        "rouge_2": 0.5085,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.131,
+        "n_chunks": 3,
+        "scores": [
+          0.8073,
+          0.7861,
+          0.7679
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.6833,
+        "rouge_2": 0.4237,
+        "entity_overlap": 0.3636,
+        "retrieve_time_s": 0.121
+      }
+    },
+    {
+      "query_id": "q0012",
+      "query": "What was the policy on this matter in 1994? Question: What amendments did the Nuclear Regulatory Commission make to its fitness-for-duty program",
+      "target_date": "1994-01-05",
+      "doc_id": "doc_002",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.5,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.124,
+        "n_chunks": 3,
+        "scores": [
+          0.7848,
+          0.7624,
+          0.7521
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.148
+      }
+    },
+    {
+      "query_id": "q0019",
+      "query": "As of January 5, 1decade ago (1994), what were the Freedom of Information Regulations amended to reflect by the FDA?",
+      "target_date": "1994-01-05",
+      "doc_id": "doc_003",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.75,
+        "rouge_2": 0.3559,
+        "entity_overlap": 0.4,
+        "retrieve_time_s": 0.13,
+        "n_chunks": 3,
+        "scores": [
+          0.7838,
+          0.7802,
+          0.6997
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.4167,
+        "rouge_2": 0.0169,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.122
+      }
+    },
+    {
+      "query_id": "q0020",
+      "query": "What were the Freedom of Information Regulations amended by the FDA as of January 5, 1994?",
+      "target_date": "1994-01-05",
+      "doc_id": "doc_003",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.7727,
+        "rouge_2": 0.4154,
+        "entity_overlap": 0.5455,
+        "retrieve_time_s": 0.086,
+        "n_chunks": 3,
+        "scores": [
+          0.7959,
+          0.7912,
+          0.7173
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3788,
+        "rouge_2": 0.0308,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.121
+      }
+    },
+    {
+      "query_id": "q0027",
+      "query": "What was the Corporation for National and Community Service's policy or rule regarding its grantmaking programs as of January 7, 1994?",
+      "target_date": "1994-01-07",
+      "doc_id": "doc_004",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.7937,
+        "rouge_2": 0.6129,
+        "entity_overlap": 0.5263,
+        "retrieve_time_s": 0.114,
+        "n_chunks": 3,
+        "scores": [
+          0.8123,
+          0.7678,
+          0.7488
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3968,
+        "rouge_2": 0.0323,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.131
+      }
+    },
+    {
+      "query_id": "q0028",
+      "query": "What was the Corporation for National and Community Service's policy or rule regarding its grantmaking programs as of January 7, 1994?",
+      "target_date": "1994-01-07",
+      "doc_id": "doc_004",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.6582,
+        "rouge_2": 0.4615,
+        "entity_overlap": 0.5263,
+        "retrieve_time_s": 0.128,
+        "n_chunks": 3,
+        "scores": [
+          0.8123,
+          0.7678,
+          0.7488
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3544,
+        "rouge_2": 0.0256,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.137
+      }
+    },
+    {
+      "query_id": "q0035",
+      "query": "What was the Federal Maritime Commission's action regarding its statement of organization and functions as of January 7, 1994?",
+      "target_date": "1994-01-07",
+      "doc_id": "doc_005",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.7321,
+        "rouge_2": 0.3091,
+        "entity_overlap": 0.1429,
+        "retrieve_time_s": 0.136,
+        "n_chunks": 3,
+        "scores": [
+          0.7944,
+          0.7499,
+          0.746
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v3",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3393,
+        "rouge_2": 0.0182,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.107
+      }
+    },
+    {
+      "query_id": "q0036",
+      "query": "What was the Federal Maritime Commission's action regarding its statement of organization and functions as of January 7, 1994?",
+      "target_date": "1994-01-07",
+      "doc_id": "doc_005",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.7727,
+        "rouge_2": 0.3953,
+        "entity_overlap": 0.1429,
+        "retrieve_time_s": 0.139,
+        "n_chunks": 3,
+        "scores": [
+          0.7944,
+          0.7499,
+          0.746
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v3",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3864,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.115
+      }
+    },
+    {
+      "query_id": "q0043",
+      "query": "What was the state of research and development in artificial intelligence as of May 16, 2026?",
+      "target_date": "2026-05-16",
+      "doc_id": "doc_006",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.3684,
+        "rouge_2": 0.0213,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.124,
+        "n_chunks": 3,
+        "scores": [
+          0.7715,
+          0.7706,
+          0.7542
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3474,
+        "rouge_2": 0.0213,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.121
+      }
+    },
+    {
+      "query_id": "q0044",
+      "query": "What was the state of artificial intelligence (AI) policy or rule as of May 16, 2026?",
+      "target_date": "2026-05-16",
+      "doc_id": "doc_006",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.369,
+        "rouge_2": 0.0482,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.15,
+        "n_chunks": 3,
+        "scores": [
+          0.7586,
+          0.7509,
+          0.7422
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.369,
+        "rouge_2": 0.0482,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.126
+      }
+    },
+    {
+      "query_id": "q0051",
+      "query": "What was the status of climate change policy in Wikipedia's article as of March 10, 2010?",
+      "target_date": "2010-03-10",
+      "doc_id": "doc_007",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.3119,
+        "rouge_2": 0.0463,
+        "entity_overlap": 0.1176,
+        "retrieve_time_s": 0.127,
+        "n_chunks": 3,
+        "scores": [
+          0.7887,
+          0.6707,
+          0.6501
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.2936,
+        "rouge_2": 0.0648,
+        "entity_overlap": 0.125,
+        "retrieve_time_s": 0.126
+      }
+    },
+    {
+      "query_id": "q0052",
+      "query": "Question: What was the status of climate change policy in various countries as of March 10, 2010?\n\nA",
+      "target_date": "2010-03-10",
+      "doc_id": "doc_007",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.5,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.124,
+        "n_chunks": 3,
+        "scores": [
+          0.7491,
+          0.6785,
+          0.6738
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.142
+      }
+    },
+    {
+      "query_id": "q0059",
+      "query": "What was the status of COVID-19 policies or rules as of May 20, 2026?",
+      "target_date": "2026-05-20",
+      "doc_id": "doc_008",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v5",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 0.0,
+        "rouge_1": 0.2205,
+        "rouge_2": 0.0079,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.125,
+        "n_chunks": 3,
+        "scores": [
+          0.7674,
+          0.7408,
+          0.7349
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3543,
+        "rouge_2": 0.0476,
+        "entity_overlap": 0.2222,
+        "retrieve_time_s": 0.108
+      }
+    },
+    {
+      "query_id": "q0060",
+      "query": "What was the status of COVID-19 policies or rules globally as of May 20, 2026?",
+      "target_date": "2026-05-20",
+      "doc_id": "doc_008",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v5",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.1585,
+        "rouge_2": 0.0123,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.141,
+        "n_chunks": 3,
+        "scores": [
+          0.7541,
+          0.7503,
+          0.7452
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.2561,
+        "rouge_2": 0.0247,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.116
+      }
+    },
+    {
+      "query_id": "q0067",
+      "query": "What was the General Data Protection Regulation (GDPR) as of April 14, 2026?",
+      "target_date": "2026-04-14",
+      "doc_id": "doc_009",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 0.0,
+        "rouge_1": 0.1594,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.133,
+        "n_chunks": 3,
+        "scores": [
+          0.7668,
+          0.7466,
+          0.7429
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3333,
+        "rouge_2": 0.0588,
+        "entity_overlap": 0.1176,
+        "retrieve_time_s": 0.119
+      }
+    },
+    {
+      "query_id": "q0068",
+      "query": "What was the policy on this matter in 2026? Question: What is the General Data Protection Regulation (GDPR) and what are its main goals as of Ap",
+      "target_date": "2026-04-14",
+      "doc_id": "doc_009",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v5",
+          "v1",
+          "v3"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.161,
+        "n_chunks": 3,
+        "scores": [
+          0.7596,
+          0.7365,
+          0.7099
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v3"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.147
+      }
+    },
+    {
+      "query_id": "q0075",
+      "query": "As of November 8, 2025, what was the status of net neutrality in the United States?",
+      "target_date": "2025-11-08",
+      "doc_id": "doc_010",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.3958,
+        "rouge_2": 0.0851,
+        "entity_overlap": 0.1111,
+        "retrieve_time_s": 0.134,
+        "n_chunks": 3,
+        "scores": [
+          0.8221,
+          0.8086,
+          0.7882
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3958,
+        "rouge_2": 0.0851,
+        "entity_overlap": 0.1111,
+        "retrieve_time_s": 0.102
+      }
+    },
+    {
+      "query_id": "q0076",
+      "query": "What was the status of net neutrality in the United States as of November 8, 2025?",
+      "target_date": "2025-11-08",
+      "doc_id": "doc_010",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.3793,
+        "rouge_2": 0.0877,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.132,
+        "n_chunks": 3,
+        "scores": [
+          0.8194,
+          0.8099,
+          0.788
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3793,
+        "rouge_2": 0.0877,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.1
+      }
+    },
+    {
+      "query_id": "q0083",
+      "query": "What was the status of facial recognition technology policy or regulation in Japan as of January 25, 2026?",
+      "target_date": "2026-01-26",
+      "doc_id": "doc_011",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.3158,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.152,
+        "n_chunks": 3,
+        "scores": [
+          0.7936,
+          0.782,
+          0.7723
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.2982,
+        "rouge_2": 0.0357,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.112
+      }
+    },
+    {
+      "query_id": "q0084",
+      "query": "What was the status or policy regarding facial recognition systems at Morinomiya Station as of January 26, 2026?",
+      "target_date": "2026-01-26",
+      "doc_id": "doc_011",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.2917,
+        "rouge_2": 0.0704,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.135,
+        "n_chunks": 3,
+        "scores": [
+          0.7926,
+          0.7688,
+          0.7684
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.2778,
+        "rouge_2": 0.0986,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.116
+      }
+    },
+    {
+      "query_id": "q0091",
+      "query": "What was the policy on this matter in 2025? Question: What was the status of carbon tax policies or rules in Russia as of September 9, 2decade a",
+      "target_date": "2025-09-09",
+      "doc_id": "doc_012",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.164,
+        "n_chunks": 3,
+        "scores": [
+          0.7645,
+          0.7604,
+          0.7497
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.131
+      }
+    },
+    {
+      "query_id": "q0092",
+      "query": "What was the policy on this matter in 2025? What was the status of carbon tax policy or regulations in Russia as of September 9, 2decade after their initial proposal?",
+      "target_date": "2025-09-09",
+      "doc_id": "doc_012",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.3333,
+        "rouge_2": 0.0141,
+        "entity_overlap": 0.25,
+        "retrieve_time_s": 0.166,
+        "n_chunks": 3,
+        "scores": [
+          0.775,
+          0.7661,
+          0.762
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.375,
+        "rouge_2": 0.0563,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.136
+      }
+    },
+    {
+      "query_id": "q0099",
+      "query": "What was the policy on this matter in 2012? Question: What were the policy or regulatory considerations for autonomous vehicles in place as of J",
+      "target_date": "2012-06-19",
+      "doc_id": "doc_013",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v3"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.135,
+        "n_chunks": 3,
+        "scores": [
+          0.7531,
+          0.6999,
+          0.6842
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.132
+      }
+    },
+    {
+      "query_id": "q0100",
+      "query": "What were the regulations or guidelines for autonomous vehicles in place as of June 19, 2012?",
+      "target_date": "2012-06-19",
+      "doc_id": "doc_013",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.2308,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.103,
+        "n_chunks": 3,
+        "scores": [
+          0.7697,
+          0.7158,
+          0.7121
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v5",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.1538,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.113
+      }
+    },
+    {
+      "query_id": "q0107",
+      "query": "What was the policy or rule regarding electronic health records (EHRs) as of March 5, 2decu6, 2026?",
+      "target_date": "2026-03-05",
+      "doc_id": "doc_014",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.7971,
+        "rouge_2": 0.6176,
+        "entity_overlap": 0.2857,
+        "retrieve_time_s": 0.143,
+        "n_chunks": 3,
+        "scores": [
+          0.7959,
+          0.7627,
+          0.7624
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.7971,
+        "rouge_2": 0.6176,
+        "entity_overlap": 0.2857,
+        "retrieve_time_s": 0.153
+      }
+    },
+    {
+      "query_id": "q0108",
+      "query": "What was the policy on this matter in 2026? Question: What was the state of electronic health records (EHRs) policy or rule as of March 5, 2self",
+      "target_date": "2026-03-05",
+      "doc_id": "doc_014",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v5",
+          "v1",
+          "v3"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.152,
+        "n_chunks": 3,
+        "scores": [
+          0.7502,
+          0.7474,
+          0.7381
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.5,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.143
+      }
+    },
+    {
+      "query_id": "q0115",
+      "query": "**Question: What was the effective date of the Student Financial Aid Policy as of January 15, 2018?*",
+      "target_date": "2018-01-15",
+      "doc_id": "doc_015",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 0.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.135,
+        "n_chunks": 3,
+        "scores": [
+          0.7688,
+          0.7506,
+          0.7444
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.106
+      }
+    },
+    {
+      "query_id": "q0116",
+      "query": "What was the policy on this matter in 2018? **Question: What was outlined in the Student Financial Aid Policy regarding tuition fee reimbursemen",
+      "target_date": "2018-01-15",
+      "doc_id": "doc_015",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v1",
+          "v1",
+          "v1"
+        ],
+        "top_version": "v1",
+        "temporal_accuracy": 1.0,
+        "version_precision_at_1": 1.0,
+        "version_precision_at_3": 1.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.127,
+        "n_chunks": 3,
+        "scores": [
+          0.8029,
+          0.8009,
+          0.7592
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.25,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.126
+      }
+    },
+    {
+      "query_id": "q0123",
+      "query": "What was outlined in the Remote Work Policy Document of February 15, 2019?",
+      "target_date": "2019-02-15",
+      "doc_id": "doc_016",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 0.0,
+        "rouge_1": 0.1556,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.107,
+        "n_chunks": 3,
+        "scores": [
+          0.7373,
+          0.7292,
+          0.7261
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.2222,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.096
+      }
+    },
+    {
+      "query_id": "q0124",
+      "query": "What was the Remote Work Policy as of February 15, 2019?",
+      "target_date": "2019-02-15",
+      "doc_id": "doc_016",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 0.0,
+        "rouge_1": 0.1042,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.094,
+        "n_chunks": 3,
+        "scores": [
+          0.7603,
+          0.7367,
+          0.734
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v3",
+          "v5",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.2292,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.103
+      }
+    },
+    {
+      "query_id": "q0131",
+      "query": "As of March 15, 2010, what was the status or purpose of the Data Retention Policy within an institution?",
+      "target_date": "2010-03-15",
+      "doc_id": "doc_017",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 0.0,
+        "rouge_1": 0.34,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.122,
+        "n_chunks": 3,
+        "scores": [
+          0.6885,
+          0.6834,
+          0.6808
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3,
+        "rouge_2": 0.0612,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.129
+      }
+    },
+    {
+      "query_id": "q0132",
+      "query": "As of March 15, 2010, what was the status or purpose statement for the Data Retention Policy that would have been in effect by its effective date on March 15, 2011?",
+      "target_date": "2010-03-15",
+      "doc_id": "doc_017",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 0.0,
+        "rouge_1": 0.1711,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.156,
+        "n_chunks": 3,
+        "scores": [
+          0.7138,
+          0.7098,
+          0.699
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v3"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.2632,
+        "rouge_2": 0.0133,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.151
+      }
+    },
+    {
+      "query_id": "q0139",
+      "query": "What was the purpose of the Travel Reimbursement Policy (TRP) as established by XYZ Institution in April 2018?",
+      "target_date": "2018-04-15",
+      "doc_id": "doc_018",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 0.0,
+        "rouge_1": 0.0962,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.135,
+        "n_chunks": 3,
+        "scores": [
+          0.7157,
+          0.7127,
+          0.7092
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3269,
+        "rouge_2": 0.0196,
+        "entity_overlap": 0.1538,
+        "retrieve_time_s": 0.129
+      }
+    },
+    {
+      "query_id": "q0140",
+      "query": "What was the purpose of the Travel Reimbursement Policy (TRP) as of April 15, 2018?",
+      "target_date": "2018-04-15",
+      "doc_id": "doc_018",
+      "ground_truth_version": "v1",
+      "temporal_rag": {
+        "retrieved_versions": [
+          "v3",
+          "v3",
+          "v3"
+        ],
+        "top_version": "v3",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "version_precision_at_3": 0.0,
+        "rouge_1": 0.125,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.123,
+        "n_chunks": 3,
+        "scores": [
+          0.7501,
+          0.7361,
+          0.7351
+        ]
+      },
+      "baseline": {
+        "retrieved_versions": [
+          "v5",
+          "v5",
+          "v5"
+        ],
+        "top_version": "v5",
+        "temporal_accuracy": 0.0,
+        "version_precision_at_1": 0.0,
+        "rouge_1": 0.3125,
+        "rouge_2": 0.0213,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.13
+      }
+    }
+  ]
+}

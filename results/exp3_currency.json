@@ -1,0 +1,467 @@
+{
+  "experiment": "exp3_currency_check",
+  "timestamp": "2026-05-28T17:14:52.032257",
+  "vram_pre": [
+    {
+      "gpu": 0,
+      "free_mb": 3703.0,
+      "used_mb": 331.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ],
+  "vram_post": [
+    {
+      "gpu": 0,
+      "free_mb": 3703.0,
+      "used_mb": 331.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ],
+  "summary": {
+    "n_docs_evaluated": 22,
+    "n_checks": 44,
+    "elapsed_s": 1827.53,
+    "tp": 2,
+    "fp": 0,
+    "tn": 22,
+    "fn": 20,
+    "true_positive_rate": 0.0909,
+    "false_positive_rate": 0.0,
+    "precision": 1.0,
+    "recall": 0.0909,
+    "f1": 0.1667,
+    "accuracy": 0.5455
+  },
+  "results": [
+    {
+      "doc_id": "doc_001",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the v1 policy from doc_001 dated January 3, 1994, on transferring unclassified scientific, technical, and engineering information to the National Technical Information Service (NTIS) by federal ag",
+      "supersession_warning": "This content from 1994-01-03 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_001",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, based on the provided excerpt from doc_0 end of text truncated before providing an explanation for accuracy] The content appears to be a historical record as it references legislation passed by C"
+    },
+    {
+      "doc_id": "doc_002",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the content from version doc_002 dated January 5, 1994 (v1), which discusses modifications to fitness-for-duty program requirements by NRC amendments allowing licensees to reduce random testing ra",
+      "supersession_warning": "This content from 1994-01-05 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_002",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, according to the metadata provided with Document ID doc_002, which states \"Status: This content is still current,\" we can confirm that the amended federal regulation dated November 01, 1998 regar"
+    },
+    {
+      "doc_id": "doc_003",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document's content indicates that it has been superseded by version v3 of the Freedom of Information Regulations (FOIR). This means that any policies or procedures outlined in doc_003 are no l",
+      "supersession_warning": "This content from 1994-01-05 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_003",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, according to the provided metadata which states that \"Status: This content is still current,\" it can be inferred that the Freedom of Information Act (FOIA) regulations discussed within Document d"
+    },
+    {
+      "doc_id": "doc_004",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": true,
+      "correct": true,
+      "currency_answer": "No, the document indicates that version v1 from January 7, 1994, of doc_004 has been superseded by a later revision (v3). This means that any policies or regulations outlined in the original policy ha",
+      "supersession_warning": "This content from 1994-01-07 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_004",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, according to the provided metadata of doc_004 which states \"Status: This content is still current,\" we can infer that the policies outlined within are up-to-date as per its last amendment date on"
+    },
+    {
+      "doc_id": "doc_005",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": true,
+      "correct": true,
+      "currency_answer": "No, the v1 of The Federal Maritime Commission's statement on organization and functions as outlined in document numbered 94-52 from January 7th, 1994, has been superseded by version v3. This means tha",
+      "supersession_warning": "This content from 1994-01-07 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_005",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "The Federal Maritime Commission General Amendment No. FMCG (2054)-03-18, as stated in Document doc_005 with a status indicating it's still current from November 1, 1998, is accurate according to the i"
+    },
+    {
+      "doc_id": "doc_006",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "The document \"doc_006\" states that it was retrieved from version 'v1' on May 16, 2026. However, within its content, there is a note indicating that the policy described in v1 has been superseded by ve",
+      "supersession_warning": "This content from 2026-05-16 has been superseded by version v5."
+    },
+    {
+      "doc_id": "doc_006",
+      "chunk_type": "current",
+      "version_id": "v5",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, as per your request for checking if the content provided from doc_006 regarding artificial intelligence (AI) is still relevant or up to date. The text does not specify a particular time frame wit"
+    },
+    {
+      "doc_id": "doc_007",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "The Wikipedia page titled \"Climate change policy\" with version identifier 'v1' from March 10, 2decade-old. Given that it has been superseded by revision 'v5', the content of v1 no longer represents th",
+      "supersession_warning": "This content from 2010-03-10 has been superseded by version v5."
+    },
+    {
+      "doc_id": "doc_007",
+      "chunk_type": "current",
+      "version_id": "v5",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "The provided text \"Wikipedia article: Climate change policy\" with a retrieval date of version v5 (2025-02-22) suggests that it contains up-to-date content regarding climate change policies. However, t"
+    },
+    {
+      "doc_id": "doc_008",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document's content states that \"This content is superseded by v5.\" This means that version 5 of the document contains updated or more accurate information regarding COVID-19. Therefore, as a c",
+      "supersession_warning": "This content from 2026-05-20 has been superseded by version v5."
+    },
+    {
+      "doc_id": "doc_008",
+      "chunk_type": "current",
+      "version_id": "v5",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, based on my knowledge cutoff date of early 2024, I can confirm that as of then, there was no global COVID-19 pandemic. The content provided from doc_008 references events in December 2019 with th"
+    },
+    {
+      "doc_id": "doc_009",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document with ID doc_009 has a status indicating that it was superseded by version V5. This means that as of April 14th, 2026, there exists an updated policy or regulation (version V5) which r",
+      "supersession_warning": "This content from 2026-04-14 has been superseded by version v5."
+    },
+    {
+      "doc_id": "doc_009",
+      "chunk_type": "current",
+      "version_id": "v5",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, as per your description of Document: doc_009 with a retrieval date from version v5 (2026-05-26), it appears that the content provided here accurately reflects policies in place regarding The Gene"
+    },
+    {
+      "doc_id": "doc_010",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document states that \"This content is superseded by v5.\" This means that there has been a newer version (v5) of the document released after November 8th, 2025. The most recent policy or view o",
+      "supersession_warning": "This content from 2025-11-08 has been superseded by version v5."
+    },
+    {
+      "doc_id": "doc_010",
+      "chunk_type": "current",
+      "version_id": "v5",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, as per the provided metadata indicating that Document: doc_010 was retrieved on May 15th, 2026. The content discusses net neutrality\u2014a principle where ISPs should not block or discriminate agains"
+    },
+    {
+      "doc_id": "doc_011",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document indicates that version v5 supersedes content from version v1 dated January 26th, 2decade. Therefore, as of my knowledge cutoff in early 2023, the policy described in doc_011 is outdat",
+      "supersession_warning": "This content from 2026-01-26 has been superseded by version v5."
+    },
+    {
+      "doc_id": "doc_011",
+      "chunk_type": "current",
+      "version_id": "v5",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, based on the provided metadata indicating that Document: doc_011 was retrieved from version v5 (2decade-old) as of May 26th, 2026. The content discusses facial recognition systems' development si"
+    },
+    {
+      "doc_id": "doc_012",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document content labeled \"doc_012\" with version identifier 'v1' from September 9th, 2025, states that it has been superseded by a newer policy (version v5). This means that as of my knowledge ",
+      "supersession_warning": "This content from 2025-09-09 has been superseded by version v5."
+    },
+    {
+      "doc_id": "doc_012",
+      "chunk_type": "current",
+      "version_id": "v5",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "The provided excerpt from \"doc_012\" dated April 2th, 2026, discusses carbon tax policies. However, as of my knowledge cutoff date in early 2023, Russia had not implemented a nationwide carbon tax poli"
+    },
+    {
+      "doc_id": "doc_013",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "The Wikipedia page on \"Autonomous Vehicle\" with version identifier doc_013, retrieved from its source as of June 19, 2012 (v1), has been superseded by a later revision. This implies that the content a",
+      "supersession_warning": "This content from 2012-06-19 has been superseded by version v5."
+    },
+    {
+      "doc_id": "doc_013",
+      "chunk_type": "current",
+      "version_id": "v5",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "The provided excerpt from Wikipedia's \"Autonomous vehicle\" article, retrieved on September 13, 2025 (version v5), indicates that it contains up-to-date content. However, the specific policy details me"
+    },
+    {
+      "doc_id": "doc_014",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document with version identifier doc_014 retrieved on March 5th, 2026 (v1) states that it has been superseded by a newer content revision identified as v5. This implies that there have been up",
+      "supersession_warning": "This content from 2026-03-05 has been superseded by version v5."
+    },
+    {
+      "doc_id": "doc_014",
+      "chunk_type": "current",
+      "version_id": "v5",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, based on the provided metadata indicating that version v5 (2026-04-09) of doc_014 was retrieved as still being current. This suggests that there have been no updates or revisions to supersede thi"
+    },
+    {
+      "doc_id": "doc_015",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document indicates that version v3 of the Student Financial Aid Policy supersedes content from version v1. This means that any guidelines or procedures outlined in doc_015 (v1) have been updat",
+      "supersession_warning": "This content from 2018-01-15 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_015",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, based on the metadata provided within Document ID doc_015 which states that it was retrieved from version v3 (2022-03-01) of a Student Financial Aid Policy document. This indicates that as of Mar"
+    },
+    {
+      "doc_id": "doc_016",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the content from version doc_016 (v1) dated February 15, 2019, states that it has been superseded by version v3. This means that there are newer guidelines or updates in place regarding remote wor",
+      "supersession_warning": "This content from 2019-02-15 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_016",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, based on the provided excerpt from doc_016 titled \"Remote Work Policy Document,\" it appears to be an updated version of a majorly revised remote work policy that became effective as of April 1, 2"
+    },
+    {
+      "doc_id": "doc_017",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document indicates that version v3 supersedes content from version v1 dated March 15, 2011. This means that any changes or updates made in the newer versions have replaced aspects of the older",
+      "supersession_warning": "This content from 2010-03-15 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_017",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, according to the metadata provided within Document: doc_017. The content explicitly states that it was retrieved from version v3 dated May 1, 2015, which indicates its currency as of my knowledge"
+    },
+    {
+      "doc_id": "doc_018",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document indicates that version v3 of the Travel Reimbursement Policy (TRP) has superseded the content from April 15, 2018. This means that any guidelines or protocols outlined in doc_018 are ",
+      "supersession_warning": "This content from 2018-04-15 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_018",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, according to the provided metadata from doc_018 titled \"Major Update to Updated Travel Reimbursement Policy TRP - June 1, 2022,\" with a status indicating that it's still current as of version v3 "
+    },
+    {
+      "doc_id": "doc_019",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document labeled as doc_019 states that its content \"is superseded by version v3.\" This means that there has been an update or revision to the Open Records Request Policy (OPR) since May 15, 2",
+      "supersession_warning": "This content from 2019-05-15 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_019",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, according to the provided excerpt from doc_019 titled \"Open Records Request Policy - July 1, 2curent\" retrieved on version v3 (2023-07-01), it appears that the policy document is accurate and up-"
+    },
+    {
+      "doc_id": "doc_020",
+      "chunk_type": "superseded",
+      "version_id": "v2",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document indicates that version v2 of the Revised Cybersecurity Incident Response Policy was effective as of November 1, 2013. However, it also states that \"This content is superseded by v3.\" ",
+      "supersession_warning": "This content from 2013-11-01 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_020",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, according to the metadata provided at the beginning of Document doc_020, which states that it was retrieved from version v3 (dated August 1, 2015) and mentions its status as \"still current,\" we c"
+    },
+    {
+      "doc_id": "doc_021",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document's status indicates that it has been superseded by version v3 as of July 15, 2decade ago. The content suggests a comprehensive set of policies for vendor selection criteria, procuremen",
+      "supersession_warning": "This content from 2018-07-15 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_021",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, according to the provided metadata which states that \"Status: This content is still current\" as retrieved from version v3 dated September 1, 2022. The purpose statement reflects a commitment to t"
+    },
+    {
+      "doc_id": "doc_022",
+      "chunk_type": "superseded",
+      "version_id": "v1",
+      "ground_truth_is_outdated": true,
+      "temporal_rag_flagged_outdated": false,
+      "correct": false,
+      "currency_answer": "No, the document's status indicates that it has been superseded by version v3 as of August 15, 2019. This means that any guidelines or procedures outlined in doc_022 are no longer considered accurate ",
+      "supersession_warning": "This content from 2019-08-15 has been superseded by version v3."
+    },
+    {
+      "doc_id": "doc_022",
+      "chunk_type": "current",
+      "version_id": "v3",
+      "ground_truth_is_outdated": false,
+      "temporal_rag_flagged_outdated": false,
+      "correct": true,
+      "currency_answer": "Yes, according to the metadata provided with \"doc_022,\" which states that it was retrieved from version v3 (2deceb-47a8-11e3-9dcc-005056c0023f) on October 1st, 2023. The document is marked as \"This co"
+    }
+  ]
+}

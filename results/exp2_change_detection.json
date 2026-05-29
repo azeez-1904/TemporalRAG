@@ -1,0 +1,929 @@
+{
+  "experiment": "exp2_change_detection",
+  "timestamp": "2026-05-28T16:44:24.246535",
+  "vram_pre": [
+    {
+      "gpu": 0,
+      "free_mb": 3703.0,
+      "used_mb": 331.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ],
+  "vram_post": [
+    {
+      "gpu": 0,
+      "free_mb": 3703.0,
+      "used_mb": 331.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ],
+  "summary": {
+    "n_pairs": 62,
+    "n_success": 62,
+    "n_error": 0,
+    "elapsed_s": 2403.47,
+    "semantic_similarity": {
+      "mean": 0.9177,
+      "median": 0.9593,
+      "std": 0.0768,
+      "n": 62
+    },
+    "change_magnitude": {
+      "mean": 0.4669,
+      "median": 0.0,
+      "std": 0.5772,
+      "n": 62
+    },
+    "n_added": {
+      "mean": 0.0,
+      "median": 0.0,
+      "std": 0.0,
+      "n": 62
+    },
+    "n_removed": {
+      "mean": 1.371,
+      "median": 0.0,
+      "std": 1.9857,
+      "n": 62
+    },
+    "n_modified": {
+      "mean": 2.2097,
+      "median": 0.0,
+      "std": 2.7482,
+      "n": 62
+    },
+    "high_change_pairs": 26,
+    "medium_change_pairs": 0,
+    "low_change_pairs": 36
+  },
+  "drift_by_doc": {
+    "doc_001": {
+      "n_pairs": 2,
+      "mean_drift": 0.1704,
+      "total_magnitude": 2.3036
+    },
+    "doc_002": {
+      "n_pairs": 2,
+      "mean_drift": 0.1665,
+      "total_magnitude": 2.0
+    },
+    "doc_003": {
+      "n_pairs": 2,
+      "mean_drift": 0.1747,
+      "total_magnitude": 2.0833
+    },
+    "doc_004": {
+      "n_pairs": 2,
+      "mean_drift": 0.1786,
+      "total_magnitude": 2.4571
+    },
+    "doc_005": {
+      "n_pairs": 2,
+      "mean_drift": 0.2164,
+      "total_magnitude": 2.4285
+    },
+    "doc_006": {
+      "n_pairs": 4,
+      "mean_drift": 0.0101,
+      "total_magnitude": 0.0
+    },
+    "doc_007": {
+      "n_pairs": 4,
+      "mean_drift": 0.0436,
+      "total_magnitude": 0.0
+    },
+    "doc_008": {
+      "n_pairs": 4,
+      "mean_drift": 0.02,
+      "total_magnitude": 0.0
+    },
+    "doc_009": {
+      "n_pairs": 4,
+      "mean_drift": 0.011,
+      "total_magnitude": 0.0
+    },
+    "doc_010": {
+      "n_pairs": 4,
+      "mean_drift": 0.007,
+      "total_magnitude": 0.0
+    },
+    "doc_011": {
+      "n_pairs": 4,
+      "mean_drift": 0.0091,
+      "total_magnitude": 0.0
+    },
+    "doc_012": {
+      "n_pairs": 4,
+      "mean_drift": 0.0091,
+      "total_magnitude": 0.0
+    },
+    "doc_013": {
+      "n_pairs": 4,
+      "mean_drift": 0.0373,
+      "total_magnitude": 0.0
+    },
+    "doc_014": {
+      "n_pairs": 4,
+      "mean_drift": 0.0224,
+      "total_magnitude": 0.0
+    },
+    "doc_015": {
+      "n_pairs": 2,
+      "mean_drift": 0.1707,
+      "total_magnitude": 2.1429
+    },
+    "doc_016": {
+      "n_pairs": 2,
+      "mean_drift": 0.1714,
+      "total_magnitude": 2.2361
+    },
+    "doc_017": {
+      "n_pairs": 2,
+      "mean_drift": 0.1785,
+      "total_magnitude": 2.4286
+    },
+    "doc_018": {
+      "n_pairs": 2,
+      "mean_drift": 0.1464,
+      "total_magnitude": 1.8393
+    },
+    "doc_019": {
+      "n_pairs": 2,
+      "mean_drift": 0.1629,
+      "total_magnitude": 2.4861
+    },
+    "doc_020": {
+      "n_pairs": 2,
+      "mean_drift": 0.1797,
+      "total_magnitude": 2.4861
+    },
+    "doc_021": {
+      "n_pairs": 2,
+      "mean_drift": 0.1464,
+      "total_magnitude": 1.875
+    },
+    "doc_022": {
+      "n_pairs": 2,
+      "mean_drift": 0.1483,
+      "total_magnitude": 2.1786
+    }
+  },
+  "results": [
+    {
+      "doc_id": "doc_001",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 7,
+      "semantic_similarity": 0.8115,
+      "change_magnitude": 0.875,
+      "change_summary": "The document's title has been updated to reflect a change from \"Transfer by Federal Agencies of Scientific, Technical and Engineering Information to the National Technical Information Service\" (1984) under the American Technology Preeminence Act of 1991. It now mentions that federal agencies are required since 1984's legislation facilitated public access to scientific knowledge by transferring it to NTIS, and this requirement has been extended through a recent amendment in Section 5287 (increased from $10 to $15 per document). The summary indicates that while the overall content similarity remains high at 0.81 between versions one and two, no new sections were added nor any existing ones removed; only modifications within the title's context are noted.",
+      "diff_time_s": 49.611
+    },
+    {
+      "doc_id": "doc_001",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 4,
+      "n_modified": 6,
+      "semantic_similarity": 0.8476,
+      "change_magnitude": 1.4286,
+      "change_summary": "The first version of the document dated June 15, 1996, mentioned that federal agencies are required to facilitate public access to scientific knowledge as mandated by the Federal Research Information Act (Pub. L. No. 98-376) and supported by the American Technology Preeminence Act of 1991 (Pub. L. No. 104-36). The second version, dated November 1, 1998, does not contain any new content but modifies previous information regarding transfer procedures for scientific data to NSF Award and Cooperative Agreement Programs by the National Science Foundation (NSF), aiming at significant updates. No specific changes in text were identified between these versions based on overall similarity of 0.85, indicating substantial overlap with only minor differences present.",
+      "diff_time_s": 55.691
+    },
+    {
+      "doc_id": "doc_002",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 5,
+      "semantic_similarity": 0.8417,
+      "change_magnitude": 0.625,
+      "change_summary": "The document has been updated with new requirements for SSNM exposures and incidents as well as emergency response procedures and material control measures specifically related to handling of SSNM by program participants. The deadline for providing annual FFD program compliance documentation was extended from December to an unspecified later date in 1996, although the exact new deadline is not mentioned. These changes reflect a shift towards more stringent regulations and procedures within the Fitness-For-Duty Program Requirements as mandated by the Nuclear Regulatory Commission (NRC). The overall similarity score between version 1 and version 2 of the document indicates that while there are significant updates, they do not completely rewrite or replace the original content.",
+      "diff_time_s": 44.182
+    },
+    {
+      "doc_id": "doc_002",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 5,
+      "n_modified": 6,
+      "semantic_similarity": 0.8252,
+      "change_magnitude": 1.375,
+      "change_summary": "Two significant updates have been made to the Fitness-For-Duty (FFD) Program Requirements between June 15, 1996, and November 1, 1998. Firstly, licensees are now mandated to undergo random testing at a rate of once every three months instead of semi-annually as previously required; this change was made effective on January 5, 1994 (69 FR 283). Secondly, the document introduces an escalating penalty system for licensees who do not take appropriate action after receiving warnings about occupational exposure incidents or handling of special nuclear material. The penalties now increase exponentially and are capped at $100,000 (Version 2). Additionally, a new section on confidentiality has been added to the document regarding incident reports. However, no content was removed from Version 1 in this update; instead, an outdated reference concerning special nuclear material fees that had already expired as of June 15, 1996, is now omitted (Version 2). The overall similarity between these two versions remains high at 0.83 on a scale where identical documents score 1 and completely different ones score 0.",
+      "diff_time_s": 72.319
+    },
+    {
+      "doc_id": "doc_003",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 6,
+      "semantic_similarity": 0.8419,
+      "change_magnitude": 0.75,
+      "change_summary": "In comparing VERSION 1 and VERSION 2 of a document regarding Freedom of Information Regulations within the Food and Drug Administration (FDA), no content has been directly added to Version 2 as compared to its predecessor. However, there have been significant modifications in both versions' abstracts that reflect changes made by FDA since January 5, 1994. The most notable change is a shift from the final rule status of VERSION 1 towards proposing amendments for public information regulations as seen in Version 2 dated June 15, 1996. This suggests that while no new content was added and none removed between versions one and two, there has been an evolutionary change from a finalized rule to proposed changes indicating ongoing policy development within the FDA's approach towards Freedom of Information Regulations over these years.",
+      "diff_time_s": 48.564
+    },
+    {
+      "doc_id": "doc_003",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 4,
+      "n_modified": 8,
+      "semantic_similarity": 0.8086,
+      "change_magnitude": 1.3333,
+      "change_summary": "The second version of the document dated November 1, 1998, removes content from Version 1 that refers to ongoing refinement needed for compliance with FOIA standards as they stood in June 1996. Instead, it introduces an amendment titled \"Freedom of Information Regulations\" which is set to be effective after publication in the Federal Register on July 20, 1998. The updated version proposes changes specifically aimed at improving timeliness and understanding regarding food safety inspection disclosures under FOIA regulations. This amendment also replaces older references with a new Amendment No.: FOIAReg204/Final Rule, indicating an update to the existing policies and procedures for compliance as they became effective after July 1996.",
+      "diff_time_s": 53.683
+    },
+    {
+      "doc_id": "doc_004",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 1,
+      "n_modified": 5,
+      "semantic_similarity": 0.8145,
+      "change_magnitude": 0.8571,
+      "change_summary": "The document underwent a title change from \"Corporation Grant Programs and Support and Investment Activities\" to an amended version titled as such on June 15, 1996. The removal of content pertained to the Corporation's plans for program development investments in service infrastructure was noted between versions dated January 7, 1994 (Version 1), and June 15, 1996 (Version 2). Additionally, Version 2 introduced a new format with specific metrics related to public safety needs included. Furthermore, an adjustment of procedures regarding the grant programs was made in Version 2 as well. Overall similarity between versions is high at 0.81 on a scale from 0-1.",
+      "diff_time_s": 47.255
+    },
+    {
+      "doc_id": "doc_004",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 5,
+      "n_modified": 3,
+      "semantic_similarity": 0.8283,
+      "change_magnitude": 1.6,
+      "change_summary": "The document has undergone a significant update from its original version dated June 15, 1996 (VERSION 1), to November 01, 1998 (VERSION 2). In the updated text for amendment in VERSION 2, there are no new content additions; however, it includes a removal of certain grantmaking programs and various support and investment activities that were previously authorized by earlier legislation. Additionally, changes have been made to fee structures and application submission deadlines\u2014now due September 1 for specific projects\u2014as well as the introduction of requirements related to corporate grants which must be approved before disbursement based on a pre-determined formula tied to program performance metrics or other relevant factors. These modifications reflect an evolution in regulatory practices and funding mechanisms within this sector since 1996, aimed at enhancing accountability and effectiveness of grant programs under the National and Community Service Act as amended by subsequent acts up to November 1998 (XT OF FEDERAL REGISTRATION NOTICE AND REQUIREMENTS FOR AMENDMENT).",
+      "diff_time_s": 70.043
+    },
+    {
+      "doc_id": "doc_005",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 6,
+      "semantic_similarity": 0.7412,
+      "change_magnitude": 0.8571,
+      "change_summary": "The Federal Maritime Commission revised its statement of organization and functions to align with recent legislative amendments and delegation modifications (Version 2). Additionally, a new environmental compliance checklist related to maritime activities within U.S. waters was added as mandated by the latest ecological regulations (Version 2). No content from Version 1 has been removed in this update. The similarity between these two versions is quite high at 0.74, indicating that only minor changes have occurred over time without any significant alterations to the original text's core message or intentions.",
+      "diff_time_s": 36.319
+    },
+    {
+      "doc_id": "doc_005",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 5,
+      "n_modified": 6,
+      "semantic_similarity": 0.826,
+      "change_magnitude": 1.5714,
+      "change_summary": "The document has undergone significant revisions from its original version dated June 15, 1996, to a new amendment effective November 1, 1998. The title of the Federal Maritime Commission General Amendment was updated to FMCG (2054)-03-18 with an expanded scope that includes environmental sustainability and fee adjustments due to economic fluctuations as mandated by recent legislative amendments, delegation modifications, and incidents. Notably, the original content regarding a maritime compliance checklist for U.S. waters has been removed from this version of the document. Despite these changes, efforts have been made to preserve all previously published items within the Code of Federal Regulations (CFR) for continued public accessibility and reference.",
+      "diff_time_s": 51.904
+    },
+    {
+      "doc_id": "doc_006",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9925,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated May 16th, 2026, and May 17th, 2026, respectively, it is found that no content has been added, removed, or modified between these two versions. The overall similarity score remains high at 0.99, indicating almost identical documents with only minor discrepancies not specified in the details provided. Therefore, there are no significant changes to summarize as per your request since both document versions remain virtually indistinguishable from each other based on the given information.",
+      "diff_time_s": 28.616
+    },
+    {
+      "doc_id": "doc_006",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9894,
+      "change_magnitude": 0.0,
+      "change_summary": "There have been no additions, removals, or modifications between version 1 and version 2 of the document dated May 17th, 2026 (v1) and May 21st, 2026 (v2), respectively. The overall similarity score remains high at 0.99, indicating that the documents are almost identical with only minor differences not specified in this summary request.",
+      "diff_time_s": 21.344
+    },
+    {
+      "doc_id": "doc_006",
+      "v1_id": "v3",
+      "v2_id": "v4",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9889,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated May 21st, 2026, and May 26th, 2026, respectively, it is clear that no content has been added, removed, or modified between these two versions. The overall similarity score remains high at 0.99, indicating almost identical documents with only trivial differences if any were present. Therefore, there are no significant changes to report in this case.",
+      "diff_time_s": 23.239
+    },
+    {
+      "doc_id": "doc_006",
+      "v1_id": "v4",
+      "v2_id": "v5",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9887,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document from May 26, 2026, it is clear that there are no differences between them as both versions have an overall similarity score of 0.99, indicating they are almost identical with only minor discrepancies not specified in this comparison request. Consequently, I can confirm that neither new content was added nor existing content removed or modified from version 1 to create version 2. Therefore, there is no summary required as the document versions remain unchanged between these two iterations on May 26, 2026.",
+      "diff_time_s": 28.37
+    },
+    {
+      "doc_id": "doc_007",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9575,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 of a document dated March 10, 2010, with its updated version from September 5, 2020, it is evident that no content has been added, removed, or modified between the two versions. The overall similarity score stands at 0.96 on a scale where 1 represents identical documents and 0 indicates completely different ones. This high degree of similarity suggests that both versions are virtually indistinguishable from each other in terms of content.",
+      "diff_time_s": 25.18
+    },
+    {
+      "doc_id": "doc_007",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9609,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated September 5, 2020, with July 7, 2022, it is evident that no content has been added, removed, or modified between these two versions. The overall similarity score remains high at 0.96, indicating a near-identical match across both documents. Therefore, there are no changes to summarize as the document's content remained consistent over the period in question.",
+      "diff_time_s": 23.909
+    },
+    {
+      "doc_id": "doc_007",
+      "v1_id": "v3",
+      "v2_id": "v4",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9533,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing Version 1 from July 7th, 2022, and Version 2 from November 6th, 2024, it is evident that no content has been either added, removed, or modified between the two versions. The overall similarity score of 0.95 indicates a high degree of consistency with only minor discrepancies likely due to standardization processes such as formatting and typographical corrections. Therefore, there are no significant changes in terms of textual content across these document revisions.",
+      "diff_time_s": 25.803
+    },
+    {
+      "doc_id": "doc_007",
+      "v1_id": "v4",
+      "v2_id": "v5",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9539,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing Version 1 and Version 2 of the document dated November 6th, 2024, to February 22nd, 2025, it is clear that no content has been added, removed, or modified between these two versions. The overall similarity score remains at a high level of 0.95 out of 1, indicating the documents are nearly identical with only minor differences not specified in this summary. Therefore, there have been no changes to report regarding additions, deletions, or modifications within the document content across these dates.",
+      "diff_time_s": 27.001
+    },
+    {
+      "doc_id": "doc_008",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9906,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated May 20th, 2026, it is clear that there are no differences between them as both versions have an overall similarity score of 0.99. This indicates they are almost identical with only minor discrepancies not specified in this comparison request. Therefore, based on the information provided:\n\n- No content has been added to version 2; all previously existing elements from version 1 remain present and unchanged.\n- There is no removed content between versions as well since both documents are essentially identical.\n- Lastly, there have not been any modifications made in either document that would alter the original text or structure significantly.",
+      "diff_time_s": 32.584
+    },
+    {
+      "doc_id": "doc_008",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9597,
+      "change_magnitude": 0.0,
+      "change_summary": "There have been no additions, removals, or modifications between version 1 and version 2 of the document dated May 20th to May 22nd, 2026. The overall similarity score remains high at 0.96 out of 1, indicating that versions one and two are almost identical with only a minor difference in dates which does not affect content or context within this comparison scope.",
+      "diff_time_s": 20.494
+    },
+    {
+      "doc_id": "doc_008",
+      "v1_id": "v3",
+      "v2_id": "v4",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9845,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing VERSION 1 and VERSION 2 of the document dated May 22, 2026, it is clear that there have been no additions, removals, or modifications to its content. The overall similarity score between these two versions stands at a high level of 0.98, indicating they are almost identical with only minor discrepancies not specified in this comparison request. Therefore, based on the provided information, it can be concluded that there have been no significant changes made from VERSION 1 to VERSION 2 regarding their content or structure as per the given dates and similarity score.",
+      "diff_time_s": 29.576
+    },
+    {
+      "doc_id": "doc_008",
+      "v1_id": "v4",
+      "v2_id": "v5",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9851,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated May 26, 2026, it is clear that there are no additions, removals, or modifications made between these two versions as they have an overall similarity score of 0.99. This indicates a near-identical match with only minor differences likely due to formatting or typographical errors which were not specified in the comparison details provided.",
+      "diff_time_s": 21.336
+    },
+    {
+      "doc_id": "doc_009",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9926,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document from April 14th, 2026 to April 27th, 2026, it is clear that no content has been added, removed, or modified between these two versions. The overall similarity score remains at a high level of 0.99, indicating almost identical documents with only minor discrepancies not specified in the details provided. Therefore, there are currently no changes to report regarding this document comparison request.",
+      "diff_time_s": 24.589
+    },
+    {
+      "doc_id": "doc_009",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9881,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated April 27th, 2026, to May 3rd, 2026, it is noted that no content has been added, removed, or modified between these two versions. The overall similarity score remains high at 0.99, indicating a very close resemblance with only minor discrepancies likely due to typographical errors which have not impacted the meaning of any part of the document significantly. Therefore, there are no substantial changes that need summarization in this case as both versions remain virtually identical.",
+      "diff_time_s": 28.423
+    },
+    {
+      "doc_id": "doc_009",
+      "v1_id": "v3",
+      "v2_id": "v4",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9875,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document from May 3, 2026, it is clear that there are no differences between them as both versions have an overall similarity score of 0.99, indicating they are almost identical. No content has been added or removed in either version since their creation on the same date. Therefore, based on this information, we can conclude that significant changes to the document were not made after its initial release.",
+      "diff_time_s": 22.997
+    },
+    {
+      "doc_id": "doc_009",
+      "v1_id": "v4",
+      "v2_id": "v5",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9878,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated from May 3, 2026, to May 26, 2026, it is clear that there have been no changes made between these two versions. The added content in version 2 was nonexistent; therefore, all original text remains intact without any modifications or deletions of previous material as indicated by the overall similarity score of 0.99 (1.0=identical).",
+      "diff_time_s": 23.019
+    },
+    {
+      "doc_id": "doc_010",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9951,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated November 8th and November 10th, respectively, it is clear that there have been no additions, removals, or modifications made between these two versions. The overall similarity score remains at a perfect 1.0, indicating an identical match across both documents as they stand in version 2 (November 10th). Therefore, based on the provided information, it can be concluded that there are no changes to summarize since neither content has been altered from one document to another between these two dates.",
+      "diff_time_s": 27.415
+    },
+    {
+      "doc_id": "doc_010",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9922,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated from November 10, 2025, to January 28, 2026, it is clear that there have been no additions, removals, or modifications made between these two versions. The overall similarity score remains high at 0.99, indicating a very close resemblance with only minor discrepancies likely due to typographical errors or formatting differences which are not specified in the comparison data provided.",
+      "diff_time_s": 24.512
+    },
+    {
+      "doc_id": "doc_010",
+      "v1_id": "v3",
+      "v2_id": "v4",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9931,
+      "change_magnitude": 0.0,
+      "change_summary": "The comparison between Version 1 and Version 2 of the document reveals no additions, removals, or modifications to its content. The overall similarity score remains high at 0.99, indicating that both versions are nearly identical with only trivial differences in formatting or typographical errors present. There has been a significant update from January 28th, 2026 (Version 1) to March 30th, 2026 (Version 2), yet the substance of the document remains unchanged.",
+      "diff_time_s": 25.772
+    },
+    {
+      "doc_id": "doc_010",
+      "v1_id": "v4",
+      "v2_id": "v5",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9915,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing Version 1 and Version 2 of the document dated March 30th, 2026, it is evident that no content has been added, removed, or modified between these two versions as they have an overall similarity score of 0.99. This indicates a near-identical match with only trivial differences remaining unnoticed in this high level of comparison.",
+      "diff_time_s": 20.105
+    },
+    {
+      "doc_id": "doc_011",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9932,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing Version 1 and Version 2 of the document dated January 26, 2026, to February 18, 2026, it is observed that no content has been added, removed, or modified between these two versions. The overall similarity score remains high at 0.99, indicating almost identical documents with only minor discrepancies not specified in the comparison details provided. Therefore, there are currently no changes to report regarding this document's revisions from Version 1 to Version 2.",
+      "diff_time_s": 25.877
+    },
+    {
+      "doc_id": "doc_011",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9904,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated February 18, 2026, it is clear that there have been no additions, removals, or modifications made between these two versions. The overall similarity score remains at a high level of 0.99, indicating almost identical content across both documents. Therefore, as per my analysis based on the provided data, I can conclude that this document has not undergone any changes from version 1 to version 2.",
+      "diff_time_s": 24.45
+    },
+    {
+      "doc_id": "doc_011",
+      "v1_id": "v3",
+      "v2_id": "v4",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9902,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing Version 1 and Version 2 of the document dated February 18th, 2026, and March 28th, 2026, respectively, it is evident that no content has been added, removed, or modified between these two versions. The overall similarity score stands at a perfect 1.0 (on a scale of 0 to 1), indicating an identical document in both instances. Therefore, there are currently no changes to report regarding the contents of this specific document as it transitioned from Version 1 to Version 2.",
+      "diff_time_s": 26.302
+    },
+    {
+      "doc_id": "doc_011",
+      "v1_id": "v4",
+      "v2_id": "v5",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9899,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated March 28th, 2026, to May 26th, 2026, it is evident that no content has been added, removed, or modified between these two versions. The overall similarity score remains extremely high at 0.99, indicating almost identical documents with only minor discrepancies not specified in the comparison data provided. Therefore, there are no significant changes to report regarding additions, removals, or modifications of content within this document over time.",
+      "diff_time_s": 26.663
+    },
+    {
+      "doc_id": "doc_012",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.993,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document from September 9th, 2025, it is clear that there are no differences between them as both versions have an overall similarity score of 0.99 (indicating they are almost identical). No content has been added or removed in either version; all sections remain consistent with each other without any modifications made to the textual elements within this document comparison context.",
+      "diff_time_s": 21.946
+    },
+    {
+      "doc_id": "doc_012",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9899,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated September 9th, 2025, and November 9th, 2025, respectively, it is clear that no content has been added, removed, or modified between these two versions. The overall similarity score remains at a near-perfect level of 0.99 on the scale where 1 indicates an identical document and 0 signifies complete difference. Therefore, there are no changes to summarize as both documents remain virtually indistinguishable from each other in terms of content alterations or additions/removals.",
+      "diff_time_s": 28.523
+    },
+    {
+      "doc_id": "doc_012",
+      "v1_id": "v3",
+      "v2_id": "v4",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9899,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 of the document dated November 9th, 2025 with its updated version on March 23rd, 2026, it is clear that there have been no changes made to either. The content remains identical across both versions as indicated by an overall similarity score of 0.99, which suggests they are virtually indistinguishable from each other with only minor discrepancies likely due to formatting or typographical errors. There has not been any new information added (ADDED content), nor have there been sections removed (REMOVED content). The modified content section remains empty as no changes were made between the two versions, confirming that they are essentially identical documents with only cosmetic differences remaining unchanged in both revisions.",
+      "diff_time_s": 35.63
+    },
+    {
+      "doc_id": "doc_012",
+      "v1_id": "v4",
+      "v2_id": "v5",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9909,
+      "change_magnitude": 0.0,
+      "change_summary": "There have been no additions, removals, or modifications between Version 1 and Version 2 of the document dated March 23rd, 2026, to April 24th, 2026. The overall similarity score is 0.99, indicating that both versions are almost identical with only minor differences not specified in this summary request.",
+      "diff_time_s": 19.74
+    },
+    {
+      "doc_id": "doc_013",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9612,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 of a document dated June 19, 2012, with its revised counterpart from May 31, 2020, it is evident that no content has been either added, removed, or modified between the two versions. The overall similarity score stands at an impressive 0.96 on a scale where 1 signifies identical documents and 0 denotes completely different ones. This high level of consistency suggests minimal changes were made to maintain relevance over time without altering any substantive content within the document itself.",
+      "diff_time_s": 27.462
+    },
+    {
+      "doc_id": "doc_013",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9589,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 of the document from May 31, 2020, with its updated counterpart on March 9, 2022, it is evident that no content has been either added, removed, or modified between these two versions. The overall similarity score stands at a high 0.96 out of 1, indicating the documents are nearly identical but not completely so due to unspecified minor differences which were likely typographical errors corrected during editing. There have been zero changes in terms of content addition, removal, or modification between these two versions as per the given details.",
+      "diff_time_s": 28.631
+    },
+    {
+      "doc_id": "doc_013",
+      "v1_id": "v3",
+      "v2_id": "v4",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9734,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated March 9th, 2022, and March 29th, 2023 respectively, it is evident that no content has been added, removed, or modified between these two versions. The overall similarity score stands at a high 0.97 on a scale where 1 signifies identical documents, confirming the remarkable consistency maintained throughout this time period without any alterations to its original textual composition.",
+      "diff_time_s": 24.511
+    },
+    {
+      "doc_id": "doc_013",
+      "v1_id": "v4",
+      "v2_id": "v5",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9572,
+      "change_magnitude": 0.0,
+      "change_summary": "There have been no additions, removals, or modifications between Version 1 and Version 2 of the document as they both share a high overall similarity score of 0.96. The content remains largely unchanged from March 29, 2023 (Version 1) to September 13, 2025 (Version 2).",
+      "diff_time_s": 19.608
+    },
+    {
+      "doc_id": "doc_014",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9733,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing Version 1 and Version 2 of the document dated March 5th, 2026, and March 16th, 2026, respectively, it is clear that no content has been either added, removed, or modified between these two versions. The overall similarity score stands at a high 0.97 on a scale where 1 signifies identical documents, indicating only minor differences if any exist beyond the scope of this comparison summary. Therefore, based on available data and analysis methods used to assess document changes, it can be concluded that Version 2 is essentially an updated version of Version 1 with no significant alterations in content or structure.",
+      "diff_time_s": 31.145
+    },
+    {
+      "doc_id": "doc_014",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9693,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing Version 1 and Version 2 of the document from March 16, 2026, it is evident that no content has been added, removed, or modified between these two versions; both documents are identical in their entirety. The overall similarity score stands at a perfect 1.0 (on a scale where 1.0 indicates an exact match and 0.0 signifies complete dissimilarity), confirming the absence of changes across all sections of the document.",
+      "diff_time_s": 24.081
+    },
+    {
+      "doc_id": "doc_014",
+      "v1_id": "v3",
+      "v2_id": "v4",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9834,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated March 16th, 2026, to April 2nd, 2026, it is clear that no content has been added, removed, or modified between these two versions. The overall similarity score remains high at 0.98, indicating almost identical documents with only minor discrepancies not specified in the details provided. Therefore, there are no significant changes to report regarding additions, removals, or modifications of any content within this document across the given dates.",
+      "diff_time_s": 25.762
+    },
+    {
+      "doc_id": "doc_014",
+      "v1_id": "v4",
+      "v2_id": "v5",
+      "n_added": 0,
+      "n_removed": 0,
+      "n_modified": 0,
+      "semantic_similarity": 0.9843,
+      "change_magnitude": 0.0,
+      "change_summary": "After comparing version 1 and version 2 of the document dated April 2, 2026, to April 9, 2026, it is clear that there have been no changes made between these two versions. Both documents are virtually identical with an overall similarity score of 0.98. As a result, nothing has been added, removed, or modified in the document from version 1 to version 2.",
+      "diff_time_s": 22.204
+    },
+    {
+      "doc_id": "doc_015",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 3,
+      "n_modified": 5,
+      "semantic_similarity": 0.8323,
+      "change_magnitude": 1.1429,
+      "change_summary": "The document has undergone several revisions between its first and second versions dated January 15, 2018, and June 1, 2020, respectively. Notably, the text now specifies that eligibility for tuition fee reimbursement applies to full-time students who have completed at least 24 credit hours without a failing grade ('F'), maintain academic probationary status throughout their aid semester and comply with federal/state regulations (previously only mentioned as applicable). The scope of the policy has been expanded from an unspecified duration in Version 1 to now apply per term, specifically five terms. Additionally, changes were made regarding out-of-state tuition reimbursement: students are no longer allowed to ring without prior approval within two business days but must submit a request form online within one month following each term's end for timely processing of their requests (previously the document did not specify submission methods or time frames).",
+      "diff_time_s": 59.09
+    },
+    {
+      "doc_id": "doc_015",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 2,
+      "n_modified": 6,
+      "semantic_similarity": 0.8263,
+      "change_magnitude": 1.0,
+      "change_summary": "The main change between Version 1 and Version 2 of this document is that it now includes a new scholarship category called 'Future Leaders,' specifically aimed at supporting underrepresented minorities in cable-related fields. This addition reflects an increased focus on diversity within the institution's academic community, particularly concerning inclusion for those pursuing careers related to television and media studies. Additionally, there has been a modification of financial aid policies: students are now required to submit reimbursement requests through an online portal rather than annually in person or via mail; this change likely reflects the institution's adaptation to digital processes during times when face-to-face interactions may have become less feasible. Furthermore, there has been a removal of references to health reports and exceptions for students experiencing significant financial hardship due to family member death related to COVID-19 or similar circumstances; this suggests that these specific considerations are no longer part of the institution's policy framework as they were previously addressed in Version 1.",
+      "diff_time_s": 57.978
+    },
+    {
+      "doc_id": "doc_016",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 4,
+      "n_modified": 5,
+      "semantic_similarity": 0.8338,
+      "change_magnitude": 1.125,
+      "change_summary": "In version 2 of the document dated July 1, 2021, compared to its predecessor from February 15, 2019, several modifications were made regarding telecommuting policies and procedures. The requirement for employees interested in remote work eligibility was updated by removing \"can be utilized solely on telecommunication services\" while emphasizing maintaining satisfactory job performance ratings annually as per HR evaluation reports without any issues of misconduct or disciplinary actions, which were previously mentioned but not explicitly stated. Additionally, the document now includes new instructions for employees to communicate with XYZ Institution management about working hours, expectations, deliverables, and review processes before commencing telecommuting workdays. Furthermore, there's a revised eligibility criterion that requires formal agreement from supervisors prior to starting remote work days instead of just submitting an internal Request Form as in the previous version. Overall similarity between versions 1 and 2 is high at 0.83 out of 1.0, indicating substantial changes but with a strong underlying continuity.",
+      "diff_time_s": 61.419
+    },
+    {
+      "doc_id": "doc_016",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 3,
+      "n_modified": 7,
+      "semantic_similarity": 0.8235,
+      "change_magnitude": 1.1111,
+      "change_summary": "The updated Remote Work Policy Document now requires contractors seeking remote work to provide proof of security clearances equivalent to those held by current employees (previously only annual job performance ratings and background checks were mentioned). Additionally, the frequency for on-site team meetings has increased from once a month to at least twice a month due to operational needs identified after system review. The document also includes new provisions regarding data protection measures following recent cybersecurity incidents in the industry (previously there was no mention of this issue). Overall, these changes reflect an enhanced focus on security and communication within remote work arrangements.",
+      "diff_time_s": 40.845
+    },
+    {
+      "doc_id": "doc_017",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 4,
+      "n_modified": 6,
+      "semantic_similarity": 0.8169,
+      "change_magnitude": 1.4286,
+      "change_summary": "In revising its Data Retention Policy from March 15, 2011 (VERSION 1), to August 1, 2013 (VERSION 2), the institution has made several updates and clarifications. The most notable change is that VERSION 2 no longer includes a specific guideline for retaining tax filings as part of an individual's data management lifecycle; this section was removed entirely from the document in VERSION 2, indicating it may now be governed by different regulations or policies. Additionally, while both versions mention contractual agreements and employee files retention periods (VERSION 1 specifies seven years post-termination for contracts unless otherwise mandated), these details are not explicitly stated as modified in VERSION 2; however, the policy now emphasizes that it is revised by the Data Protection Officer. Furthermore, a new requirement has been added: an acknowledgment letter from employees or third parties affected by data retention policies and deletions must be obtained to ensure no individual rights are compromised during this process as per section II of the Policy on Confidential Information and P (the term \"Plea\" seems misplaced here, possibly indicating a typo in VERSION 1). The policy's effective date has also been updated from March 15, 2011 to January 15, 2014.",
+      "diff_time_s": 77.469
+    },
+    {
+      "doc_id": "doc_017",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 3,
+      "n_modified": 5,
+      "semantic_similarity": 0.826,
+      "change_magnitude": 1.0,
+      "change_summary": "Between VERSION 1 and VERSION 2 of this document on Data Retention Policies (DRP), several updates have been made to reflect evolving legal mandates affecting personal data management as well as changes in industry standards. Notably, the section that previously detailed all relevant legal mandates within our institution has now focused solely on current regulations significantly impacting how we manage personal information. Additionally, references to specific deadlines for document acknowledgment have been replaced with a more general term \"last access date,\" indicating an update in policy without specifying exact time frames. The overall similarity score of 0.83 suggests substantial content changes while maintaining the core intent and purpose of optimizing data protection within institutional frameworks as per jurisdictional laws effective from June 1, 2013.",
+      "diff_time_s": 48.954
+    },
+    {
+      "doc_id": "doc_018",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 3,
+      "n_modified": 2,
+      "semantic_similarity": 0.8562,
+      "change_magnitude": 0.7143,
+      "change_summary": "In comparing Version 1 and Version 2 of the document dated April 15, 2018, and September 1, 2020, respectively, several key changes were observed in its content regarding travel policies. The removal from Version 1 specifies that employees should use personal vehicles or public transportation for domestic trips within the United States but mandates registration with Global Airline for international business-related journeys and sets a reimbursement limit of $250 per one-way trip, which remains unchanged in Version 2. The scope has been modified to apply only if expenses exceed policy limits or are not covered by organizational standards and external regulations as they relate specifically to travel costs; additionally, non-essential activities' expenditures will now be penalized according to institutional guidelines (unchanged). Lastly, the submission deadline for requests has been extended from 30 days post-travel in Version 1 to a month after returning home.\n\nIn summary: The document no longer mandates Global Airline registration but maintains its reimbursement limit and travel scope concerning expenses exceeding policy limits or not covered by organizational standards, which now includes penalties for non-essential activities' costs; the submission deadline has been extended from 30 to a month after returning.",
+      "diff_time_s": 74.646
+    },
+    {
+      "doc_id": "doc_018",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 4,
+      "n_modified": 5,
+      "semantic_similarity": 0.851,
+      "change_magnitude": 1.125,
+      "change_summary": "The updated Travel Reimbursement Policy now includes a deadline of two working days post-trip for submitting expense reports and extends its scope to cover offsite conferences, training sessions, workshops, as well as trips that require employee participation. Additionally, the policy has been modified such that any travel costs exceeding $500 per trip must receive pre-approval from senior management before claims can be submitted for reimbursement. The removal of references to compliance with federal laws like FICA taxes and IRS guidelines suggests a shift in focus towards internal organizational standards, although the overall policy similarity remains high at 0.85 out of 1.",
+      "diff_time_s": 46.662
+    },
+    {
+      "doc_id": "doc_019",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 6,
+      "n_modified": 5,
+      "semantic_similarity": 0.8452,
+      "change_magnitude": 1.375,
+      "change_summary": "The Open Records Request Policy has been updated to reflect a narrower focus on relevant departments with specialized policies tailored for those areas of inquiry instead of applying universally across all public officials within the institution as previously stated. The cap on reimbursement costs for document reproduction requests is now set at $20, down from an unspecified range in Version 1. Additionally, references to \"Public Official Record Act (OPRA)\" have been removed since it was upheld and thus no longer relevant information as per the changes made between VERSION 1 and VERSION 2 of this document.",
+      "diff_time_s": 43.513
+    },
+    {
+      "doc_id": "doc_019",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 3,
+      "n_modified": 7,
+      "semantic_similarity": 0.829,
+      "change_magnitude": 1.1111,
+      "change_summary": "The document's scope for public records requests has been reduced from a cap of $20 to $15 based on new cost analyses and regulatory standards aimed at protecting sensitive information while maintaining transparency. The requirement that inquiries be directed specifically towards relevant departments with tailored policies was removed, potentially broadening the accessibility for requesters seeking different types of records across various areas of inquiry without department-specific guidance. Additionally, there is no longer a directive to submit queries in writing; this change might reflect an effort to modernize and streamline communication processes within public agencies or institutions handling such requests.",
+      "diff_time_s": 43.212
+    },
+    {
+      "doc_id": "doc_020",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 4,
+      "n_modified": 6,
+      "semantic_similarity": 0.8147,
+      "change_magnitude": 1.1111,
+      "change_summary": "The revised Cybersecurity Incident Response Policy now includes a mandate for immediate reporting of any unassessed network incidents by IT staff and other relevant personnel within the organization (previously only contractors were mentioned). The policy has been updated to ensure timely communication with all stakeholders, including affected individuals in case of personal data breaches. Additionally, there is now an emphasis on transparency regarding the organization's response efforts for such incidents.\n\n\nThe document no longer mentions a specific advertising campaign about potential threats but has expanded its scope to include third-party service providers and contractors with network access as part of their responsibilities, which was not explicitly stated in the previous version dated November 1, 2013.",
+      "diff_time_s": 47.318
+    },
+    {
+      "doc_id": "doc_020",
+      "v1_id": "v3",
+      "v2_id": "v1",
+      "n_added": 0,
+      "n_removed": 6,
+      "n_modified": 5,
+      "semantic_similarity": 0.8259,
+      "change_magnitude": 1.375,
+      "change_summary": "Between August 1, 2015, and January 1, 2020, no new content was added to Version 2 of the document; however, some modifications were made in terms of policy objectives. The original purpose statement emphasized strengthening incident response capabilities while ensuring compliance with evolving legal frameworks regarding data protection. This objective has been rephrased as \"ms.\" without further context provided for what this abbreviation stands for or represents within the document's updated content, making it unclear and possibly incomplete in its meaning compared to the original statement which was more explicit about enhancing capabilities while ensuring compliance with legal frameworks regarding data protection.\n\nThe removed section from Version 1 of the Cybersecurity Incident Response Policy (CIRP) that has been replaced by \"ms.\" is unclear and lacks context, making it difficult to understand what specific aspect was targeted for removal in terms of strengthening incident response capabilities or ensuring compliance with legal frameworks regarding data protection.\n\nThe scope section also underwent changes where the original document included a detailed list of stakeholders whose data may be affected by security incidents, while Version 2 only mentions \"employees\" without explicitly mentioning contractors, consultants, students, visitors, clients, vendors/suppliers, agents and others who were previously mentioned.\n\nLastly, the policy objectives section was modified to include a new objective of immediate isolation to prevent further damage in case of an incident while removing \"assessment by the assigned security team with support from cybersecurity attacks.\" This change suggests that Version 2 may place more emphasis on containment and mitigation strategies rather than solely focusing on assessing incidents. However, this interpretation is based on incomplete information due to lack of context for \"ms.\" in objectives section as well.",
+      "diff_time_s": 96.963
+    },
+    {
+      "doc_id": "doc_021",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 5,
+      "n_modified": 3,
+      "semantic_similarity": 0.8547,
+      "change_magnitude": 1.0,
+      "change_summary": "In comparing VERSION 1 and VERSION 2 of a document outlining vendor selection policies for an institution, several updates have been made to reflect evolving standards and practices since July 15, 2018. Notably, the policy now emphasizes ethical sourcing by requiring vendors not only to comply with standard regulations but also demonstrate a commitment to eliminating outdated practices such as single-use plastic components from procured goods (a change introduced in VERSION 2). Furthermore, there is an increased focus on labor laws and fair wages for employees. The overall similarity between the two versions remains high at 0.85, indicating that while changes have been made to align with modern expectations of corporate responsibility, many core elements remain consistent across both documents.",
+      "diff_time_s": 49.214
+    },
+    {
+      "doc_id": "doc_021",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 3,
+      "n_modified": 4,
+      "semantic_similarity": 0.8525,
+      "change_magnitude": 0.875,
+      "change_summary": "The revised institutional policy now includes updated technology integration protocols and streamlined processes to enhance efficiency due to recent regulatory changes (modified content). The procurement thresholds for office supplies have been lowered from $3,000 - $15,000 to a new range of $500 - $2,000. Additionally, the policy background has expanded its scope beyond just economic viability and accountable purchasing operations; it now emphasizes sustainable practices as part of vendor qualification criteria (modified content). The commitment mentioned in version 1 regarding maintaining integrity since June 2018 was removed from version 2, indicating a shift towards more recent policy focuses.",
+      "diff_time_s": 46.107
+    },
+    {
+      "doc_id": "doc_022",
+      "v1_id": "v1",
+      "v2_id": "v2",
+      "n_added": 0,
+      "n_removed": 3,
+      "n_modified": 3,
+      "semantic_similarity": 0.8493,
+      "change_magnitude": 0.75,
+      "change_summary": "The document's version from August 15, 2019 (VERSION 1), mentioned that full-time employees could accumulate up to 40 hours of sick leave per year with partial hour deductions allowed if the limit is exceeded due to illness within a calendar year. This excess was refundable in subsequent years as unused time off, subject to justifications and approvals from supervisors or HR personnel (ck leaves). In contrast, by July 1, 2021 (VERSION 2), the document no longer contained this policy on sick leave accumulation. Instead, it introduced a new Family Medical Leave Act (FMLA) procedure where eligible employees can now take up to twelve weeks of unpaid leave per year without risking their job security starting from July 2020 for qualifying medical reasons or in cases involving the birth and care of a newborn child. This policy change reflects an expansion on employee benefits, offering more extensive protection against workplace demands due to health-related issues while also providing additional time off without pay.\n\nKey changes:  \n1. The old sick leave accumulation policy was removed in V2; no annual cap or refundable excess is mentioned anymore. \u2705 (Removed)   \n2. A new FMLA procedure allowing up to twelve weeks of unpaid, job-protected leave for qualifying reasons per year starting from July 2020 has been introduced and will not affect the employee's job security if taken without vacation days during that period.\u2705 (Added)\n3. The eligibility requirements have likely changed to align with FMLA regulations, though specific details are not provided in this summary; it is implied they must now meet new criteria for taking leave under the act starting from July 2020 onwards.\u2753(Mod",
+      "diff_time_s": 98.372
+    },
+    {
+      "doc_id": "doc_022",
+      "v1_id": "v2",
+      "v2_id": "v3",
+      "n_added": 0,
+      "n_removed": 5,
+      "n_modified": 5,
+      "semantic_similarity": 0.8541,
+      "change_magnitude": 1.4286,
+      "change_summary": "The document has undergone significant revisions to its Employee Leave Policy as of July 1st, 2023. The removal of any content that mandates employees must remain strictly in compliance with federal laws and regulations is notable since it suggests a shift towards more flexible or company-specific guidelines. Additionally, the scope has been updated to apply only to full-time employees starting from July 1st, 2021 onward, explicitly excluding part-timers unless they have specific grandfathered rights through union agreements. The document now emphasizes FMLA benefits and introduces a new sick leave policy where the accrual rate is not specified in this summary but indicates an increase beyond standard work hours without additional days off for short absences due to illness, suggesting more lenient policies towards employee health needs while maintaining operational efficiency. The similarity between versions 1 and 2 of the document stands at a high level (0.85), indicating substantial changes with only minor discrepancies remaining in certain areas such as purpose statements or specific accrual rates not detailed herein.",
+      "diff_time_s": 65.305
+    }
+  ]
+}

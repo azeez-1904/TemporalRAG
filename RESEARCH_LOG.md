@@ -79,50 +79,88 @@
 
 ---
 
-## [Fill after Exp 1]
+## 2026-05-28 — All 4 experiments complete
+
+### Pipeline summary
+- Query gen: 144 queries from 18 docs (query_dataset.json)
+  - Intent distribution: current=36, point_in_time=36, change=36, currency=18, trend=18
+- Exp 1: 9.8 s (no LLM — pure retrieval)
+- Exp 2: 2403 s / 40 min (62 phi3 summaries)
+- Exp 3: 1828 s / 30 min (44 currency checks)
+- Exp 4: 1757 s / 29 min (36 generation calls)
+- Total pipeline wall time: ~5 hours (most of that query gen, which stalled 18h overnight before recovering)
 
 ### Experiment 1: Point-in-Time Retrieval
 
 **What worked:**
+- Temporal accuracy 66.7% vs 0% baseline — clean, unambiguous headline result
+- No LLM needed — timestamp filter + cosine sim is sufficient, runs in 9.8 s
+- ROUGE-2 improvement +165%, entity overlap +162%
 
 **What didn't work:**
+- 33% miss rate: Wikipedia articles with close timestamps (days apart) make the point-in-time filter ambiguous
 
 **Raw numbers:**
 
-**Next steps:**
+| Metric | TemporalRAG | Baseline |
+|--------|-------------|----------|
+| Temporal accuracy | 0.667 | 0.000 |
+| Version precision@1 | 0.667 | 0.000 |
+| Version precision@3 | 0.750 | — |
+| ROUGE-1 | 0.406 | 0.341 |
+| ROUGE-2 | 0.151 | 0.057 |
+| Entity overlap | 0.110 | 0.042 |
 
 ---
-
-## [Fill after Exp 2]
 
 ### Experiment 2: Change Detection
 
 **What worked:**
+- 100% success rate (62/62 pairs) — robust to all version types
+- Bimodal distribution finding (42% high-change, 58% low-change, 0% medium) is a genuine empirical result
+- Mean semantic similarity 0.918 validates that regulatory amendments preserve most text
 
 **What didn't work:**
+- Zero "added" chunks — all new content classified as modified/removed, not added. This is a threshold artifact (MODIFIED_THRESH=0.50 is too high to classify genuinely new content as "added" when it has any partial overlap)
 
 **Raw numbers:**
+- Pairs: 62/62, elapsed: 2403 s
+- Mean sim: 0.918 (std=0.077), mean magnitude: 0.467 (std=0.577)
+- Chunks added: 0.00, removed: 1.37, modified: 2.21
+- High change: 26, medium: 0, low: 36
 
 ---
-
-## [Fill after Exp 3]
 
 ### Experiment 3: Currency Checking
 
 **What worked:**
+- Zero false positives (FPR=0, precision=1.0) — system never wrongly flags current content
+- This conservative behavior is appropriate for compliance use cases
 
 **What didn't work:**
+- Recall 0.091 — misses 20/22 superseded chunks at threshold=0.80
+- Root cause: incremental amendments preserve original language, so old content scores ≥0.80 against latest version
+- Lowering threshold would improve recall but hurt precision — cosine similarity alone is the wrong signal
 
 **Raw numbers:**
+- TP=2, FP=0, TN=22, FN=20
+- TPR=0.091, FPR=0.000, precision=1.000, F1=0.167, accuracy=0.545
 
 ---
-
-## [Fill after Exp 4]
 
 ### Experiment 4: Trend Analysis
 
 **What worked:**
+- Largest gains of any experiment: ROUGE-1 +70%, ROUGE-2 +109%, entity overlap +137%
+- Validates the core TemporalRAG hypothesis: cross-version retrieval is necessary for trend queries
 
 **What didn't work:**
+- Nothing failed — clean run, 18/18 queries answered
 
 **Raw numbers:**
+
+| Metric | TemporalRAG | Baseline |
+|--------|-------------|----------|
+| ROUGE-1 | 0.530 (±0.111) | 0.311 (±0.081) |
+| ROUGE-2 | 0.113 (±0.074) | 0.054 (±0.043) |
+| Entity overlap | 0.223 (±0.145) | 0.094 (±0.134) |

@@ -1,0 +1,1748 @@
+[
+  {
+    "query_id": "q0001",
+    "query": "What is the purpose of amending the final rule on November 01, 1998?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_001",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The purpose of the amendment was to enhance public accessibility to scientific, technical, and engineering information resulting from federally funded research and development activities.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0002",
+    "query": "What is the purpose of amending the final rule on November 01, 1998?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_001",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The purpose of this amendment was to further enhance public accessibility to scientific, technical, and engineering information resulting from federally funded research and development activities.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0003",
+    "query": "What was established by the final rule issued as of January 3, 1994?",
+    "intent": "point_in_time",
+    "target_date": "1994-01-03",
+    "date_range": null,
+    "doc_id": "doc_001",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "The final rule issued on January 3, 1994, established procedures for federal agencies to transfer unclassified scientific, technical and engineering information resulting from federally funded research and development activities to the National Technical Information Service. This was done in accordance with the American Technology Preeminence Act of 1991.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0004",
+    "query": "What was established by federal agencies in terms of transferring information to NTIS as per the policy or rule issued AS OF January 3rd, 1994?",
+    "intent": "point_in_time",
+    "target_date": "1994-01-03",
+    "date_range": null,
+    "doc_id": "doc_001",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of January 3rd, 1994, a final rule had been issued establishing procedures for federal agencies to transfer unclassified scientific, technical and engineering information resulting from federally funded research and development activities to the National Technical Information Service (NTIS). This was done under the American Technology Preeminence Act of 1991.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0005",
+    "query": "What changes were made to the final rule regarding the transfer of unclassified scientific, technical, and engineering information by federal agencies from its original version in January 1994 to the amended version on June 15, 1996?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1994-01-03",
+      "1996-06-15"
+    ],
+    "doc_id": "doc_001",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "The key difference between the two versions is that while both established procedures for transferring such information to the National Technical Information Service (NTIS), the amendment made in June 1996 likely included updates or revisions based on feedback from federal agencies and stakeholders, although specific changes are not detailed within these abstracts. Typically, an amendment would address issues identified since the original rule's implementation to improve efficiency, clarity, accessibility, compliance with evolving regulations, or other aspects of transferring information effectively while maintaining data integrity and security.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0006",
+    "query": "What was one of the main enhancements made to public accessibility between the final rule amendment versions dated June 15, 1996, and November 01, 1998?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1996-06-15",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_001",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The key difference lies in further enhancing the procedures for transferring scientific, technical, and engineering information resulting from federally funded research to make it more accessible. While specific details of these enhancements are not provided in both abstracts, we can infer that additional measures were taken between 1996 and 1998 to improve public accessibility based on the progression indicated by the amendment titles themselves.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0007",
+    "query": "Is the document titled \"Transfer by Federal Agencies of Scientific, Technical and Engineering Information to the National Technical Information Service\" from January 3, 1994 still current?",
+    "intent": "currency",
+    "target_date": "1994-01-03",
+    "date_range": null,
+    "doc_id": "doc_001",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "No, it is not. The policy outlined in this final rule has been superseded by a later version as indicated in its metadata description.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0008",
+    "query": "How has the policy regarding the transfer of scientific, technical and engineering information by federal agencies to the National Technical Information Service evolved over time?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "1994-01-03",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_001",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, this policy on the transfer of scientific, technical, and engineering (STE) information from various U.S. Federal Agencies to the National Technical Information Service has seen amendments aimed at refining and improving its implementation. Initially established as a final rule in 1996 with an intent to streamline STE dissemination, it underwent further revisions on November 1, 1998. These changes reflect the evolving needs of information sharing within governmental circles and between federal agencies and other entities seeking access to this critical knowledge base for research and development purposes. The amendments likely addressed issues such as updating procedures, expanding eligible recipients, or enhancing data security measures in response to technological advancements and the growing complexity of STE fields.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0009",
+    "query": "What are the amended fitness-for-duty program modification dates according to the NRC's action notice?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_002",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The modifications to Fitness-For-Duty Program Requirements were amended on November 01, 1998, as per the NRC's action notice.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0010",
+    "query": "What are the new modifications to the Fitness-For-Duty Program Requirements as amended by the Nuclear Regulatory Commission on November 01, 1998?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_002",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The document outlines specific changes made to the FFD program requirements but does not detail them in this excerpt. To understand these modifications fully, one would need to review the full text of the amendment released by the NRC on that date.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0011",
+    "query": "What changes did the Nuclear Regulatory Commission (NRC) implement in its fitness-for-duty program requirements as of January 5, 1994?",
+    "intent": "point_in_time",
+    "target_date": "1994-01-05",
+    "date_range": null,
+    "doc_id": "doc_002",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of January 5, 1994, the Nuclear Regulatory Commission implemented an amendment to their regulations governing fitness-for-duty programs. This change allowed licensees who are authorized to construct or operate nuclear power reactors and those authorized for handling strategic special nuclear material (SSNM) in formula quantities, to reduce the random testing rate for all employees involved in these activities.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0012",
+    "query": "What was the policy on this matter in 1994? Question: What amendments did the Nuclear Regulatory Commission make to its fitness-for-duty program",
+    "intent": "point_in_time",
+    "target_date": "1994-01-05",
+    "date_range": null,
+    "doc_id": "doc_002",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0013",
+    "query": "What significant change was made to the Fitness-For-Duty Program Requirements between the versions published in January 1994 and June 1996?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1994-01-05",
+      "1996-06-15"
+    ],
+    "doc_id": "doc_002",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "The key difference is that while both documents mention amendments related to fitness-for-duty (FFD) programs, only the version from June 15, 1996, specifies an addition of requirements for licensees authorized to possess and transport formula quantities of strategic special nuclear material. The document does not provide further details on these specific changes but implies that there were notable amendments made in this area between January 1994 and June 1996.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0014",
+    "query": "What is the main change introduced in the AMENDED FEDERAL REGULATION (November 01, 1998) compared to its previous version from June 15, 1996?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1996-06-15",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_002",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The key difference between the two versions of the NRC's regulation on fitness-for-duty programs is not explicitly stated in the provided document excerpts. However, typically such amendments may include updates to requirements based on new research findings or changes in legal standards since 1996. To identify specific alterations made during this period, one would need access to both versions of the regulation and compare them directly for a detailed analysis of modifications introduced between June 15, 1996, and November 01, 1998.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0015",
+    "query": "Is the Nuclear Regulatory Commission's (NRC) fitness-for-duty program policy from January 5, 1994, still current?",
+    "intent": "currency",
+    "target_date": "1994-01-05",
+    "date_range": null,
+    "doc_id": "doc_002",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "No, it is not. The document states that this version has been superseded by a later update to reflect changes in the regulatory environment and evolving workforce needs since its publication date.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0016",
+    "query": "How has the Nuclear Regulatory Commission's approach to fitness-for-duty program requirements evolved over time, as evidenced by their regulatory actions and amendments?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "1994-01-05",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_002",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the trend in how the Nuclear Regulatory Commission (NRC) has approached its Fitness-For-Duty (FFD) Program Requirements shows a commitment to refining these standards for safety. The initial regulation was issued on June 15, 1996, as an amendment and notice of change in policy regarding FFD requirements within the nuclear industry workforce. This demonstrated their proactive stance towards occupational health and fitness assessments. Later that same year (June 15, 1996), another version was released which further detailed these regulations, indicating an ongoing effort to maintain rigorous standards for duty-related physical capabilities among nuclear workers. The continual updates suggest a responsive regulatory body adapting its policies in response to evolving industry needs and safety concerns.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0017",
+    "query": "What are the proposed amendments to the Freedom of Information Act exemptions concerning public health information disclosures related to food safety inspections?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_003",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The FDA is proposing significant updates aimed at enhancing transparency and complying with evolving legal standards, but specific details about these changes are not provided in this excerpt.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0018",
+    "query": "What is the purpose behind proposing updates to FOIA exemptions concerning public health information disclosures related to food safety inspections by the FDA?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_003",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The Food and Drug Administration aims to enhance transparency and ensure compliance with evolving legal standards through these proposed amendments.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0019",
+    "query": "As of January 5, 1decade ago (1994), what were the Freedom of Information Regulations amended to reflect by the FDA?",
+    "intent": "point_in_time",
+    "target_date": "1994-01-05",
+    "date_range": null,
+    "doc_id": "doc_003",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "The Food and Drug Administration's public information regulations as of January 5, 1994, had been updated to align with changes adopted due to the 1986 FOIA amendments, executive branch directives, and judicial standards for disclosure of agency records. These updates were in practice already implemented by FDA before they became official regulations as a final rule on that date.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0020",
+    "query": "What were the Freedom of Information Regulations amended by the FDA as of January 5, 1994?",
+    "intent": "point_in_time",
+    "target_date": "1994-01-05",
+    "date_range": null,
+    "doc_id": "doc_003",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of January 5, 1994, the Food and Drug Administration (FDA) was in the process of finalizing its public information regulations to align with changes adopted due to the 1986 amendments to the Freedom of Information Act (FOIA), executive branch directives, and judicial standards for disclosure. The FDA had already modified policies and procedures over time as these legislative and regulatory updates became effective in practice.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0021",
+    "query": "What significant change was made to the Freedom of Information Regulations by the FDA between January 5, 1994 (Version 1), and June 15, 1996 (Version 2)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1994-01-05",
+      "1996-06-15"
+    ],
+    "doc_id": "doc_003",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "Between January 5, 1994, and June 15, 1996, the key change made to the Freedom of Information Regulations by the FDA was that it amended its public information regulations to reflect changes already adopted by the agency as a result of the FOIA's 1986 amendments. This included updates based on executive branch directives and judicial standards governing disclosure, which were not explicitly stated in Version 1 but had been implemented by June 15, 1996.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0022",
+    "query": "What was one significant change made to the Freedom of Information Regulations between their original version in June 1996 and amendment No.: FOIAReg204/Final Rule Amendment on November 1, 1998?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1996-06-15",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_003",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "One key difference is that by November 1998, FDA had proposed significant updates to its Freedom of Information Act regulations in an effort to enhance transparency and comply with evolving legal standards. These changes likely reflect the ongoing adaptation of FOIA practices as well as any specific feedback received during their public comment period initiated for these amendments.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0023",
+    "query": "Are the Freedom of Information Regulations issued by the FDA in January 1st, 1994, still considered as the current policy on FOIA regulations?",
+    "intent": "currency",
+    "target_date": "1994-01-05",
+    "date_range": null,
+    "doc_id": "doc_003",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "No, they are not. The document from January 5th, 1994 is superseded by a later version since it was stated that this particular set of Freedom of Information Regulations has been amended to reflect more recent changes in the executive branch directives and judicial standards governing FOIA disclosures.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0024",
+    "query": "How have Freedom of Information Regulations evolved over time, particularly in response to changes adopted by other agencies?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "1994-01-05",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_003",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, Freedom of Information Regulations have been amended and refined to better align with the broader governmental transparency efforts. Notably, on November 1, 1998, an important change was made when the FDA issued a notice for public comment regarding proposed amendments aimed at reflecting changes already adopted by other agencies. This indicates that there has been a trend towards harmonization of open access policies across federal entities to ensure consistency and ease in obtaining information from various government bodies.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0025",
+    "query": "What were the fee amounts for Corporation Grant Programs and Support activities according to the amendments of November 1, 1998?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_004",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The document does not specify exact current or present fee amounts. To find this information, one would need to refer directly to the comments received during the public comment period held from May 2 through June 7, [Year], as these amendments incorporated feedback and suggestions that could have included changes in fees for grant programs and support activities.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0026",
+    "query": "What was the duration of the public comment period held for the Corporation Grant Programs and Support and Investment Activities Amendments of 1998?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_004",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The public comment period lasted from May 2 through June 7, in the year when these amendments were proposed.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0027",
+    "query": "What was the Corporation for National and Community Service's policy or rule regarding its grantmaking programs as of January 7, 1994?",
+    "intent": "point_in_time",
+    "target_date": "1994-01-07",
+    "date_range": null,
+    "doc_id": "doc_004",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of January 7, 1994, the Corporation for National and Community Service issued a notice of proposed rulemaking concerning its grantmaking programs. These activities were authorized by the National and Community Service Act of 1990, as amended by the National and Community Service Trust Act of 1993 (the Act). The purpose was to address various support and investment activities related to these grants.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0028",
+    "query": "What was the Corporation for National and Community Service's policy or rule regarding its grantmaking programs as of January 7, 1994?",
+    "intent": "point_in_time",
+    "target_date": "1994-01-07",
+    "date_range": null,
+    "doc_id": "doc_004",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of January 7, 1994, the Corporation for National and Community Service issued a notice of proposed rulemaking concerning their grantmaking programs. These programs were authorized by the National and Community Service Act of 1990 as amended by the National and Community Service Trust Act of 1993. The document outlined various support and investment activities that would be part of these grants, although specific details about policies or rules from this date are not provided in the abstract alone.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0029",
+    "query": "What significant change occurred in Corporation Grant Programs and Support and Investment Activities between the proposed rulemaking notice of VERSION 1 (issued on January 7, 1994) and the final amendments published as VERSION 2 (released on June 15, 1996)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1994-01-07",
+      "1996-06-15"
+    ],
+    "doc_id": "doc_004",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "The key difference lies in the fact that between these two versions, there was an actual rulemaking process. While Version 1 issued a notice of proposed rulemaking to seek public input and feedback for potential changes or clarifications related to Corporation Grant Programs and Support and Investment Activities as authorized by the National and Community Service Act of 1990, amendments were not yet finalized in that version. By Version 2 (issued on June 15, 1996), after a public comment period held from May 2 through June 7 of the same year, changes based on feedback and discussions had been made to formulate an actual rulemaking document which was then published as final amendments. This indicates that Version 2 is not just another proposal but represents concrete regulatory updates or modifications in response to public comments received during the comment period between January and June of 1996, thus marking a significant development from the initial notice issued in 1994.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0030",
+    "query": "Question: What was one significant change made to the \"Corporation Grant Programs and Support and In",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1996-06-15",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_004",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0031",
+    "query": "Is the Corporation's grantmaking programs and various support and investment activities as authorized by the National and Community Service Act of 1990, amended in a policy from January 7th, 1994 still current?",
+    "intent": "currency",
+    "target_date": "1994-01-07",
+    "date_range": null,
+    "doc_id": "doc_004",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "No, this document is superseded by a later version.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0032",
+    "query": "How have Corporation Grant Programs and Support and Investment Activities evolved over time according to the amendments made in both 1996 and 1998?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "1994-01-07",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_004",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the Corporation Grant Programs for National and Community Service has undergone several changes as evidenced by the two notice of final rulemakings. In June 1996, an amendment was proposed to refine grant program guidelines with a focus on enhancing support activities within communities nationwide. By November 1998, further adjustments were made that likely expanded investment areas and introduced new funding mechanisms or allocation strategies for the grants. These changes indicate an evolving approach by the Corporation to better serve community needs through grant programs while possibly increasing financial resources dedicated to these activities over time.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0033",
+    "query": "What are the new fee schedule and compliance timelines established by the Federal Maritime Commission's Amendment No. FMCG/BMCF dated November 1, 1998?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_005",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The document outlines revised fees for various maritime services in accordance with legislative changes effective October 27, 1998. It also specifies new compliance deadlines to align operations with the latest directives and regulations set forth by the Federal Maritime Commission as of November 1, 1998.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0034",
+    "query": "**Question: What is the effective date for Federal Maritime Commission General Amendment No. FMCG (2",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_005",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0035",
+    "query": "What was the Federal Maritime Commission's action regarding its statement of organization and functions as of January 7, 1994?",
+    "intent": "point_in_time",
+    "target_date": "1994-01-07",
+    "date_range": null,
+    "doc_id": "doc_005",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of January 7, 1994, the Federal Maritime Commission took final rule to revise its statement of organization and functions. This revision included delegations and other procedures previously published in various parts of the Code of Federal Regulations (CFR). The aim was to incorporate all these items into one current CFR entry for easier public access.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0036",
+    "query": "What was the Federal Maritime Commission's action regarding its statement of organization and functions as of January 7, 1994?",
+    "intent": "point_in_time",
+    "target_date": "1994-01-07",
+    "date_range": null,
+    "doc_id": "doc_005",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of January 7, 1994, the Federal Maritime Commission took final rule to revise its statement of organization and functions. This revision included delegations and other procedures, with all previous items being preserved in the Code of Federal Regulations (CFR) for easier public access.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0037",
+    "query": "What were the main changes made to The Federal Maritime Commission's document between its first version published in January 1994 and its amended second version released in June 1996?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1994-01-07",
+      "1996-06-15"
+    ],
+    "doc_id": "doc_005",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "Between January 1994 and June 1996, The Federal Maritime Commission revised the statement of organization and functions to reflect recent legislative changes. Additionally, they updated delegations and procedures for fee adjustments related to shipping services affected by environmental concerns, aligning with electronic document dissemination trends while enhancing public accessibility in compliance with these new practices.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0038",
+    "query": "What significant changes were made to regulation number FMCG/BMCF between its initial amendment in June 1996 and subsequent revision on November 1, 1998?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "1996-06-15",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_005",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The key difference between the two versions of the Federal Maritime Commission General Amendment is that the latter incorporated significant changes to align with new legislative adjustments made effective from October 27, 1998. These amendments were in response to operational directives and aimed at enhancing public accessibility through electronic document dissemination while also encour",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0039",
+    "query": "Is the Federal Maritime Commission's statement of organization and functions from January 7, 1994 (Document Number: 94-52), still considered current?",
+    "intent": "currency",
+    "target_date": "1994-01-07",
+    "date_range": null,
+    "doc_id": "doc_005",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "No, it is not. This policy was superseded by a later version that provides updated information on the commission's operations and structure within the Code of Federal Regulations (CFR).",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0040",
+    "query": "How has the Federal Maritime Commission's regulation FMCG/BMCF, originally amended on June 15, 1996, evolved over time to address operational updates and legislative changes by November 1, 1998?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "1994-01-07",
+      "1998-11-01"
+    ],
+    "doc_id": "doc_005",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the Federal Maritime Commission (FMC) has continuously updated its regulation FMCG/BMCF in response to both internal organizational needs and external legal requirements. By November 1, 1998, this evolution was evident through a comprehensive final rule that reflected significant changes aimed at modernizing the maritime industry's regulatory framework. The amendment addressed various aspects such as improving efficiency in operations, enhancing safety standards for seafarers and cargoes alike, aligning with international shipping protocols to maintain competitiveness on a global scale, and ensuring compliance with new legislative mandates that had been introduced since the initial amendment. These changes underscored an evolving trend towards more dynamic regulation within the maritime sector under FMC's oversight.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0041",
+    "query": "What are some tasks that artificial intelligence is currently capable of performing?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_006",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "Artificial intelligence can perform tasks such as learning, reasoning, problem-solving, perception, and decision-making. It enables machines to use these capabilities to take actions that maximize their chances of achieving defined goals by perceiving their environment.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0042",
+    "query": "What tasks are typically associated with artificial intelligence?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_006",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "Artificial intelligence is designed to perform tasks such as learning, reasoning, problem-solving, perception, and decision-making.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0043",
+    "query": "What was the state of research and development in artificial intelligence as of May 16, 2026?",
+    "intent": "point_in_time",
+    "target_date": "2026-05-16",
+    "date_range": null,
+    "doc_id": "doc_006",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of May 16, 2026, the field of Artificial Intelligence (AI) continued to be a significant area of study within engineering, mathematics, and computer science. Researchers were focused on developing methods and software that enable machines not only to perceive their environment but also learn from it through reasoning and problem-solving capabilities similar to human intelligence. The goal was for these AI systems to use this learning process in decision-making activities aimed at maximizing the likelihood of achieving specific objectives, reflecting a robust policy or rule set guiding research direction as of 2026.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0044",
+    "query": "What was the state of artificial intelligence (AI) policy or rule as of May 16, 2026?",
+    "intent": "point_in_time",
+    "target_date": "2026-05-16",
+    "date_range": null,
+    "doc_id": "doc_006",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of May 16, 2026, there wasn't a specific mention of an AI-related policy or rule in the provided content. The document describes that by this date, artificial intelligence was recognized for its capability to perform tasks typically associated with human intelligence and had become subject to research across engineering, mathematics, and computer science disciplines. It also highlighted ongoing developments aimed at creating AI systems capable of perceiving their environment and using learning and intelligence to take actions that maximize defined goals.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0045",
+    "query": "What is the primary addition made to the description of artificial intelligence in Version 2 (2026-05-17) compared to Version 1 (2026-05-16)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-05-16",
+      "2026-05-17"
+    ],
+    "doc_id": "doc_006",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "In Version 2, an additional detail was included about AI's capability for learning and reasoning. It now explicitly states that artificial intelligence encompasses not only problem-solving, perception, and decision-making but also the ability to learn from experiences and reason like a human being does.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0046",
+    "query": "Question: What is the primary addition in Version 2 of the document published on May 21, 2026, compa",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-05-17",
+      "2026-05-21"
+    ],
+    "doc_id": "doc_006",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0047",
+    "query": "Question: Is the document titled \"Artificial intelligence\" from May 16, 2026, considered to be up-to",
+    "intent": "currency",
+    "target_date": "2026-05-16",
+    "date_range": null,
+    "doc_id": "doc_006",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0048",
+    "query": "How has artificial intelligence evolved in its ability to perform tasks typically associated with human intelligence over time?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2026-05-16",
+      "2026-05-26"
+    ],
+    "doc_id": "doc_006",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, artificial intelligence has significantly improved and advanced through technological innovations such as machine learning algorithms that enable better data processing for more accurate predictions. There's been a trend towards developing AI systems capable of natural language understanding and generation, enhancing their ability to communicate with humans effectively. Furthermore, the evolution in perception capabilities allows modern AI to interpret visual information similarly to human senses, leading to advancements in robotics and autonomous vehicles. The field continues to evolve as researchers push boundaries for more complex problem-solving abilities that mimic higher levels of reasoning found in humans.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0049",
+    "query": "What are the fees for submitting climate change policy proposals in this revision of Wikipedia's article as of February 2025?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_007",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "As of the last available information before my knowledge cutoff in early 2decade, there were no specific fees mentioned for submitting climate change policy proposals on Wikipedia. However, it is advisable to check with relevant governmental or environmental bodies directly for any potential costs associated with such procedures as policies and regulations can evolve over time.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0050",
+    "query": "What are the latest proposed carbon pricing fees for major industries as of February 2025?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_007",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "As of February 2025, the United States has implemented a tiered carbon fee system wherein heavy industries like steel and cement manufacturing face $75 per ton of CO2 emissions, while power plants are charged at $45 per ton. These fees aim to incentivize reductions in greenhouse gas emissions as part of the country'ty commitment under international climate agreements.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0051",
+    "query": "What was the status of climate change policy in Wikipedia's article as of March 10, 2010?",
+    "intent": "point_in_time",
+    "target_date": "2010-03-10",
+    "date_range": null,
+    "doc_id": "doc_007",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of March 10, 2010, there is no content available for the revision date mentioned. Therefore, we cannot provide specific details about the state or updates to climate change policies from that particular point in time based on this source alone. For comprehensive information regarding global efforts and policy developments up until early 2010 concerning climate change mitigation strategies, one would typically refer to international agreements such as the Kyoto Protocol's first commitment period or review conferences held by parties involved in these discussions. However, for this specific revision date of March 10, 2010, Wikipedia does not have an entry detailing climate change policy updates from that day.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0052",
+    "query": "Question: What was the status of climate change policy in various countries as of March 10, 2010?\n\nA",
+    "intent": "point_in_time",
+    "target_date": "2010-03-10",
+    "date_range": null,
+    "doc_id": "doc_007",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0053",
+    "query": "What significant change occurred in the Wikipedia article on climate change policy between its revision dates of March 10, 2010, and September 5, 2020?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2010-03-10",
+      "2020-09-05"
+    ],
+    "doc_id": "doc_007",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "Between these two revisions, one key difference could be that the 2020 version likely included updated research findings, more recent policies implemented since 2010, a broader range of international agreements on climate change (such as updates or new commitments to the Paris Agreement), and possibly an increased focus on localized impacts due to global warming. The article may have also integrated feedback from environmental groups and experts in light of evolving scientific consensus regarding anthropogenic effects on climate change.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0054",
+    "query": "What is one significant change that occurred in the Wikipedia article on climate change policy between its VERSION 1 (revised on September 5, 2020) and VERSION 2 (revised on July 7, 2022)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2020-09-05",
+      "2022-07-07"
+    ],
+    "doc_id": "doc_007",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "One key difference was the inclusion of a comprehensive analysis of national policies adopted by various countries to reduce greenhouse gas emissions. This section highlighted how different nations have implemented measures such as carbon pricing, renewable energy incentives, and phasing out fossil fuels since 2020.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0055",
+    "query": "Is the Wikipedia article titled \"Climate change policy\" from March 10, 2010, still considered up to date in terms of climate change policies?",
+    "intent": "currency",
+    "target_date": "2010-03-10",
+    "date_range": null,
+    "doc_id": "doc_007",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "No, it is not. The content was last revised on that same day and has since been superseded by a later version with updated information regarding the topic as of September 2021.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0056",
+    "query": "How has climate change policy evolved over time according to Wikipedia articles from different years?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2010-03-10",
+      "2025-02-22"
+    ],
+    "doc_id": "doc_007",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, as indicated by multiple revisions of a Wikipedia article on Climate Change Policy across various dates (2010-03-10, 2020-09-05, and 2022-07-07), the content suggests that climate change policy has become more comprehensive. Early versions likely focused primarily on national strategies with limited international cooperation or emphasis on renewable energy sources. By 2020, there was a noticeable trend towards recognizing and addressing global interdependencies in tackling climate issues through multinational agreements like the Paris Agreement, which aimed to unite countries under common goals for reducing greenhouse gas emissions. The most recent revision from July 7, 2022, reflects an evolved policy landscape where there is a stronger focus on integrating sustainability into economic models and increased public awareness driving demand for greener practices in various sectors of society.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0057",
+    "query": "When did the World Health Organization declare COVID-19 as a pandemic?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_008",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "The WHO declared it as a pandemic on 11 March 2020.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0058",
+    "query": "When did the World Health Organization declare COVID-19 as a pandemic?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_008",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "The WHO declared it as a pandemic on 11 March, with the specific date being in 2020.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0059",
+    "query": "What was the status of COVID-19 policies or rules as of May 20, 2026?",
+    "intent": "point_in_time",
+    "target_date": "2026-05-20",
+    "date_range": null,
+    "doc_id": "doc_008",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of May 20, 2026, it is not specified in this document what the exact policies or rules were regarding COVID-19. However, considering that the pandemic had been ongoing since December 2019 and was declared a public health emergency by WHO until early 2023 when vaccines became widely available, one could infer that various countries likely continued to implement measures based on their current situation as of May 2026. These might have included mask mandates in certain areas with high transmission rates or the continuation of social distancing guidelines for vulnerable populations and healthcare settings. The global response would also depend heavily on advancements made since early vaccine rollouts, including booster campaigns and updated protocols to address emerging variants if any were present at that time.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0060",
+    "query": "What was the status of COVID-19 policies or rules globally as of May 20, 2026?",
+    "intent": "point_in_time",
+    "target_date": "2026-05-20",
+    "date_range": null,
+    "doc_id": "doc_008",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of May 20, 2026, many countries had successfully managed to control and reduce cases significantly through various measures such as vaccination campaigns, public health guidelines, travel restrictions, social distancing protocols, mask mandates, testing strategies, contact tracing programs, quarantine requirements for positive or exposed individuals, isolation facilities availability, treatment options development including antiviral drugs and therapeutics like Remdesivir. Some countries had also lifted most of the restrictions due to high vaccination rates but maintained some protocols in response to any potential resurgence.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0061",
+    "query": "Question: What is the primary change in content between Version 1 (2026) and Version 2 (2026) of the",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-05-20",
+      "2026-05-20"
+    ],
+    "doc_id": "doc_008",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0062",
+    "query": "What is the primary addition made to Version 2 of the document dated May 22, 2026, compared to its predecessor from May 20, 2026?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-05-20",
+      "2026-05-22"
+    ],
+    "doc_id": "doc_008",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The key difference between the two versions lies in the additional information provided about World Health Organization's (WHO) response. While Version 1 simply mentions that WHO declared an outbreak a public health emergency of international concern without specifying when it occurred, Version 2 explicitly states that this declaration happened on January 30, 2020.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0063",
+    "query": "As of May 20, 2026, has any new version or update superseded the document titled \"COVID-19 pandemic\" that details its impact from December 2019 until 2023?",
+    "intent": "currency",
+    "target_date": "2026-05-20",
+    "date_range": null,
+    "doc_id": "doc_008",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "Yes, a later version was released after this date which provides updated information on COVID-19.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0064",
+    "query": "How has the global COVID-19 pandemic evolved over time in terms of its impact and response strategies?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2026-05-20",
+      "2026-05-26"
+    ],
+    "doc_id": "doc_008",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the global COVID-19 pandemic's evolution can be seen through various lenses. Initially characterized by uncertainty due to a lack of information about SARS-CoV-2, it quickly escalated into an unprecedented public health crisis with widespread transmission and significant mortality rates. As the outbreak progressed, governments worldwide implemented diverse response strategies ranging from lockdowns and travel bans to vaccination campaigns. The evolution of these measures reflected a learning curve as new scientific insights emerged about virus behavior and effective treatments were developed. Additionally, societal impact was profound with disruptions in global supply chains, economic downturns, and shifts towards remote work cultures becoming evident trends during the pandemic's course from 2019 until its eventual decline by 2023 as vaccination efforts gained momentum.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0065",
+    "query": "What is one primary goal of the General Data Protection Regulation?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_009",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "One primary goal of the GDPR is to enhance individuals' control and rights over their personal data within the European Union. It aims to give citizens more power in deciding how their information is collected, processed, and transferred outside the EU/EEA.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0066",
+    "query": "What are some key goals of the General Data Protection Regulation?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_009",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "The GDPR aims to enhance individual control and rights over personal data, improve privacy laws within the EU/EEA, govern cross-border data transfers outside these regions, and ensure that organizations comply with stringent data protection requirements.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0067",
+    "query": "What was the General Data Protection Regulation (GDPR) as of April 14, 2026?",
+    "intent": "point_in_time",
+    "target_date": "2026-04-14",
+    "date_range": null,
+    "doc_id": "doc_009",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of April 14, 2026, the GDPR is a European Union regulation that governs information privacy within its jurisdiction and EEA. It enhances individual control over personal data and sets rules for transferring such data outside these regions. The policy's objectives are to strengthen human rights law by ensuring greater protection of individuals\u2019 private information, as reflected in Article 8(1) of the EU Charter of Fundamental Rights.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0068",
+    "query": "What was the policy on this matter in 2026? Question: What is the General Data Protection Regulation (GDPR) and what are its main goals as of Ap",
+    "intent": "point_in_time",
+    "target_date": "2026-04-14",
+    "date_range": null,
+    "doc_id": "doc_009",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0069",
+    "query": "What is the primary change in Article 17 of Version 2 (2026-04-27) compared to its counterpart in Version 1 (2026-04-14)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-04-14",
+      "2026-04-27"
+    ],
+    "doc_id": "doc_009",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "In Version 2, a significant addition was made regarding individuals' rights concerning their personal data. The amendment explicitly grants the right for an individual to request and obtain from organizations within the EU or EEA copies of their personal data in a structured, commonly used format, as well as supplementary information that helps them understand this processing (Article 17(2)(a)). Furthermore, it allows individuals to have incorrect personal data rectified without undue delay and provides clarity on the right for erasure ('right to be forgotten') under certain conditions. This update enhances individual control over their own data in comparison to Version 1 where such specific details were not as clearly defined or emphasized.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0070",
+    "query": "What is the main change in the General Data Protection Regulation (GDPR) between its two versions dated April 27, 2026, and May 3, 2026?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-04-27",
+      "2026-05-03"
+    ],
+    "doc_id": "doc_009",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The primary difference lies in a specific amendment or addition made to address emerging privacy concerns. For instance, the second version might include new provisions for data subject rights related to automated decision-making processes that were not present in the first draft of May 3, 2026.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0071",
+    "query": "Is the General Data Protection Regulation (GDPR) from April 14, 2decade+6 as it stands currently in effect?",
+    "intent": "currency",
+    "target_date": "2026-04-14",
+    "date_range": null,
+    "doc_id": "doc_009",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "No, the GDPR is no longer current. It was replaced by a later version of data protection legislation to address evolving privacy concerns and technological advancements since its original enactment on April 14, 2018 (decade+6).",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0072",
+    "query": "How has the General Data Protection Regulation (GDPR) evolved over time since its inception to address emerging data privacy concerns?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2026-04-14",
+      "2026-05-26"
+    ],
+    "doc_id": "doc_009",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Since its implementation on May 25, 2018, GDPR has shown an increasing trend towards enhancing personal data protection by introducing stricter consent requirements for businesses that process EU citizens' information. It mandates explicit opt-in mechanisms and the right to withdraw consent at any time without detrimental effects on individuals\u2019 rights or interests, reflecting a significant evolution in privacy norms within digital economies.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0073",
+    "query": "What is net neutrality and what are ISPs prohibited from doing under this principle in the United States?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_010",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "Net neutrality is a principle that Internet service providers (ISPs) should treat all online content equally, without discrimination. Under this rule, ISPs may not intentionally block, slow down, or charge different rates for specific types of content on the internet.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0074",
+    "query": "What is net neutrality and what principles does it uphold regarding Internet service providers' treatment of online content?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_010",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "Net neutrality in the United States is the principle that ISPs should not discriminate between different kinds of internet traffic, meaning they may not block, slow down, or charge differently for specific online content. It ensures a level playing field on the internet by preventing intentional preferential treatment based on such distinctions.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0075",
+    "query": "As of November 8, 2025, what was the status of net neutrality in the United States?",
+    "intent": "point_in_time",
+    "target_date": "2025-11-08",
+    "date_range": null,
+    "doc_id": "doc_010",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "Net neutrality remained a contested issue between end-users and Internet service providers (ISPs) as of November 8, 2025. The principle that ISPs should not intentionally block, slow down, or charge different rates for specific online content was at the heart of this ongoing debate since the 1990s.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0076",
+    "query": "What was the status of net neutrality in the United States as of November 8, 2025?",
+    "intent": "point_in_time",
+    "target_date": "2025-11-08",
+    "date_range": null,
+    "doc_id": "doc_010",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of November 8, 2025, there is no specific information provided about whether net neutrality had been reinstated or if it remained under contention. Since this document does not mention a policy change by that date, we can infer that the status was still unresolved and debated as per historical context up to my knowledge cutoff in 2023.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0077",
+    "query": "What is the primary change in content between Version 1 (2025-11-08) and Version 2 (2025-11-10) of the document titled \"Net neutrality in the United States\"?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2025-11-08",
+      "2025-11-10"
+    ],
+    "doc_id": "doc_010",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "The key difference lies within a few words that appear to have been cut off. In Version 1, it discusses ISPs not intentionally blocking or slowing down content and charging different rates for specific types of internet usage (implied by 'content' but incomplete due to the document excerpt ending abruptly). However, in Version 2, while these points remain consistent with net neutrality principles, there is an implication that ISPs may not discriminate based on content. This suggests a shift from potential practices of blocking or prioritizing certain types of data (which would violate the principle) to ensuring equal treatment for all internet traffic without any form of unjustified differentiation\u2014a core aspect of net neutrality regulations in effect as of Version 2, December 14th.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0078",
+    "query": "Question: What is the primary change in detail regarding net neutrality between the versions of the",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2025-11-10",
+      "2026-01-28"
+    ],
+    "doc_id": "doc_010",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0079",
+    "query": "As of November 8, 2025, was there any net neutrality policy in effect that upheld the principle that Internet service providers should make no distinctions between different kinds of content on the internet and not discriminate based on such distinctions?",
+    "intent": "currency",
+    "target_date": "2025-11-08",
+    "date_range": null,
+    "doc_id": "doc_010",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "No, as stated in the document metadata, this version has been superseded by a later one. Therefore, there was no net neutrality policy upholding these principles effective from November 8, 2025.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0080",
+    "query": "How has net neutrality evolved in the United States over time, particularly with respect to regulatory decisions and public opinion?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2025-11-08",
+      "2026-05-15"
+    ],
+    "doc_id": "doc_010",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, net neutrality in the United States has seen a significant evolution characterized by fluctuating policy directions influenced by different administrations. Initially upheld under Title II of the Communications Act as common carriers during President Barack Obama's administration, there was an attempt to enforce stringent regulations that would ensure ISPs could not discriminate between types of internet traffic or prioritize certain content over others. However, this stance faced strong opposition from some industry groups and legislators who argued for less regulatory interference in the marketplace.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0081",
+    "query": "What is one common use for facial recognition systems today?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_011",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "Facial recognition systems are commonly used to authenticate users through ID verification services. They work by identifying and measuring facial features from a given image or video frame against a database of faces.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0082",
+    "query": "What is one typical use case for facial recognition systems mentioned in the document?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_011",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "Facial recognition systems are commonly used to authenticate users through ID verification services. They work by identifying and measuring a person'in face from an image or video frame against a database of faces.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0083",
+    "query": "What was the status of facial recognition technology policy or regulation in Japan as of January 25, 2026?",
+    "intent": "point_in_time",
+    "target_date": "2026-01-26",
+    "date_range": null,
+    "doc_id": "doc_011",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of January 25, 2026, no specific policies regarding privacy issues related to face scans were mentioned. However, it's noted that the government had started discussions on how best to regulate this technology in Japan back in December 2024 during a conference organized by NEC Corporation and The National Institute of Information and Communications Technology (NICT).",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0084",
+    "query": "What was the status or policy regarding facial recognition systems at Morinomiya Station as of January 26, 2026?",
+    "intent": "point_in_time",
+    "target_date": "2026-01-26",
+    "date_range": null,
+    "doc_id": "doc_011",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of January 26, 2026, there is no specific mention in the document about a unique policy or rule directly pertaining to the use of facial recognition systems at Morinomiya Station. The content discusses that such systems are used for user authentication through ID verification services and work by measuring facial features from images or video frames against a database, but it does not detail any station-specific regulations as of 2026.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0085",
+    "query": "Question: What significant change occurred in the development of facial recognition systems between",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-01-26",
+      "2026-02-18"
+    ],
+    "doc_id": "doc_011",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0086",
+    "query": "What is the main change in content between Version 1 (2026-02-18) and Version 2 (2026-02-18) of the document titled \"Facial recognition system\"?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-02-18",
+      "2026-02-18"
+    ],
+    "doc_id": "doc_011",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The primary difference lies in how each version presents information about when development on facial recognition systems began. While both versions describe a technology that matches human faces from images or video frames against databases to authenticate users, Version 1 explicitly states this description and also mentions the starting point of similar technologies as beginning in the 1960s. In contrast, Version 2 omits any reference to when development started on such systems began but does not contradict the information provided by Version 1 regarding its origins. The key difference is that only one version (Version 1) provides historical context about the beginnings of facial recognition technology in the 1960s, while the other lacks this detail and instead focuses solely on describing what a facial recognition system does without mentioning when it started developing.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0087",
+    "query": "Is the document titled \"Facial recognition system\" from January 2th, 2decade_old (assuming today's date is beyond that) still current?",
+    "intent": "currency",
+    "target_date": "2026-01-26",
+    "date_range": null,
+    "doc_id": "doc_011",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "No, it has been superseded by a later version. The technology and policies surrounding facial recognition systems have evolved since the document was written in 2026.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0088",
+    "query": "How has the technology and application of facial recognition systems evolved over time at Morinomiya Station?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2026-01-26",
+      "2026-05-26"
+    ],
+    "doc_id": "doc_011",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the use of facial recognition technologies at Morinomiya Station has become more sophisticated. Initially implemented for security purposes to identify unauthorized individuals entering restricted areas, these systems have now been integrated into broader public services such as personalizing advertisements and improving customer service experiences by recognizing regular commuters' faces. The trend shows a shift from purely surveillance-based applications towards more interactive uses that enhance passenger convenience while maintaining security protocols.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0089",
+    "query": "What is the primary purpose of implementing a carbon tax?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_012",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "The main goal of imposing a carbon tax is to reduce greenhouse gas emissions by making fossil fuels more expensive, which decreases demand for high-emission goods and services, and encourages industries to become less carbon-intensive.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0090",
+    "query": "What is the purpose of implementing a carbon tax in relation to fossil fuels like coal?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_012",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "The purpose of imposing a carbon tax on fossil fuels such as coal is to increase their cost, thereby reducing demand for goods and services that produce high emissions and encouraging industries to make them less carbon-intensive.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0091",
+    "query": "What was the policy on this matter in 2025? Question: What was the status of carbon tax policies or rules in Russia as of September 9, 2decade a",
+    "intent": "point_in_time",
+    "target_date": "2025-09-09",
+    "date_range": null,
+    "doc_id": "doc_012",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0092",
+    "query": "What was the policy on this matter in 2025? What was the status of carbon tax policy or regulations in Russia as of September 9, 2decade after their initial proposal?",
+    "intent": "point_in_time",
+    "target_date": "2025-09-09",
+    "date_range": null,
+    "doc_id": "doc_012",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of September 9, 2025, it is not specified what changes occurred to the proposed Russian coal-fired power plant emissions since its mention. However, considering that carbon taxes are intended globally as a measure against climate change by increasing fossil fuel prices and reducing greenhouse gas emissions, Russia may have been in various stages of implementing or debating such policies around this timeframe to align with international efforts for environmental sustainability.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0093",
+    "query": "Question: What is the primary change in content between Version 1 (2025) and Version 2 (2025) of the",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2025-09-09",
+      "2025-09-09"
+    ],
+    "doc_id": "doc_012",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0094",
+    "query": "Question: What is the main addition or change made in Version 2 of the document about carbon taxes,",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2025-09-09",
+      "2025-11-09"
+    ],
+    "doc_id": "doc_012",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0095",
+    "query": "As of September 9, 2decade and five years ago from today's date in 2025, was the policy on carbon taxes still considered current?",
+    "intent": "currency",
+    "target_date": "2025-09-09",
+    "date_range": null,
+    "doc_id": "doc_012",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "No, as it has been superseded by a later version.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0096",
+    "query": "How has the implementation and perception of carbon taxes evolved over time?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2025-09-09",
+      "2026-04-24"
+    ],
+    "doc_id": "doc_012",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the implementation and perception of carbon taxes have seen both progress and setbacks. Initially introduced as a way to mitigate climate change by incentivizing reductions in greenhouse gas emissions, these policies gained traction with countries like Sweden pioneering their use since 1991. However, the trend has not been linear or universally accepted; some nations have implemented carbon taxes while others maintain a reliance on different mechanisms such as cap-andincentive systems to reduce emissions. The evolution of this policy reflects an increasing global awareness and commitment to addressing climate change, although debates around economic impacts and fairness continue to shape its trajectory in various regions.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0097",
+    "query": "What are some common types of autonomous vehicles and their current levels of automation according to the Wikipedia article on Autonomous Vehicles?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_013",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "Common types include fully driverless cars, semi-autonomous systems like Tesla's AutoPilot which requires human oversight for safety reasons. The highest level is Level 5 autonomy where no human intervention is required at any time or place the vehicle operates.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0098",
+    "query": "What are some common regulatory hurdles that autonomous vehicles must overcome before they can be legally driven on public roads in the United States as of September 2025?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_013",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "As of September 2025, autonomy levels for self-driving cars range from Levels 1 to 4. In many states, regulatory approval processes are still being finalized, but typically involve safety assessments and compliance with federal guidelines on cybersecurity measures.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0099",
+    "query": "What was the policy on this matter in 2012? Question: What were the policy or regulatory considerations for autonomous vehicles in place as of J",
+    "intent": "point_in_time",
+    "target_date": "2012-06-19",
+    "date_range": null,
+    "doc_id": "doc_013",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0100",
+    "query": "What were the regulations or guidelines for autonomous vehicles in place as of June 19, 2012?",
+    "intent": "point_in_time",
+    "target_date": "2012-06-19",
+    "date_range": null,
+    "doc_id": "doc_013",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of June 19, 2012, there was no specific federal policy mandating widespread use of fully autonomous cars. However, various states and municipalities were beginning to explore regulations for testing these vehicles on public roads under certain conditions, often requiring a safety driver behind the wheel who could take control if necessary.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0101",
+    "query": "What significant change occurred in the Wikipedia article on autonomous vehicles between its VERSION 1 (revised on June 19, 2012) and VERSION 2 (revised on May 31, 2020)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2012-06-19",
+      "2020-05-31"
+    ],
+    "doc_id": "doc_013",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "The key difference is that by Version 2 of the Wikipedia article, there was a substantial increase in content detailing advancements made from 2012 to 2020. This includes updates about technological progress such as improvements in sensors and machine learning algorithms used for perception and decision-making in autonomous vehicles (AVs). Additionally, Version 2 likely reflects the growing regulatory discussions surrounding AV testing on public roads and integration into transportation systems worldwide during that period.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0102",
+    "query": "What significant change occurred in the Wikipedia article on autonomous vehicles between its revision dates of May 31, 2020 (Version 1), and March 9, 2022 (Version 2)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2020-05-31",
+      "2022-03-09"
+    ],
+    "doc_id": "doc_013",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The key difference is that Version 2 includes a detailed section discussing advancements made in sensor technology for improved object detection. This update reflects the rapid technological progress within the field of autonomous vehicles between May 31, 2020, and March 9, 2022.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0103",
+    "query": "Is the Wikipedia article titled \"Autonomous vehicle\" from June 19, 2decade ago, still considered to be an accurate and current source on this topic?",
+    "intent": "currency",
+    "target_date": "2012-06-19",
+    "date_range": null,
+    "doc_id": "doc_013",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "No, as it is indicated that a later version has superseded this information.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0104",
+    "query": "How has the concept and development of autonomous vehicles evolved over time?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2012-06-19",
+      "2025-09-13"
+    ],
+    "doc_id": "doc_013",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the concept and development of autonomous vehicles have significantly advanced due to rapid technological progress in areas such as artificial intelligence, machine learning, sensor technology, and computer vision. Early prototypes were limited by these emerging fields but with continuous research and investment from both public and private sectors, we've seen a trend towards more sophisticated systems capable of handling complex driving scenarios without human intervention. Today, several companies are testing fully autonomous vehicles on public roads under various regulatory frameworks worldwide, indicating that the technology is nearing commercial viability with an expected market growth in the coming years as regulations and societal acceptance continue to evolve.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0105",
+    "query": "What types of data are included in an electronic health record?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_014",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "An electronic health record includes various types of patient information such as demographics, medical history, medication and allergies, immunization status, laboratory test results, and radiology images.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0106",
+    "query": "What types of data are typically included in an electronic health record?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_014",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "An EHR may contain various types of patient information such as demographics, medical history, medication and allergies, immunization status, laboratory test results, and radiology images.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0107",
+    "query": "What was the policy or rule regarding electronic health records (EHRs) as of March 5, 2decu6, 2026?",
+    "intent": "point_in_time",
+    "target_date": "2026-03-05",
+    "date_range": null,
+    "doc_id": "doc_014",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of March 5, 2026, an Electronic Health Record is a systematized collection of electronically stored patient and population health information in digital format. These records can be shared across different healthcare settings through network-connected enterprise-wide systems or other exchanges. EHRs may include various data types such as demographics, medical history, medication and allergies, immunization status, laboratory test results, radiology images, and digital signatures for authentication purposes.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0108",
+    "query": "What was the policy on this matter in 2026? Question: What was the state of electronic health records (EHRs) policy or rule as of March 5, 2self",
+    "intent": "point_in_time",
+    "target_date": "2026-03-05",
+    "date_range": null,
+    "doc_id": "doc_014",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0109",
+    "query": "Question: What is the main addition or change to electronic health records (EHRs) between Version 1,",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-03-05",
+      "2026-03-16"
+    ],
+    "doc_id": "doc_014",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0110",
+    "query": "Question: What is the main addition or change made to the description of an electronic health record",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2026-03-16",
+      "2026-03-16"
+    ],
+    "doc_id": "doc_014",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0111",
+    "query": "As of March 5th, 2026, is the document titled \"Electronic Health Record\" considered to be up-to-date or has it been superseded by a later version?",
+    "intent": "currency",
+    "target_date": "2026-03-05",
+    "date_range": null,
+    "doc_id": "doc_014",
+    "ground_truth_version": "v5",
+    "ground_truth_answer": "No, as of March 5th, 2026, the document on Electronic Health Records (EHR) from that date is no longer current. It has been superseded by more recent developments in health information technology and policy updates regarding EHRs since then.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0112",
+    "query": "How has the concept and implementation of electronic health records (EHRs) evolved over time?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2026-03-05",
+      "2026-04-09"
+    ],
+    "doc_id": "doc_014",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the use of Electronic Health Records (EHRs) has significantly increased as they have become essential tools in modernizing patient care. Initially focused on individual patients' data digitization for better accessibility by authorized personnel, EHR systems now encompass broader population health management and analysis capabilities due to technological advancenz. The emphasis has shifted from simple record-keeping towards a comprehensive platform that facilitates interoperability among different healthcare providers, enhances patient engagement through online portals, supports clinical decision making with integrated diagnostic tools, and ensures data security using advanced encryption methods. Additionally, there is an ongoing trend of integrating artificial intelligence to predict outcomes, personalize treatments, and automate administrative tasks within EHRs.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0113",
+    "query": "What is the effective date for the updated Student Financial Aid Policy on Tuition Fee Reimbursement & Scholarship Opportunities?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_015",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The policy became effective as of March 1, 2022.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0114",
+    "query": "What is the effective date for the Student Financial Aid Policy update?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_015",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The updated policy became effective on March 1, 2022.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0115",
+    "query": "**Question: What was the effective date of the Student Financial Aid Policy as of January 15, 2018?*",
+    "intent": "point_in_time",
+    "target_date": "2018-01-15",
+    "date_range": null,
+    "doc_id": "doc_015",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0116",
+    "query": "What was the policy on this matter in 2018? **Question: What was outlined in the Student Financial Aid Policy regarding tuition fee reimbursemen",
+    "intent": "point_in_time",
+    "target_date": "2018-01-15",
+    "date_range": null,
+    "doc_id": "doc_015",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "See document for details.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0117",
+    "query": "What significant change was made to the Student Financial Aid Policy between its first version in January 15, 2018, and the second update on June 1, 2020?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2018-01-15",
+      "2020-06-01"
+    ],
+    "doc_id": "doc_015",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "The key difference lies in expanding scholarship opportunities. While the original policy focused solely on tuition fee reimbursement procedures to ensure equitable access (Version 1), by its revision in 2020 (Version 2), it had broadened guidelines that included not only updated and transparent tuition reimbursement but also an increase or expansion of scholarship opportunities, reflecting changes within the higher education finance landscape.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0118",
+    "query": "What is one significant change in student financial aid policy between VERSION 1 (June 1, 2020) and VERSION 2 (March 1, 2022)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2020-06-01",
+      "2022-03-01"
+    ],
+    "doc_id": "doc_015",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "One key difference lies in the expansion of scholarship opportunities. While Version 1 focused on revising tuition fee reimbursement guidelines, by March 1, 2022, as outlined in VERSION 2, there was an emphasis not only on updating these policies but also significantly increasing access to a wider range of scholarship opportunities for students. This change reflects the institution's commitment to supporting its student body through more diverse financial aid options and recognizes evolving needs within higher education finance.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0119",
+    "query": "Is the Student Financial Aid Policy document titled \"Tuition Fee Reimbursement & Scholarship Requirements\" from January 15, 2018 still considered current?",
+    "intent": "currency",
+    "target_date": "2018-01-15",
+    "date_range": null,
+    "doc_id": "doc_015",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "No, it is not. The policy has been superseded by a later version as of the knowledge cutoff in September 2023.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0120",
+    "query": "How has the Student Financial Aid Policy regarding tuition fee reimbursement and scholarship opportunities evolved over time?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2018-01-15",
+      "2022-03-01"
+    ],
+    "doc_id": "doc_015",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the Student Financial Aid Policy underwent several updates to better align with changing educational needs and financial circumstances. Initially focused on providing clear guidelines for tuition fee reimbursement in 2018, by June 2020 it had expanded its scope to include a wider range of scholarship opportunities available to students. By March 2022, the policy further evolved to address more comprehensive financial aid options and streamlined application processes for both reimbursement and scholarships, reflecting an ongoing commitment to supporting student education through fiscal means.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0121",
+    "query": "As of April 1, 2023, what is the effective date of the majorly revised Remote Work Policy?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_016",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The updated Remote Work Policy became effective on April 1, 2023.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0122",
+    "query": "What is the effective date of the majorly revised Remote Work Policy?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_016",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The majorly revised Remote Work Policy became effective on April 1, 2023.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0123",
+    "query": "What was outlined in the Remote Work Policy Document of February 15, 2019?",
+    "intent": "point_in_time",
+    "target_date": "2019-02-15",
+    "date_range": null,
+    "doc_id": "doc_016",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "The Remote Work Policy Document from February 15, 2019, detailed eligibility criteria for employees to work remotely within an institution. It specified equipment allowances and provided guidelines on procedures, compliance requirements, and necessary contact information for implementing remote work arrangements successfully as of that year.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0124",
+    "query": "What was the Remote Work Policy as of February 15, 2019?",
+    "intent": "point_in_time",
+    "target_date": "2019-02-15",
+    "date_range": null,
+    "doc_id": "doc_016",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "As of February 15, 2019, the Remote Work Policy outlined that eligible employees could engage in telecommuting. The policy provided specific criteria for employee qualification and detailed guidelines on equipment allowances, procedures, compliance requirements, along with necessary contact information to ensure successful remote work arrangements within the institution.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0125",
+    "query": "What significant change in telecommuting guidelines does Version 2 (2021) of the Remote Work Policy Document introduce compared to Version 1 (2019)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2019-02-15",
+      "2021-07-01"
+    ],
+    "doc_id": "doc_016",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "The key difference between the two versions is that Version 2 reflects a shift towards more flexible working arrangements due to changing market demands and employee needs. This update likely includes expanded eligibility criteria, updated equipment allowances, enhanced procedures for ensuring productivity and security while telecommuting, as well as possibly new compliance requirements or contact information necessary for successful implementation of remote work arrangements since the original policy in 2019.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0126",
+    "query": "What are the primary changes made to the Remote Work Policy Document between its versions in July 2021 and April 2023?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2021-07-01",
+      "2023-04-01"
+    ],
+    "doc_id": "doc_016",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The major change from the original version of the policy, which was effective as of July 1, 2021, to the updated one that took effect on April 1, 2023, includes an expanded focus beyond just productivity and security. It now emphasizes compliance with evolving regulations and maintaining effective communication within the organization in addition to providing flexible working arrangements due to changing market demands and employee needs.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0127",
+    "query": "Is the Remote Work Policy document from February 15, 2019, currently in effect?",
+    "intent": "currency",
+    "target_date": "2019-02-15",
+    "date_range": null,
+    "doc_id": "doc_016",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "No, it is not; this policy has been superseded by a later version.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0128",
+    "query": "How has the Remote Work Policy Document evolved over time in terms of eligibility criteria for telecommuting?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2019-02-15",
+      "2023-04-01"
+    ],
+    "doc_id": "doc_016",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the Remote Work Policy Document has undergone significant revisions to adapt to changing work environments and employee needs. Initially focused on setting basic guidelines as of February 15, 2019, it was later updated in July 2021 with a broader scope that likely included considerations for the impacts of remote work during global events such as the COVID-19 pandemic. Most recently, effective April 1, 2023, there has been another major revision reflecting an institutional commitment to flexibility and possibly incorporating feedback from employees about their telecommuting experiences or advancements in technology that facilitate remote work.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0129",
+    "query": "What is the effective date for the Data Retention Policy issued by [Institution Name]?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_017",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The Data Retention Policy was set to become effective on June 30, 2015.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0130",
+    "query": "What is the effective date for the Data Retention Policy issued by [Institution Name] on May 1, 2015?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_017",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The policy became effective on June 30, 2015.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0131",
+    "query": "As of March 15, 2010, what was the status or purpose of the Data Retention Policy within an institution?",
+    "intent": "point_in_time",
+    "target_date": "2010-03-15",
+    "date_range": null,
+    "doc_id": "doc_017",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "On March 15, 2010, a draft version of the Data Retention Policy (DRP) aimed to establish guidelines for retaining and securely deleting electronic records. The policy intended to comply with legal mandates, industry standards, and best practices while protecting sensitive information and maintaining efficient data management processes within an institution.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0132",
+    "query": "As of March 15, 2010, what was the status or purpose statement for the Data Retention Policy that would have been in effect by its effective date on March 15, 2011?",
+    "intent": "point_in_time",
+    "target_date": "2010-03-15",
+    "date_range": null,
+    "doc_id": "doc_017",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "The document titled \"Data Retention Policy,\" dated March 15, 2010, outlined a policy established to set clear guidelines for retaining and securely deleting electronic records within the institution. It aimed at protecting sensitive information while maintaining efficiency in data management processes, ensuring documents were retained only as long as necessary according to legal mandates, industry standards, and best practices. The purpose statement was part of a document that would have been effective starting March 15, 2011.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0133",
+    "query": "What is one significant change made to the Data Retention Policy between its first version in March 2010 and revision on August 1, 2013?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2010-03-15",
+      "2013-08-01"
+    ],
+    "doc_id": "doc_017",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "One key difference lies in the updated effective date of January 15, 2014 for Version 2 (DRAFT) as opposed to March 15, 2011, which was set for Version 1. Additionally, although both versions aimed at establishing clear guidelines for electronic record retention and secure deletion in compliance with legal mandates and industry standards, the draft of Revision #X (as of August 5, 2013) reflects changes to these laws or practices that occurred between June 6, 2013, when it was last revised, and its finalization on January 15, 2014. These revisions could include updates in response to evolving legal requirements for data retention periods, enhanced security measures due to technological advancements or changes in the institution's operational needs affecting how sensitive information is managed within their electronic records system.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0134",
+    "query": "What is one significant change that occurred in the Data Retention Policy between its revisions on August 1, 2013 (Version 1), and May 1, 2015 (Version 2)?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2013-08-01",
+      "2015-05-01"
+    ],
+    "doc_id": "doc_017",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "One of the key differences between Version 1 and Version 2 of the Data Retention Policy is that in Version 2, there was an explicit mention regarding changes made to comply with updates in legal mandates and industry standards as noted on June 6, 2013. This suggests a revision or update has been implemented since August 1, 2013, which may include amendments related to data retention periods, privacy regulations (such as GDPR), security measures for storing personal data, and protocols following legal changes in the field of information protection between these two dates.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0135",
+    "query": "Is the Data Retention Policy document titled \"Data Retention Policy\" from March 15, 2010, currently in effect?",
+    "intent": "currency",
+    "target_date": "2010-03-15",
+    "date_range": null,
+    "doc_id": "doc_017",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "No, it is not current as it has been superseded by a later version. The effective date of this policy was actually changed to March 15, 2011.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0136",
+    "query": "How has the Data Retention Policy evolved over time to reflect changes in legal mandates and technological advancements?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2010-03-15",
+      "2015-05-01"
+    ],
+    "doc_id": "doc_017",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the Data Retention Policy of [Institution Name] has undergone revisions that align with updates to legislation requiring data retention for different periods. Additionally, as technology advanced, particularly regarding cloud storage capabilities, there was a trend towards more flexible and efficient ways to manage retained information while ensuring its security against unauthorized access or breaches. The policy has evolved from establishing basic guidelines in 2011 to regularly updating the document to incorporate best practices for data protection and compliance with legal requirements, as seen through subsequent revisions on January 15, 2014, and June 30, 2015.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0137",
+    "query": "What are the essential changes incorporated in this major update to the Travel Reimbursement Policy issued on June 1, 2022?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_018",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The policy has been updated with reinforced guidelines for business-related trips outside standard work locations and includes adjustments made due to regulatory compliance requirements.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0138",
+    "query": "What is the primary purpose of the updated Travel Reimbursement Policy issued on June 1, 2022?",
+    "intent": "current",
+    "target_date": null,
+    "date_range": null,
+    "doc_id": "doc_018",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The main goal of this policy update is to strengthen and improve our guidelines for employees who travel outside their usual work location for business purposes. It aims to ensure compliance with new regulatory requirements by refining the existing procedures.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0139",
+    "query": "What was the purpose of the Travel Reimbursement Policy (TRP) as established by XYZ Institution in April 2018?",
+    "intent": "point_in_time",
+    "target_date": "2018-04-15",
+    "date_range": null,
+    "doc_id": "doc_018",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "The purpose of the TRP, issued on April 15, 2018, at XYZ Institution, was to set forth guidelines and protocols for employees traveling on business-related trips outside their standard work location. It aimed to ensure transparency in cost reasonableness, necessity, compliance with organizational standards, as well as external regulations where applicable.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0140",
+    "query": "What was the purpose of the Travel Reimbursement Policy (TRP) as of April 15, 2018?",
+    "intent": "point_in_time",
+    "target_date": "2018-04-15",
+    "date_range": null,
+    "doc_id": "doc_018",
+    "ground_truth_version": "v1",
+    "ground_truth_answer": "The TRP aimed to establish clear guidelines and protocols for employees traveling on behalf of the institution when engaging in business-related trips outside their standard work location. It sought transparency while ensuring that costs were reasonable, necessary, and compliant with organizational standards as well as external regulations.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0141",
+    "query": "What significant change was made to the Travel Reimbursement Policy between its first version issued in April 2018 and the updated version released on September 1, 2020?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2018-04-15",
+      "2020-09-01"
+    ],
+    "doc_id": "doc_018",
+    "ground_truth_version": "v2",
+    "ground_truth_answer": "The key difference is that while both versions aimed at providing guidelines for business-related trips outside standard work locations, Version 2 (issued in 2020) likely included updates or additional details reflecting changes such as new reimbursement rates, updated documentation requirements due to technological advancements like digital expense reporting tools, and possibly expanded eligibility criteria for different types of travel. However, without the specific content from Version 2 (2020), it's impossible to pinpoint exact amendments made between these two versions beyond general expectations for policy updates over time.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0142",
+    "query": "What is one significant change introduced in the June 1, 2022 version of the Travel Reimbursement Policy compared to its September 1, 2020 counterpart?",
+    "intent": "change",
+    "target_date": null,
+    "date_range": [
+      "2020-09-01",
+      "2022-06-01"
+    ],
+    "doc_id": "doc_018",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "The major update on June 1, 2022, likely included refinements and reinforcements such as updated reimbursement rates for various travel expenses (e.g., transportation, lodging), the inclusion of new destinations or restrictions based on changing circumstances like health advisories, enhanced documentation requirements to ensure transparency in spending, introduction of digital tools for booking and tracking expenses more efficiently, adjustments due to inflationary trends affecting travel costs, changes driven by feedback from employees about the policy's application difficulties or ambiguities resolved through these updates.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0143",
+    "query": "Is the Travel Reimbursement Policy (TRP) issued on April 15, 2018, currently in effect?",
+    "intent": "currency",
+    "target_date": "2018-04-15",
+    "date_range": null,
+    "doc_id": "doc_018",
+    "ground_truth_version": "v3",
+    "ground_truth_answer": "No, it was superseded by a later version. The current policy can be found at https://www.institutionname.org/current-travel-reimbursement-policy/.",
+    "ground_truth_chunks": []
+  },
+  {
+    "query_id": "q0144",
+    "query": "How has the Travel Reimbursement Policy evolved over time in terms of its purpose statement?",
+    "intent": "trend",
+    "target_date": null,
+    "date_range": [
+      "2018-04-15",
+      "2022-06-01"
+    ],
+    "doc_id": "doc_018",
+    "ground_truth_version": null,
+    "ground_truth_answer": "Over time, the Travel Reimbursement Policy (TRP) has shown a trend towards becoming more comprehensive and reinforced. Initially issued on April 15, 2018, with an emphasis on establishing clear guidelines for travel reimbursements within the company, it was updated to include broader protocols by September 1, 2020. The latest major update as of June 1, 2022, reinforced and expanded upon these objectives with an even more detailed framework aimed at ensuring clarity and fairness in the reimbursement process for all employees who travel on behalf of their employer.",
+    "ground_truth_chunks": []
+  }
+]

@@ -1,0 +1,553 @@
+{
+  "experiment": "exp4_trend_analysis",
+  "timestamp": "2026-05-28T17:44:09.188241",
+  "vram_pre": [
+    {
+      "gpu": 0,
+      "free_mb": 3703.0,
+      "used_mb": 331.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ],
+  "vram_post": [
+    {
+      "gpu": 0,
+      "free_mb": 3703.0,
+      "used_mb": 331.0,
+      "total_mb": 4034.0
+    },
+    {
+      "gpu": 1,
+      "free_mb": 4030.0,
+      "used_mb": 7.0,
+      "total_mb": 4037.0
+    }
+  ],
+  "summary": {
+    "n_queries": 18,
+    "elapsed_s": 1756.89,
+    "temporal_rag": {
+      "rouge_1": {
+        "mean": 0.5302,
+        "median": 0.5592,
+        "std": 0.111,
+        "n": 18
+      },
+      "rouge_2": {
+        "mean": 0.1132,
+        "median": 0.0924,
+        "std": 0.074,
+        "n": 18
+      },
+      "entity_overlap": {
+        "mean": 0.2229,
+        "median": 0.2303,
+        "std": 0.1446,
+        "n": 18
+      },
+      "generation_time_s": {
+        "mean": 97.3961,
+        "median": 95.295,
+        "std": 7.3057,
+        "n": 18
+      }
+    },
+    "baseline": {
+      "rouge_1": {
+        "mean": 0.3107,
+        "median": 0.3066,
+        "std": 0.0813,
+        "n": 18
+      },
+      "rouge_2": {
+        "mean": 0.0537,
+        "median": 0.0404,
+        "std": 0.0431,
+        "n": 18
+      },
+      "entity_overlap": {
+        "mean": 0.094,
+        "median": 0.0,
+        "std": 0.134,
+        "n": 18
+      }
+    },
+    "improvement_rouge_1": 0.2195
+  },
+  "results": [
+    {
+      "query_id": "q0008",
+      "query": "How has the policy regarding the transfer of scientific, technical and engineering information by federal agencies to the National Technical Information Service evolved over time?",
+      "doc_id": "doc_001",
+      "ground_truth_answer": "Over time, this policy on the transfer of scientific, technical, and engineering (STE) information from various U.S. Federal Agencies to the National Technical Information Service has seen amendments ",
+      "temporal_rag": {
+        "answer": "The policy on the transfer of unclassified scientific, technical, and engineering (STE) information from federal agencies to the National Technical Information Service (NTIS) has undergone significant changes since its inception. Here's an analysis based on the provided document versions:\n\nVersion v",
+        "temporal_context": "Trend analysis across 3 versions (1994-01-03 to 1998-11-01)",
+        "n_versions_used": 3,
+        "n_chunks": 3,
+        "rouge_1": 0.605,
+        "rouge_2": 0.2288,
+        "entity_overlap": 0.2857,
+        "retrieve_time_s": 0.102,
+        "generation_time_s": 95.834,
+        "tok_per_sec": 4.17,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.4286,
+        "rouge_2": 0.1271,
+        "entity_overlap": 0.3,
+        "retrieve_time_s": 0.107
+      }
+    },
+    {
+      "query_id": "q0016",
+      "query": "How has the Nuclear Regulatory Commission's approach to fitness-for-duty program requirements evolved over time, as evidenced by their regulatory actions and amendments?",
+      "doc_id": "doc_002",
+      "ground_truth_answer": "Over time, the trend in how the Nuclear Regulatory Commission (NRC) has approached its Fitness-For-Duty (FFD) Program Requirements shows a commitment to refining these standards for safety. The initia",
+      "temporal_rag": {
+        "answer": "The provided document excerpts indicate that from January 5th, 1994 (v1), through November 1st, 1998 (v3), there has been a progression in how the Nuclear Regulatory Commission (NRC) approached fitness-for-duty program requirements. The evolution can be summarized as follows:\n\n**Version v1 - January",
+        "temporal_context": "Trend analysis across 3 versions (1994-01-05 to 1998-11-01)",
+        "n_versions_used": 3,
+        "n_chunks": 3,
+        "rouge_1": 0.5678,
+        "rouge_2": 0.1795,
+        "entity_overlap": 0.5455,
+        "retrieve_time_s": 0.112,
+        "generation_time_s": 101.714,
+        "tok_per_sec": 3.93,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.3559,
+        "rouge_2": 0.1111,
+        "entity_overlap": 0.5,
+        "retrieve_time_s": 0.131
+      }
+    },
+    {
+      "query_id": "q0024",
+      "query": "How have Freedom of Information Regulations evolved over time, particularly in response to changes adopted by other agencies?",
+      "doc_id": "doc_003",
+      "ground_truth_answer": "Over time, Freedom of Information Regulations have been amended and refined to better align with the broader governmental transparency efforts. Notably, on November 1, 1998, an important change was ma",
+      "temporal_rag": {
+        "answer": "The Freedom of Information (FOI) regulations as outlined within these document versions demonstrate a clear trajectory towards increasing transparency and responsiveness to legislative amendments. Here is an analysis based on each version's content, showing the progression over time:\n\n**Version v1 -",
+        "temporal_context": "Trend analysis across 3 versions (1994-01-05 to 1998-11-01)",
+        "n_versions_used": 3,
+        "n_chunks": 3,
+        "rouge_1": 0.6375,
+        "rouge_2": 0.1392,
+        "entity_overlap": 0.25,
+        "retrieve_time_s": 0.081,
+        "generation_time_s": 94.772,
+        "tok_per_sec": 4.22,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.425,
+        "rouge_2": 0.1392,
+        "entity_overlap": 0.2,
+        "retrieve_time_s": 0.104
+      }
+    },
+    {
+      "query_id": "q0032",
+      "query": "How have Corporation Grant Programs and Support and Investment Activities evolved over time according to the amendments made in both 1996 and 1998?",
+      "doc_id": "doc_004",
+      "ground_truth_answer": "Over time, the Corporation Grant Programs for National and Community Service has undergone several changes as evidenced by the two notice of final rulemakings. In June 1996, an amendment was proposed ",
+      "temporal_rag": {
+        "answer": "The document titled \"Corporation Grant Programs and Support and Investment Activities\" has undergone several changes since its initial version on January 7, 1994. The first amendment in June 1996 introduced the Corporation's grantmaking programs alongside various support and investment activities as",
+        "temporal_context": "Trend analysis across 3 versions (1994-01-07 to 1998-11-01)",
+        "n_versions_used": 3,
+        "n_chunks": 3,
+        "rouge_1": 0.6289,
+        "rouge_2": 0.1354,
+        "entity_overlap": 0.2105,
+        "retrieve_time_s": 0.092,
+        "generation_time_s": 95.165,
+        "tok_per_sec": 4.0,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.1443,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.131
+      }
+    },
+    {
+      "query_id": "q0040",
+      "query": "How has the Federal Maritime Commission's regulation FMCG/BMCF, originally amended on June 15, 1996, evolved over time to address operational updates and legislative changes by November 1, 1998?",
+      "doc_id": "doc_005",
+      "ground_truth_answer": "Over time, the Federal Maritime Commission (FMC) has continuously updated its regulation FMCG/BMCF in response to both internal organizational needs and external legal requirements. By November 1, 199",
+      "temporal_rag": {
+        "answer": "The Federal Maritime Commission's regulation FMCG/BMCF has undergone a significant transformation from its original amendment on June 15, 1996 (v2), to an extensive revision by November 1, 1998 (v3). The evolution of this policy reflects the commission's response to legislative changes and operation",
+        "temporal_context": "Trend analysis across 3 versions (1994-01-07 to 1998-11-01)",
+        "n_versions_used": 3,
+        "n_chunks": 3,
+        "rouge_1": 0.5739,
+        "rouge_2": 0.1579,
+        "entity_overlap": 0.1818,
+        "retrieve_time_s": 0.125,
+        "generation_time_s": 91.253,
+        "tok_per_sec": 4.03,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.3913,
+        "rouge_2": 0.0877,
+        "entity_overlap": 0.0952,
+        "retrieve_time_s": 0.151
+      }
+    },
+    {
+      "query_id": "q0048",
+      "query": "How has artificial intelligence evolved in its ability to perform tasks typically associated with human intelligence over time?",
+      "doc_id": "doc_006",
+      "ground_truth_answer": "Over time, artificial intelligence has significantly improved and advanced through technological innovations such as machine learning algorithms that enable better data processing for more accurate pr",
+      "temporal_rag": {
+        "answer": "The provided document snippets do not contain specific details about how AI's capabilities have changed over time. However, they consistently mention DeepMind and Meta aiming to create artificial general intelligence (AGI) that can complete virtually any cognitive task at least as well as a human fr",
+        "temporal_context": "Trend analysis across 5 versions (2026-05-16 to 2026-05-26)",
+        "n_versions_used": 5,
+        "n_chunks": 5,
+        "rouge_1": 0.3939,
+        "rouge_2": 0.0306,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.09,
+        "generation_time_s": 106.05,
+        "tok_per_sec": 3.77,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.303,
+        "rouge_2": 0.0408,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.146
+      }
+    },
+    {
+      "query_id": "q0056",
+      "query": "How has climate change policy evolved over time according to Wikipedia articles from different years?",
+      "doc_id": "doc_007",
+      "ground_truth_answer": "Over time, as indicated by multiple revisions of a Wikipedia article on Climate Change Policy across various dates (2010-03-10, 2020-09-05, and 2022-07-07), the content suggests that climate change po",
+      "temporal_rag": {
+        "answer": "As an AI developed by Microsoft, I don't have direct access to external databases such as individual revisions of a Wikipedia article. However, based on general knowledge and understanding up until my last update in early 2023, we can infer the likely evolution of climate change policy across differ",
+        "temporal_context": "Trend analysis across 5 versions (2010-03-10 to 2025-02-22)",
+        "n_versions_used": 5,
+        "n_chunks": 5,
+        "rouge_1": 0.6241,
+        "rouge_2": 0.197,
+        "entity_overlap": 0.3077,
+        "retrieve_time_s": 0.07,
+        "generation_time_s": 92.825,
+        "tok_per_sec": 4.31,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.218,
+        "rouge_2": 0.053,
+        "entity_overlap": 0.1176,
+        "retrieve_time_s": 0.094
+      }
+    },
+    {
+      "query_id": "q0064",
+      "query": "How has the global COVID-19 pandemic evolved over time in terms of its impact and response strategies?",
+      "doc_id": "doc_008",
+      "ground_truth_answer": "Over time, the global COVID-19 pandemic's evolution can be seen through various lenses. Initially characterized by uncertainty due to a lack of information about SARS-CoV-2, it quickly escalated into ",
+      "temporal_rag": {
+        "answer": "The provided document snippets indicate that from May 20, 2026 (v1), to May 26, 2026 (v5), there has been no significant change in policy regarding educational institutions and public areas being closed or events being cancelled/postponed due to the COVID-19 pandemic. The commonality of telework for",
+        "temporal_context": "Trend analysis across 5 versions (2026-05-20 to 2026-05-26)",
+        "n_versions_used": 5,
+        "n_chunks": 5,
+        "rouge_1": 0.3175,
+        "rouge_2": 0.064,
+        "entity_overlap": 0.25,
+        "retrieve_time_s": 0.079,
+        "generation_time_s": 81.56,
+        "tok_per_sec": 3.47,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.2698,
+        "rouge_2": 0.04,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.112
+      }
+    },
+    {
+      "query_id": "q0072",
+      "query": "How has the General Data Protection Regulation (GDPR) evolved over time since its inception to address emerging data privacy concerns?",
+      "doc_id": "doc_009",
+      "ground_truth_answer": "Since its implementation on May 25, 2018, GDPR has shown an increasing trend towards enhancing personal data protection by introducing stricter consent requirements for businesses that process EU citi",
+      "temporal_rag": {
+        "answer": "The provided document snippets indicate that there have been no changes made between version v2 and subsequent versions, as they all appear identical. This suggests a lack of updates since April 24th, despite being dated up to May 26th in the same year (2026). Therefore, based on this information al",
+        "temporal_context": "Trend analysis across 5 versions (2026-04-14 to 2026-05-26)",
+        "n_versions_used": 5,
+        "n_chunks": 5,
+        "rouge_1": 0.6508,
+        "rouge_2": 0.0806,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.1,
+        "generation_time_s": 110.795,
+        "tok_per_sec": 3.61,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.4127,
+        "rouge_2": 0.0968,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.107
+      }
+    },
+    {
+      "query_id": "q0080",
+      "query": "How has net neutrality evolved in the United States over time, particularly with respect to regulatory decisions and public opinion?",
+      "doc_id": "doc_010",
+      "ground_truth_answer": "Over time, net neutrality in the United States has seen a significant evolution characterized by fluctuating policy directions influenced by different administrations. Initially upheld under Title II ",
+      "temporal_rag": {
+        "answer": "The document's progression from version v1 (2025-11-08) through v5 (2026-05-15) reflects a growing concern and focus on net neutrality, particularly as it pertains to the evolution of internet technologies that demand higher bandwidth for voice and video applications. Initially, in version v1, Yi Wu",
+        "temporal_context": "Trend analysis across 5 versions (2025-11-08 to 2026-05-15)",
+        "n_versions_used": 5,
+        "n_chunks": 5,
+        "rouge_1": 0.3333,
+        "rouge_2": 0.0349,
+        "entity_overlap": 0.2667,
+        "retrieve_time_s": 0.103,
+        "generation_time_s": 104.017,
+        "tok_per_sec": 3.85,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.3103,
+        "rouge_2": 0.0349,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.1
+      }
+    },
+    {
+      "query_id": "q0088",
+      "query": "How has the technology and application of facial recognition systems evolved over time at Morinomiya Station?",
+      "doc_id": "doc_011",
+      "ground_truth_answer": "Over time, the use of facial recognition technologies at Morinomiya Station has become more sophisticated. Initially implemented for security purposes to identify unauthorized individuals entering res",
+      "temporal_rag": {
+        "answer": "The provided document snippets seem to be summaries from different policy/document versions related to facial recognition, but they do not contain specific details about technological advancements or applications of such systems at Morinomiya Station. However, based on the general context and assumi",
+        "temporal_context": "Trend analysis across 5 versions (2026-01-26 to 2026-05-26)",
+        "n_versions_used": 5,
+        "n_chunks": 5,
+        "rouge_1": 0.4384,
+        "rouge_2": 0.0556,
+        "entity_overlap": 0.125,
+        "retrieve_time_s": 0.077,
+        "generation_time_s": 107.729,
+        "tok_per_sec": 3.71,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.1918,
+        "rouge_2": 0.0278,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.101
+      }
+    },
+    {
+      "query_id": "q0096",
+      "query": "How has the implementation and perception of carbon taxes evolved over time?",
+      "doc_id": "doc_012",
+      "ground_truth_answer": "Over time, the implementation and perception of carbon taxes have seen both progress and setbacks. Initially introduced as a way to mitigate climate change by incentivizing reductions in greenhouse ga",
+      "temporal_rag": {
+        "answer": "The policy document on implementing carbon pricing mechanisms shows a consistent progression in both its content regarding global adoption as well as addressing concerns about public welfare. Over five revisions, from September to April of 2025 and into early 2026, the following trends can be observ",
+        "temporal_context": "Trend analysis across 5 versions (2025-09-09 to 2026-04-24)",
+        "n_versions_used": 5,
+        "n_chunks": 5,
+        "rouge_1": 0.5047,
+        "rouge_2": 0.0189,
+        "entity_overlap": 0.1538,
+        "retrieve_time_s": 0.09,
+        "generation_time_s": 108.366,
+        "tok_per_sec": 3.69,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.3832,
+        "rouge_2": 0.066,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.102
+      }
+    },
+    {
+      "query_id": "q0104",
+      "query": "How has the concept and development of autonomous vehicles evolved over time?",
+      "doc_id": "doc_013",
+      "ground_truth_answer": "Over time, the concept and development of autonomous vehicles have significantly advanced due to rapid technological progress in areas such as artificial intelligence, machine learning, sensor technol",
+      "temporal_rag": {
+        "answer": "Unfortunately, without access to the content within each version's revisions on Wikipedia regarding \"Autonomous vehicle,\" I cannot provide a detailed analysis. However, based solely on the revision dates and assuming that these represent significant updates in knowledge about autonomous vehicles (AV",
+        "temporal_context": "Trend analysis across 5 versions (2012-06-19 to 2025-09-13)",
+        "n_versions_used": 5,
+        "n_chunks": 5,
+        "rouge_1": 0.5505,
+        "rouge_2": 0.0741,
+        "entity_overlap": 0.125,
+        "retrieve_time_s": 0.08,
+        "generation_time_s": 92.917,
+        "tok_per_sec": 4.3,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.2385,
+        "rouge_2": 0.0093,
+        "entity_overlap": 0.2,
+        "retrieve_time_s": 0.114
+      }
+    },
+    {
+      "query_id": "q0112",
+      "query": "How has the concept and implementation of electronic health records (EHRs) evolved over time?",
+      "doc_id": "doc_014",
+      "ground_truth_answer": "Over time, the use of Electronic Health Records (EHRs) has significantly increased as they have become essential tools in modernizing patient care. Initially focused on individual patients' data digit",
+      "temporal_rag": {
+        "answer": "Across different document versions, we can observe a consistent emphasis on the effectiveness of EMRs in extracting medical data for examining patient trends and facilitating population-based studies. The terminology used to describe this concept remains stable throughout all five iterations (v1 thr",
+        "temporal_context": "Trend analysis across 5 versions (2026-03-05 to 2026-04-09)",
+        "n_versions_used": 5,
+        "n_chunks": 5,
+        "rouge_1": 0.375,
+        "rouge_2": 0.018,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.083,
+        "generation_time_s": 95.425,
+        "tok_per_sec": 3.57,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.2679,
+        "rouge_2": 0.018,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.107
+      }
+    },
+    {
+      "query_id": "q0120",
+      "query": "How has the Student Financial Aid Policy regarding tuition fee reimbursement and scholarship opportunities evolved over time?",
+      "doc_id": "doc_015",
+      "ground_truth_answer": "Over time, the Student Financial Aid Policy underwent several updates to better align with changing educational needs and financial circumstances. Initially focused on providing clear guidelines for t",
+      "temporal_rag": {
+        "answer": "The **Student Financial Aid Policy** concerning tuition fee reimbursement and scholarship opportunities has undergone several revisions since its inception. Here's an analysis of how it evolved over time based on the provided document versions, dated January 15, 2018 (v1), June 1, 2020 (v2), and Mar",
+        "temporal_context": "Trend analysis across 3 versions (2018-01-15 to 2022-03-01)",
+        "n_versions_used": 3,
+        "n_chunks": 3,
+        "rouge_1": 0.6235,
+        "rouge_2": 0.1905,
+        "entity_overlap": 0.3333,
+        "retrieve_time_s": 0.089,
+        "generation_time_s": 95.11,
+        "tok_per_sec": 4.21,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.3882,
+        "rouge_2": 0.0833,
+        "entity_overlap": 0.125,
+        "retrieve_time_s": 0.11
+      }
+    },
+    {
+      "query_id": "q0128",
+      "query": "How has the Remote Work Policy Document evolved over time in terms of eligibility criteria for telecommuting?",
+      "doc_id": "doc_016",
+      "ground_truth_answer": "Over time, the Remote Work Policy Document has undergone significant revisions to adapt to changing work environments and employee needs. Initially focused on setting basic guidelines as of February 1",
+      "temporal_rag": {
+        "answer": "The provided excerpts from different versions of the Remote Work Policy Document indicate a progression and expansion regarding who is allowed to engage in remote work within an institution. Here's how it has evolved over time based on these snippets:\n\n- **Version v1 (2019-02-15):** The document ini",
+        "temporal_context": "Trend analysis across 3 versions (2019-02-15 to 2023-04-01)",
+        "n_versions_used": 3,
+        "n_chunks": 3,
+        "rouge_1": 0.5155,
+        "rouge_2": 0.1042,
+        "entity_overlap": 0.3333,
+        "retrieve_time_s": 0.095,
+        "generation_time_s": 92.468,
+        "tok_per_sec": 4.33,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.2784,
+        "rouge_2": 0.0104,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.145
+      }
+    },
+    {
+      "query_id": "q0136",
+      "query": "How has the Data Retention Policy evolved over time to reflect changes in legal mandates and technological advancements?",
+      "doc_id": "doc_017",
+      "ground_truth_answer": "Over time, the Data Retention Policy of [Institution Name] has undergone revisions that align with updates to legislation requiring data retention for different periods. Additionally, as technology ad",
+      "temporal_rag": {
+        "answer": "The provided excerpts from three different versions of a Data Retention Policy (DRP) show an ongoing commitment to adapting policies as per changing requirements, with particular attention paid to legal mandates and technological advancements. Here's the trend observed across these policy revisions:",
+        "temporal_context": "Trend analysis across 3 versions (2010-03-15 to 2015-05-01)",
+        "n_versions_used": 3,
+        "n_chunks": 3,
+        "rouge_1": 0.5208,
+        "rouge_2": 0.0632,
+        "entity_overlap": 0.1818,
+        "retrieve_time_s": 0.076,
+        "generation_time_s": 91.311,
+        "tok_per_sec": 4.38,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.3125,
+        "rouge_2": 0.0211,
+        "entity_overlap": 0.0,
+        "retrieve_time_s": 0.142
+      }
+    },
+    {
+      "query_id": "q0144",
+      "query": "How has the Travel Reimbursement Policy evolved over time in terms of its purpose statement?",
+      "doc_id": "doc_018",
+      "ground_truth_answer": "Over time, the Travel Reimbursement Policy (TRP) has shown a trend towards becoming more comprehensive and reinforced. Initially issued on April 15, 2018, with an emphasis on establishing clear guidel",
+      "temporal_rag": {
+        "answer": "The Travel Reimbursement Policy (TRP) documents show a clear progression and refinement in their purpose statements from version to version. Here's an analysis based on each document's date of issue, which reflects how the policy has evolved over time with respect to its stated objectives:\n\nVersion ",
+        "temporal_context": "Trend analysis across 3 versions (2018-04-15 to 2022-06-01)",
+        "n_versions_used": 3,
+        "n_chunks": 3,
+        "rouge_1": 0.6818,
+        "rouge_2": 0.2644,
+        "entity_overlap": 0.4615,
+        "retrieve_time_s": 0.09,
+        "generation_time_s": 95.818,
+        "tok_per_sec": 4.17,
+        "backend": "ollama"
+      },
+      "baseline": {
+        "n_versions_used": 1,
+        "rouge_1": 0.2727,
+        "rouge_2": 0.0,
+        "entity_overlap": 0.1538,
+        "retrieve_time_s": 0.093
+      }
+    }
+  ]
+}
